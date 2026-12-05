@@ -57,16 +57,22 @@ Each reel is a short 2D cartoon story (template `story`), not a slideshow: full-
 to the story, a slow camera move and clean subtitles. Keep each scene simple:
 background + 1–2 characters + 1–3 story objects. No cards, lists or decorative clutter.
 - **Hook in 2 seconds**: scene 0 `title` = a surprising question/claim. No greetings.
-- Story arc: hook → surprise → explanation → twist or "wow" number → question to the viewer.
+- Story arc: hook → surprise → **GHICEȘTE! (guess)** → reveal + explanation → twist or "wow" number → question to the viewer.
+- **Signature "GHICEȘTE!" moment (every reel, exactly one, locked style)**: add `"quiz": {"options": ["A text", "B text"], "answer": 0|1}`
+  to one middle scene. Its voiceover ends with the question ("Unde crezi că a căzut?"). Two option chips (A/B) pop in under a
+  "GHICEȘTE!" label with a countdown ring; the NEXT scene automatically shows the right answer in green for ~2 s, and its
+  voiceover starts with the answer. Options max 18 characters, both plausible, the right one surprising. No `big` in the quiz
+  scene, and keep y 450–700 clear of art in the quiz scene and the scene after it.
 - Recurring narrator: the boy (`data-char="boy"`, shirt `#2ec4b6`) in most reels; add others when the story needs them.
 - Voiceover: short, punchy, conversational Romanian ("Imaginează-ți", "Și surpriza?", "Știai că…?"), always with
   correct diacritics (ă â î ș ț, comma-below, never ş ţ). 30–40 s total (about 70–95 words; the voice reads
   about 2.4 words/s), 5–7 scenes. Numbers written as words in `voiceover`.
 - `big`: optional short on-screen number/phrase for the wow moment (e.g. "**3.500** de ani"). Max ~3 words.
 - Set `voice_style` to fit the story, but keep it natural and human (warm storyteller, normal pace), never robotic or over-excited.
-- Look must be a standard, clean reel, not "AI-looking": plain white subtitles (automatic), short `title` (max ~8 words),
-  short `big` (max ~3 words), calm motion. Page branding (logo top-left + orange end card with @stiai.acum)
-  is added automatically, so the last scene doesn't need to say the handle.
+- Look must be a standard, clean reel, not "AI-looking": short `title` (max ~8 words), short `big` (max ~3 words), calm motion.
+  Locked automatic style: big white outlined subtitles (4 words at a time, the spoken word turns yellow), thin orange
+  progress bar at the top, logo top-left, orange end card with @stiai.acum. The last scene doesn't need to say the handle.
+- Voice: Gemini `Kore` (clear female), set in `config.json`.
 - Caption: 2–3 lines ending with a question, 1–2 emoji max; 5–8 hashtags (always `#stiaica`, plus `#curiozitati`, `#romania` when it fits).
 
 ## Scenes
@@ -120,12 +126,11 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
   "compliance": {"checked": true, "notes": "why this is safe under the rules above"}
 }
 ```
-- Pillars (each has a thumbnail tag + colour): `romania`, `history`, `science-why`, `nature`, `ai-tech`, `money-life`, `traditions`.
+- Pillars: `romania`, `history`, `science-why`, `nature`, `ai-tech`, `money-life`, `traditions`.
 - `**word**` highlights words in `title`, `big` and `thumbnail.text`.
-- Thumbnail (cover) is automatic in the page's style: scene 0 on top, a tilted orange band with a white edge,
-  the logo sticker on the band, a big 2–3 line `thumbnail.text` (2–5 punchy words, **key words** turn dark brown),
-  the handle, and a small category tag. Optional `thumbnail.tag` and `thumbnail.accent` (tag colour).
-  Make scene 0's art strong in the top half (the main subject big and recognisable).
+- Thumbnail (cover) is automatic, locked minimal style: scene 0 full screen with a dark fade at the bottom, small logo
+  top-left, and `thumbnail.text` in big white bold letters with ONE key word in an orange highlight box (`**word**`).
+  Keep it 3–5 words (max 3 lines). Make scene 0's art strong in the top half (the main subject big and recognisable).
 - Reference example: `reels/2026-12-06-mos-nicolae-ghete/reel.json`.
 - Optional `first_comment`: posted as the first comment (e.g. a follow-up question).
 - To replace an already scheduled reel: delete its `status.json`, add `"replace_post_ids": ["<old post id>"]`

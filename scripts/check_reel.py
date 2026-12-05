@@ -33,6 +33,15 @@ def check(d):
     else:
         if sc and sc[0].get("kind") != "hook": errs.append("first scene must be 'hook'")
         if sc and sc[-1].get("kind") != "outro": errs.append("last scene must be 'outro'")
+    quizzes = [i for i, s in enumerate(sc) if s.get("quiz")]
+    if story and len(quizzes) != 1: errs.append("add exactly one 'quiz' (the GHICEȘTE! moment) in a middle scene")
+    for i in quizzes:
+        q = sc[i]["quiz"]; o = q.get("options", [])
+        if i == 0 or i >= len(sc) - 1: errs.append(f"scene {i}: quiz can't be in the first or last scene (the next scene reveals it)")
+        if len(o) != 2 or any(len(x) > 18 for x in o): errs.append(f"scene {i}: quiz needs 2 short options (max 18 chars)")
+        if q.get("answer") not in (0, 1): errs.append(f"scene {i}: quiz answer must be 0 or 1")
+        if sc[i].get("big"): errs.append(f"scene {i}: don't use 'big' in the quiz scene")
+        if not sc[i].get("voiceover", "").rstrip().endswith("?"): errs.append(f"scene {i}: quiz scene voiceover should end with the question")
     words = 0
     for i, s in enumerate(sc):
         if not story and s.get("kind", "fact") not in KINDS: errs.append(f"scene {i}: bad kind {s.get('kind')}")
