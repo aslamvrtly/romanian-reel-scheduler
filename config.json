@@ -1,0 +1,24 @@
+{
+  "brand": {
+    "name": "Știai acum?",
+    "handle": "@stiai.acum",
+    "colors": {
+      "bg1": "#2b1a0f",
+      "bg2": "#4a2a14",
+      "accent": "#ffd21f",
+      "accent2": "#fff4e0"
+    },
+    "color": "#fb5601"
+  },
+  "voice": {
+    "model": "gemini-2.5-flash-preview-tts",
+    "name": "Charon",
+    "style": "natural, warm and lively Romanian narrator, like a friendly storyteller talking to one person; clear standard Romanian, normal human pace, natural pauses, not robotic, not over-excited"
+  },
+  "post_time": "19:00",
+  "timezone_offset": "+02:00",
+  "accounts": [
+    "instagram:@stiai.acum"
+  ],
+  "template": "story"
+}

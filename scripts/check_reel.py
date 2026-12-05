@@ -1,0 +1,69 @@
+"""Validate a reel.json before pushing. Usage: python scripts/check_reel.py reels/<dir>"""
+import json, re, sys
+from datetime import datetime
+from pathlib import Path
+
+KINDS = {"hook", "fact", "number", "list", "outro"}
+
+
+def check(d):
+    errs = []
+    try:
+        r = json.loads((Path(d) / "reel.json").read_text(encoding="utf-8"))
+    except Exception as e:
+        return [f"reel.json unreadable: {e}"]
+    for k in ("title", "publish_at", "scenes", "caption", "hashtags", "thumbnail"):
+        if k not in r: errs.append(f"missing '{k}'")
+    try:
+        if datetime.fromisoformat(r.get("publish_at", "")).utcoffset() is None:
+            errs.append("publish_at needs a timezone offset")
+    except ValueError:
+        errs.append("publish_at is not ISO 8601")
+    sc = r.get("scenes", [])
+    if not 4 <= len(sc) <= 8: errs.append(f"{len(sc)} scenes (want 5-7)")
+    BGS = {"city", "village", "mountains", "forest", "snow", "desert", "sea", "room", "space", "plain"}
+    CAMS = {"zoom-in", "zoom-out", "pan-left", "pan-right", "pan-up", "pan-down", "static"}
+    story = (r.get("template") or "story") == "story"
+    if story:
+        for i, s in enumerate(sc):
+            if s.get("bg", "plain") not in BGS: errs.append(f"scene {i}: bg must be one of {sorted(BGS)}")
+            if s.get("camera", "zoom-in") not in CAMS: errs.append(f"scene {i}: camera must be one of {sorted(CAMS)}")
+            if not s.get("art"): errs.append(f"scene {i}: story scenes need art")
+        if not sc or not sc[0].get("title"): errs.append("scene 0 needs a 'title' (the hook text)")
+    else:
+        if sc and sc[0].get("kind") != "hook": errs.append("first scene must be 'hook'")
+        if sc and sc[-1].get("kind") != "outro": errs.append("last scene must be 'outro'")
+    words = 0
+    for i, s in enumerate(sc):
+        if not story and s.get("kind", "fact") not in KINDS: errs.append(f"scene {i}: bad kind {s.get('kind')}")
+        if not s.get("voiceover", "").strip(): errs.append(f"scene {i}: empty voiceover")
+        if re.search(r"\d", s.get("voiceover", "")): errs.append(f"scene {i}: write numbers as words in voiceover")
+        if s.get("kind") == "number" and not isinstance(s.get("value"), (int, float)):
+            errs.append(f"scene {i}: number scene needs numeric 'value'")
+        if s.get("kind") == "list" and not 2 <= len(s.get("items", [])) <= 4:
+            errs.append(f"scene {i}: list needs 2-4 items")
+        words += len(s.get("voiceover", "").split())
+    if not 55 <= words <= 105: errs.append(f"voiceover is {words} words (want ~70-90 so the reel stays around 30-40 s)")
+    if not 3 <= len(r.get("hashtags", [])) <= 10: errs.append("use 5-8 hashtags")
+    for k in ("explain_en", "fact_check", "sources", "compliance"):
+        if not r.get(k): errs.append(f"missing '{k}' (research, fact-check and compliance are required)")
+    urls = {u for u in r.get("sources", []) if str(u).startswith("http")}
+    if len(urls) < 2: errs.append("need at least 2 source URLs")
+    for i, fc in enumerate(r.get("fact_check", [])):
+        if len({u for u in fc.get("sources", []) if str(u).startswith("http")}) < 2:
+            errs.append(f"fact_check {i}: each claim needs 2 source URLs")
+    if not (r.get("compliance") or {}).get("checked"): errs.append("compliance.checked must be true")
+    if re.search(r"[şţŞŢ]", json.dumps(r, ensure_ascii=False)):
+        errs.append("use Romanian comma-below letters ș ț (not cedilla ş ţ)")
+    for i, s in enumerate(sc):
+        art = s.get("art", "")
+        if story and art and 'viewBox="0 0 1080 1920"' not in art: errs.append(f"scene {i}: story art must use viewBox 0 0 1080 1920")
+        if art and (not art.strip().startswith("<svg") or re.search(r"<script|<image|href=|<text|<foreignObject", art, re.I)):
+            errs.append(f"scene {i}: art must be a plain <svg> without script/image/links/text")
+    return errs
+
+
+if __name__ == "__main__":
+    e = check(sys.argv[1])
+    print("\n".join(e) if e else "OK")
+    sys.exit(1 if e else 0)

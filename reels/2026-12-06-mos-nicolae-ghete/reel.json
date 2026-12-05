@@ -1,0 +1,112 @@
+{
+ "title": "De ce punem ghetele la geam de Moș Nicolae?",
+ "pillar": "traditions",
+ "series": "TRADIȚII",
+ "publish_at": "2026-12-06T08:00:00+02:00",
+ "voice_style": "warm, cozy and curious Romanian storyteller on a winter morning, gentle wonder, natural pace",
+ "explain_en": "Scene 1 (night room): the boy stares amazed at two boots on the windowsill. Hook: why do we put our boots at the window on St Nicholas night? Scene 2 (village at night): a poor father shrugs, his daughter looks worried: legend says, over 1,600 years ago, a poor man had three daughters with no dowry. Scene 3: Nicholas (white beard, red clothes) points as a golden arc flies to the house window and a bag of gold coins pops up: one night bishop Nicholas secretly threw a bag of gold coins through their window. Scene 4 (room with fireplace): coins fly into a boot next to socks drying by the fire, the girl is amazed: it fell right into the socks and boots drying by the fire. Scene 5 (snowy day, big text 'Sinterklaas = Santa Claus'): twist, the Dutch call him Sinterklaas and in America the name became Santa Claus, i.e. Moș Crăciun. Scene 6: the girl cheers next to boots with gifts: now you know where the gifts come from; what did you find in your boots today?",
+ "why_this_topic": "Posting on the morning of 6 December, St Nicholas Day (Moș Nicolae), when every Romanian family with kids puts boots by the door/window the night before and shares photos; all major Romanian outlets (Digi24, ProTV, HotNews) run the legend this week. The Santa Claus name twist adds a 'wow' that most viewers don't know.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "De ce punem **ghetele** la geam?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(610 690) scale(1.05)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"pop\"><g transform=\"translate(790 690) scale(1.05)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"blink\"><circle cx=\"960\" cy=\"470\" r=\"10\" fill=\"#ffd21f\"/><circle cx=\"625\" cy=\"520\" r=\"8\" fill=\"#ffd21f\"/></g><g data-char=\"boy\" data-shirt=\"#2ec4b6\" data-x=\"300\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\"></g></svg>",
+   "voiceover": "De ce ne punem ghetele la geam de Moș Nicolae? Răspunsul e o poveste foarte veche."
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-shirt=\"#9b6845\" data-x=\"330\" data-y=\"1780\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\"></g><g data-char=\"girl\" data-shirt=\"#ff6b6b\" data-x=\"760\" data-y=\"1790\" data-s=\"0.8\" data-pose=\"think\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Legenda spune că, acum peste o mie șase sute de ani, un om sărac avea trei fete fără zestre."
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M330 1230 Q600 900 860 1330\" stroke=\"#ffd21f\" stroke-width=\"10\" stroke-dasharray=\"1\" fill=\"none\"/><g class=\"pop\"><g transform=\"translate(860 1380) scale(0.8)\"><path d=\"M-70 0 Q-80 -90 -25 -110 L25 -110 Q80 -90 70 0 Q70 40 0 40 Q-70 40 -70 0Z\" fill=\"#c98f5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-30 -110 L-45 -140 H45 L30 -110\" fill=\"#c98f5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-35 -112 H35\" stroke=\"#ff6b6b\" stroke-width=\"12\"/><circle cx=\"-20\" cy=\"-145\" r=\"20\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"20\" cy=\"-150\" r=\"20\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-hair=\"#ffffff\" data-shirt=\"#c4253a\" data-pants=\"#7a1e2c\" data-skin=\"0\" data-x=\"230\" data-y=\"1790\" data-s=\"0.95\" data-pose=\"point\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Într-o noapte, episcopul Nicolae a aruncat în secret, pe fereastra lor, o pungă cu monede de aur."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(90 1400)\"><rect x=\"0\" y=\"-420\" width=\"330\" height=\"420\" fill=\"#b5523a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-25\" y=\"-450\" width=\"380\" height=\"40\" rx=\"8\" fill=\"#7a4e2d\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M60 0 V-250 Q165 -330 270 -250 V0Z\" fill=\"#2b1a0f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><path d=\"M255 1395 Q180 1330 215 1250 Q235 1290 250 1260 Q245 1200 290 1170 Q300 1240 330 1240 Q350 1290 315 1395Z\" fill=\"#ff9f1c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"wobble\"><g transform=\"translate(470 860)\"><path d=\"M0 0 H60 V130 Q60 160 95 165 Q120 170 118 195 Q115 215 80 212 L20 205 Q0 200 0 170Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-6\" y=\"-10\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"wobble\"><g transform=\"translate(600 860)\"><path d=\"M0 0 H60 V130 Q60 160 95 165 Q120 170 118 195 Q115 215 80 212 L20 205 Q0 200 0 170Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-6\" y=\"-10\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(500 1200) scale(0.9)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"slide-u\"><circle cx=\"560\" cy=\"1170\" r=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"600\" cy=\"1150\" r=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"530\" cy=\"1140\" r=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g data-char=\"girl\" data-shirt=\"#ff6b6b\" data-x=\"880\" data-y=\"1780\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Și unde a căzut punga? Exact în ciorapii și ghetele puse la uscat lângă foc!"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**Santa Claus**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 1180) scale(1.2)\"><rect x=\"-55\" y=\"-90\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-62\" y=\"-110\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -110 V0\" stroke=\"#ffd21f\" stroke-width=\"16\"/><path d=\"M0 -110 q-40 -40 -50 -5 q20 10 50 5 q40 -40 50 -5 q-20 10 -50 5\" fill=\"#ffd21f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-hair=\"#ffffff\" data-shirt=\"#c4253a\" data-pants=\"#7a1e2c\" data-skin=\"0\" data-x=\"290\" data-y=\"1780\" data-s=\"0.95\" data-pose=\"cheer\"></g><g data-char=\"boy\" data-shirt=\"#2ec4b6\" data-x=\"800\" data-y=\"1790\" data-s=\"0.85\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Surpriza? Olandezii îi spun Sinterklaas. În America, numele a devenit Santa Claus, adică Moș Crăciun!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(560 1200) scale(0.9)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g transform=\"translate(730 1200) scale(0.9)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"pop\"><g transform=\"translate(620 1210) scale(0.7)\"><rect x=\"-55\" y=\"-90\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-62\" y=\"-110\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -110 V0\" stroke=\"#ffd21f\" stroke-width=\"16\"/><path d=\"M0 -110 q-40 -40 -50 -5 q20 10 50 5 q40 -40 50 -5 q-20 10 -50 5\" fill=\"#ffd21f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(800 1205) scale(0.7)\"><rect x=\"-55\" y=\"-90\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-62\" y=\"-110\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -110 V0\" stroke=\"#ffd21f\" stroke-width=\"16\"/><path d=\"M0 -110 q-40 -40 -50 -5 q20 10 50 5 q40 -40 50 -5 q-20 10 -50 5\" fill=\"#ffd21f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"girl\" data-shirt=\"#ff6b6b\" data-x=\"300\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"cheer\" data-talk=\"1\"></g></svg>",
+   "voiceover": "Acum știi de unde vin darurile. Tu ce ai găsit azi în ghetuțe?"
+  }
+ ],
+ "thumbnail": {
+  "text": "De ce punem **ghetele** la geam?"
+ },
+ "caption": "Ghetele de la geam au o poveste de peste 1.600 de ani 👢✨\nȘtiai că Moș Nicolae a devenit, în America, Santa Claus?\nTu ce ai găsit azi în ghetuțe?",
+ "first_comment": "Voi ați primit și nuielușă vreodată? 😄",
+ "hashtags": [
+  "#stiaica",
+  "#mosnicolae",
+  "#6decembrie",
+  "#traditiiromanesti",
+  "#curiozitati",
+  "#romania",
+  "#povesti"
+ ],
+ "fact_check": [
+  {
+   "claim": "The custom of gifts in boots on the night of 5-6 December comes from the legend of St Nicholas secretly throwing bags of gold through the window of a poor man with three daughters who had no dowry; the gold fell into stockings/boots left to dry.",
+   "sources": [
+    "https://www.digi24.ro/stiri/actualitate/evenimente/cand-vine-mos-nicolae-in-ce-seara-se-pregatesc-ghetele-care-este-semnificatia-nuielusei-in-traditia-romaneasca-3522465",
+    "https://stirileprotv.ro/divers/legenda-lui-mos-nicolae-cand-se-pun-cadouri-in-ghetute.html",
+    "https://www.britannica.com/biography/Saint-Nicholas"
+   ]
+  },
+  {
+   "claim": "Nicholas was (probably) bishop of Myra in the 4th century, i.e. more than 1,600 years ago; presented as legend because his life is not attested by documents.",
+   "sources": [
+    "https://www.britannica.com/biography/Saint-Nicholas",
+    "https://www.europeana.eu/ro/blog/from-st-nicholas-to-santa-claus"
+   ]
+  },
+  {
+   "claim": "In Holland his legend survived as Sinterklaas; Dutch colonists brought it to New Amsterdam (New York) and English-speaking Americans adopted it as Santa Claus.",
+   "sources": [
+    "https://www.britannica.com/biography/Saint-Nicholas",
+    "https://www.medievalists.net/2023/12/from-st-nicholas-to-santa-claus/"
+   ]
+  },
+  {
+   "claim": "In Romania Moș Nicolae is celebrated on 6 December, children leave cleaned boots by the door/window on the night of 5-6 December.",
+   "sources": [
+    "https://www.digi24.ro/stiri/actualitate/evenimente/cand-vine-mos-nicolae-in-ce-seara-se-pregatesc-ghetele-care-este-semnificatia-nuielusei-in-traditia-romaneasca-3522465",
+    "https://radioconstanta.ro/?p=300771"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.britannica.com/biography/Saint-Nicholas",
+  "https://www.europeana.eu/ro/blog/from-st-nicholas-to-santa-claus",
+  "https://www.medievalists.net/2023/12/from-st-nicholas-to-santa-claus/",
+  "https://www.digi24.ro/stiri/actualitate/evenimente/cand-vine-mos-nicolae-in-ce-seara-se-pregatesc-ghetele-care-este-semnificatia-nuielusei-in-traditia-romaneasca-3522465",
+  "https://stirileprotv.ro/divers/legenda-lui-mos-nicolae-cand-se-pun-cadouri-in-ghetute.html",
+  "https://radioconstanta.ro/?p=300771"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Cultural tradition told as a legend ('legenda spune'), no religious teaching, rulings or comparison between faiths/churches; the darker part of the legend (daughters at risk of being sold) is left out, only 'no dowry'. No politics, real people's likeness, brands or copyrighted characters; Santa Claus is only named as a word, not drawn. Family-friendly."
+ }
+}
