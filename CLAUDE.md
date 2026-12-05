@@ -65,8 +65,8 @@ background + 1–2 characters + 1–3 story objects. No cards, lists or decorati
   scene, and keep y 450–700 clear of art in the quiz scene and the scene after it.
 - Recurring narrator: the boy (`data-char="boy"`, shirt `#2ec4b6`) in most reels; add others when the story needs them.
 - Voiceover: short, punchy, conversational Romanian ("Imaginează-ți", "Și surpriza?", "Știai că…?"), always with
-  correct diacritics (ă â î ș ț, comma-below, never ş ţ). 30–40 s total (about 70–95 words; the voice reads
-  about 2.4 words/s), 5–7 scenes. Numbers written as words in `voiceover`.
+  correct diacritics (ă â î ș ț, comma-below, never ş ţ). 30–40 s total (about 65–85 words; the Kore voice reads
+  about 2.2 words/s), 5–7 scenes. Numbers written as words in `voiceover`.
 - `big`: optional short on-screen number/phrase for the wow moment (e.g. "**3.500** de ani"). Max ~3 words.
 - Set `voice_style` to fit the story, but keep it natural and human (warm storyteller, normal pace), never robotic or over-excited.
 - Look must be a standard, clean reel, not "AI-looking": short `title` (max ~8 words), short `big` (max ~3 words), calm motion.
