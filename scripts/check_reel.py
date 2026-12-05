@@ -54,6 +54,10 @@ def check(d):
         words += len(s.get("voiceover", "").split())
     if not 55 <= words <= 90: errs.append(f"voiceover is {words} words (want ~65-85 so the reel stays around 30-40 s)")
     if not 3 <= len(r.get("hashtags", [])) <= 10: errs.append("use 5-8 hashtags")
+    for k in ("title_en", "summary_en"):
+        if not str(r.get(k, "")).strip(): errs.append(f"missing '{k}' (English title / topic summary for Aslam)")
+    for i, s in enumerate(sc):
+        if not s.get("voiceover_en", "").strip(): errs.append(f"scene {i}: missing 'voiceover_en' (English translation of the line)")
     for k in ("explain_en", "fact_check", "sources", "compliance"):
         if not r.get(k): errs.append(f"missing '{k}' (research, fact-check and compliance are required)")
     urls = {u for u in r.get("sources", []) if str(u).startswith("http")}

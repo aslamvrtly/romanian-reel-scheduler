@@ -1,9 +1,38 @@
-# De ce punem ghetele la geam de Moș Nicolae?
+# Why do we put our boots by the window on St Nicholas Day?
 
-**Publishes:** 2026-12-06T08:00:00+02:00  
-**Pillar:** traditions
+*Original title:* De ce punem ghetele la geam de Moș Nicolae?  
+*Publishes:* 2026-12-06T08:00:00+02:00  
+*Pillar:* traditions
 
-## What the reel shows
+## Topic summary
+
+In Romania, on the night of 5 to 6 December, children clean their boots and leave them by the door or window, and Moș Nicolae (St Nicholas) fills them with sweets and small gifts. The custom comes from a legend about Nicholas, probably a bishop of Myra (in today's Turkey) in the 4th century, more than 1,600 years ago. Legend says he secretly threw bags of gold through the window of a poor man whose three daughters had no dowry, and the gold landed in the socks and shoes drying by the fire. The surprise: in Holland he is called Sinterklaas, Dutch settlers took him to New York, and Americans turned the name into Santa Claus. So Santa Claus (Moș Crăciun) actually grew out of Moș Nicolae.
+
+## Script in English (scene by scene)
+
+**1.** Why do we leave our boots by the window on St Nicholas night? The answer is a very old story.  
+   <sub>De ce ne punem ghetele la geam de Moș Nicolae? Răspunsul e o poveste foarte veche.</sub>
+
+**2.** Legend says that, more than 1,600 years ago, a poor man had three daughters with no dowry.  
+   <sub>Legenda spune că, acum peste o mie șase sute de ani, un om sărac avea trei fete fără zestre.</sub>
+
+**3.** One night, bishop Nicholas secretly threw a bag of gold through their window. Where do you think it landed?  
+   GUESS: A) On the table  /  B) In the boots  → answer **B**  
+   <sub>Într-o noapte, episcopul Nicolae a aruncat în secret, pe fereastra lor, o pungă cu aur. Unde crezi că a căzut?</sub>
+
+**4.** Right into the boots and socks drying by the fire! That's where our custom comes from.  
+   <sub>Exact în ghetele și ciorapii puși la uscat lângă foc! De aici vine obiceiul nostru.</sub>
+
+**5.** The surprise? The Dutch call him Sinterklaas. In America, his name became Santa Claus, our Moș Crăciun!  
+   On screen: Santa Claus  
+   <sub>Surpriza? Olandezii îi spun Sinterklaas. În America, numele a devenit Santa Claus, adică Moș Crăciun!</sub>
+
+**6.** Now you know where the gifts come from. What did you find in your boots today?  
+   <sub>Acum știi de unde vin darurile. Tu ce ai găsit azi în ghetuțe?</sub>
+
+**Cover text:** Why do we put our boots by the window?
+
+## What you'll see
 
 Scene 1 (night room): the boy stares amazed at two boots on the windowsill. Hook: why do we put our boots at the window on St Nicholas night? Scene 2 (village at night): a poor father shrugs, his daughter looks worried: legend says, over 1,600 years ago, a poor man had three daughters with no dowry. Scene 3: Nicholas (white beard, red clothes) points as a golden arc flies to the house window and a bag of gold pops up: one night bishop Nicholas secretly threw a bag of gold through their window. Where do you think it landed? 'GHICEȘTE!' quiz: A) Pe masă (on the table) or B) În ghete (in the boots), with a countdown ring. Scene 4 (room with fireplace): the quiz reveals B in green, coins fly into a boot next to socks drying by the fire, the girl is amazed: it fell right into the socks and boots drying by the fire. Scene 5 (snowy day, big text 'Sinterklaas = Santa Claus'): twist, the Dutch call him Sinterklaas and in America the name became Santa Claus, i.e. Moș Crăciun. Scene 6: the girl cheers next to boots with gifts: now you know where the gifts come from; what did you find in your boots today?
 
@@ -11,16 +40,13 @@ Scene 1 (night room): the boy stares amazed at two boots on the windowsill. Hook
 
 Posting on the morning of 6 December, St Nicholas Day (Moș Nicolae), when every Romanian family with kids puts boots by the door/window the night before and shares photos; all major Romanian outlets (Digi24, ProTV, HotNews) run the legend this week. The Santa Claus name twist adds a 'wow' that most viewers don't know.
 
-## Romanian script (scene by scene)
+## Caption
 
-1. De ce ne punem ghetele la geam de Moș Nicolae? Răspunsul e o poveste foarte veche.
-2. Legenda spune că, acum peste o mie șase sute de ani, un om sărac avea trei fete fără zestre.
-3. Într-o noapte, episcopul Nicolae a aruncat în secret, pe fereastra lor, o pungă cu aur. Unde crezi că a căzut? — GHICEȘTE: A) Pe masă / B) În ghete (answer: B)
-4. Exact în ghetele și ciorapii puși la uscat lângă foc! De aici vine obiceiul nostru.
-5. Surpriza? Olandezii îi spun Sinterklaas. În America, numele a devenit Santa Claus, adică Moș Crăciun!
-6. Acum știi de unde vin darurile. Tu ce ai găsit azi în ghetuțe?
+Ghetele de la geam au o poveste de peste 1.600 de ani 👢✨
+Știai că Moș Nicolae a devenit, în America, Santa Claus?
+Tu ce ai găsit azi în ghetuțe?
 
-**Cover text:** De ce punem ghetele la geam?
+#stiaica #mosnicolae #6decembrie #traditiiromanesti #curiozitati #romania #povesti
 
 ## Fact check
 

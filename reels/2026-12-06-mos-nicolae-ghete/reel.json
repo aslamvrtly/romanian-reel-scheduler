@@ -1,5 +1,7 @@
 {
  "title": "De ce punem ghetele la geam de Moș Nicolae?",
+ "title_en": "Why do we put our boots by the window on St Nicholas Day?",
+ "summary_en": "In Romania, on the night of 5 to 6 December, children clean their boots and leave them by the door or window, and Moș Nicolae (St Nicholas) fills them with sweets and small gifts. The custom comes from a legend about Nicholas, probably a bishop of Myra (in today's Turkey) in the 4th century, more than 1,600 years ago. Legend says he secretly threw bags of gold through the window of a poor man whose three daughters had no dowry, and the gold landed in the socks and shoes drying by the fire. The surprise: in Holland he is called Sinterklaas, Dutch settlers took him to New York, and Americans turned the name into Santa Claus. So Santa Claus (Moș Crăciun) actually grew out of Moș Nicolae.",
  "pillar": "traditions",
  "series": "TRADIȚII",
  "publish_at": "2026-12-06T08:00:00+02:00",
@@ -13,14 +15,16 @@
    "camera": "zoom-in",
    "title": "De ce punem **ghetele** la geam?",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(610 690) scale(1.05)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"pop\"><g transform=\"translate(790 690) scale(1.05)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"blink\"><circle cx=\"960\" cy=\"470\" r=\"10\" fill=\"#ffd21f\"/><circle cx=\"625\" cy=\"520\" r=\"8\" fill=\"#ffd21f\"/></g><g data-char=\"boy\" data-shirt=\"#2ec4b6\" data-x=\"300\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\"></g></svg>",
-   "voiceover": "De ce ne punem ghetele la geam de Moș Nicolae? Răspunsul e o poveste foarte veche."
+   "voiceover": "De ce ne punem ghetele la geam de Moș Nicolae? Răspunsul e o poveste foarte veche.",
+   "voiceover_en": "Why do we leave our boots by the window on St Nicholas night? The answer is a very old story."
   },
   {
    "bg": "village",
    "time": "night",
    "camera": "pan-left",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"man\" data-shirt=\"#9b6845\" data-x=\"330\" data-y=\"1780\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\"></g><g data-char=\"girl\" data-shirt=\"#ff6b6b\" data-x=\"760\" data-y=\"1790\" data-s=\"0.8\" data-pose=\"think\" data-flip=\"1\"></g></svg>",
-   "voiceover": "Legenda spune că, acum peste o mie șase sute de ani, un om sărac avea trei fete fără zestre."
+   "voiceover": "Legenda spune că, acum peste o mie șase sute de ani, un om sărac avea trei fete fără zestre.",
+   "voiceover_en": "Legend says that, more than 1,600 years ago, a poor man had three daughters with no dowry."
   },
   {
    "bg": "village",
@@ -33,15 +37,21 @@
      "Pe masă",
      "În ghete"
     ],
-    "answer": 1
-   }
+    "answer": 1,
+    "options_en": [
+     "On the table",
+     "In the boots"
+    ]
+   },
+   "voiceover_en": "One night, bishop Nicholas secretly threw a bag of gold through their window. Where do you think it landed?"
   },
   {
    "bg": "room",
    "time": "night",
    "camera": "zoom-in",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(90 1400)\"><rect x=\"0\" y=\"-420\" width=\"330\" height=\"420\" fill=\"#b5523a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-25\" y=\"-450\" width=\"380\" height=\"40\" rx=\"8\" fill=\"#7a4e2d\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M60 0 V-250 Q165 -330 270 -250 V0Z\" fill=\"#2b1a0f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><path d=\"M255 1395 Q180 1330 215 1250 Q235 1290 250 1260 Q245 1200 290 1170 Q300 1240 330 1240 Q350 1290 315 1395Z\" fill=\"#ff9f1c\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"wobble\"><g transform=\"translate(470 860)\"><path d=\"M0 0 H60 V130 Q60 160 95 165 Q120 170 118 195 Q115 215 80 212 L20 205 Q0 200 0 170Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-6\" y=\"-10\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"wobble\"><g transform=\"translate(600 860)\"><path d=\"M0 0 H60 V130 Q60 160 95 165 Q120 170 118 195 Q115 215 80 212 L20 205 Q0 200 0 170Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-6\" y=\"-10\" width=\"72\" height=\"28\" rx=\"8\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(500 1200) scale(0.9)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"slide-u\"><circle cx=\"560\" cy=\"1170\" r=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"600\" cy=\"1150\" r=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"530\" cy=\"1140\" r=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g data-char=\"girl\" data-shirt=\"#ff6b6b\" data-x=\"880\" data-y=\"1780\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\"></g></svg>",
-   "voiceover": "Exact în ghetele și ciorapii puși la uscat lângă foc! De aici vine obiceiul nostru."
+   "voiceover": "Exact în ghetele și ciorapii puși la uscat lângă foc! De aici vine obiceiul nostru.",
+   "voiceover_en": "Right into the boots and socks drying by the fire! That's where our custom comes from."
   },
   {
    "bg": "snow",
@@ -49,18 +59,21 @@
    "camera": "zoom-out",
    "big": "**Santa Claus**",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 1180) scale(1.2)\"><rect x=\"-55\" y=\"-90\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-62\" y=\"-110\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -110 V0\" stroke=\"#ffd21f\" stroke-width=\"16\"/><path d=\"M0 -110 q-40 -40 -50 -5 q20 10 50 5 q40 -40 50 -5 q-20 10 -50 5\" fill=\"#ffd21f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"man\" data-hair=\"#ffffff\" data-shirt=\"#c4253a\" data-pants=\"#7a1e2c\" data-skin=\"0\" data-x=\"290\" data-y=\"1780\" data-s=\"0.95\" data-pose=\"cheer\"></g><g data-char=\"boy\" data-shirt=\"#2ec4b6\" data-x=\"800\" data-y=\"1790\" data-s=\"0.85\" data-pose=\"point\" data-flip=\"1\" data-talk=\"1\"></g></svg>",
-   "voiceover": "Surpriza? Olandezii îi spun Sinterklaas. În America, numele a devenit Santa Claus, adică Moș Crăciun!"
+   "voiceover": "Surpriza? Olandezii îi spun Sinterklaas. În America, numele a devenit Santa Claus, adică Moș Crăciun!",
+   "voiceover_en": "The surprise? The Dutch call him Sinterklaas. In America, his name became Santa Claus, our Moș Crăciun!"
   },
   {
    "bg": "room",
    "time": "day",
    "camera": "zoom-in",
    "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(560 1200) scale(0.9)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g transform=\"translate(730 1200) scale(0.9)\"><path d=\"M0 0 H85 V120 Q88 140 115 146 L165 156 Q190 163 190 188 V205 H0 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-8\" y=\"-18\" width=\"101\" height=\"30\" rx=\"10\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M30 60 H70 M30 90 H70\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"pop\"><g transform=\"translate(620 1210) scale(0.7)\"><rect x=\"-55\" y=\"-90\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-62\" y=\"-110\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -110 V0\" stroke=\"#ffd21f\" stroke-width=\"16\"/><path d=\"M0 -110 q-40 -40 -50 -5 q20 10 50 5 q40 -40 50 -5 q-20 10 -50 5\" fill=\"#ffd21f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(800 1205) scale(0.7)\"><rect x=\"-55\" y=\"-90\" width=\"110\" height=\"90\" rx=\"8\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-62\" y=\"-110\" width=\"124\" height=\"28\" rx=\"6\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -110 V0\" stroke=\"#ffd21f\" stroke-width=\"16\"/><path d=\"M0 -110 q-40 -40 -50 -5 q20 10 50 5 q40 -40 50 -5 q-20 10 -50 5\" fill=\"#ffd21f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"girl\" data-shirt=\"#ff6b6b\" data-x=\"300\" data-y=\"1780\" data-s=\"0.9\" data-pose=\"cheer\" data-talk=\"1\"></g></svg>",
-   "voiceover": "Acum știi de unde vin darurile. Tu ce ai găsit azi în ghetuțe?"
+   "voiceover": "Acum știi de unde vin darurile. Tu ce ai găsit azi în ghetuțe?",
+   "voiceover_en": "Now you know where the gifts come from. What did you find in your boots today?"
   }
  ],
  "thumbnail": {
-  "text": "De ce punem **ghetele** la geam?"
+  "text": "De ce punem **ghetele** la geam?",
+  "text_en": "Why do we put our boots by the window?"
  },
  "caption": "Ghetele de la geam au o poveste de peste 1.600 de ani 👢✨\nȘtiai că Moș Nicolae a devenit, în America, Santa Claus?\nTu ce ai găsit azi în ghetuțe?",
  "first_comment": "Voi ați primit și nuielușă vreodată? 😄",

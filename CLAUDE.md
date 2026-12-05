@@ -24,7 +24,7 @@ Never call any paid AI API from this repo.
 5. Run `python3 scripts/check_reel.py reels/<dir>` until it prints OK.
    Then test-render: `python3 scripts/process_reels.py --dry reels/<dir>`, look at frames
    (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`) and `thumbnail.png` to check the art, then delete the outputs.
-6. Run `python3 scripts/english.py reels/<dir>` (writes `english.md`, Aslam's English summary of the reel).
+6. Run `python3 scripts/english.py reels/<dir>` (writes `english.md`, Aslam's English version of the reel).
 7. Tick or add the topic in `topics.md`, commit `Add reel: <title>`, push to `main`.
 
 ## Fact-check rules (no exceptions)
@@ -59,7 +59,7 @@ to the story, a slow camera move and clean subtitles. Keep each scene simple:
 background + 1–2 characters + 1–3 story objects. No cards, lists or decorative clutter.
 - **Hook in 2 seconds**: scene 0 `title` = a surprising question/claim. No greetings.
 - Story arc: hook → surprise → **GHICEȘTE! (guess)** → reveal + explanation → twist or "wow" number → question to the viewer.
-- **Signature "GHICEȘTE!" moment (every reel, exactly one, locked style)**: add `"quiz": {"options": ["A text", "B text"], "answer": 0|1}`
+- **Signature "GHICEȘTE!" moment (every reel, exactly one, locked style)**: add `"quiz": {"options": ["A text", "B text"], "options_en": ["A in English", "B in English"], "answer": 0|1}`
   to one middle scene. Its voiceover ends with the question ("Unde crezi că a căzut?"). Two option chips (A/B) pop in under a
   "GHICEȘTE!" label with a countdown ring; the NEXT scene automatically shows the right answer in green for ~2 s, and its
   voiceover starts with the answer. Options max 18 characters, both plausible, the right one surprising. No `big` in the quiz
@@ -108,6 +108,8 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
 ```json
 {
   "title": "short title (YouTube)",
+  "title_en": "English title",
+  "summary_en": "Simple English paragraph about the topic (4-6 sentences).",
   "pillar": "romania",
   "series": "ROMÂNIA",
   "publish_at": "2026-12-07T19:00:00+02:00",
@@ -115,8 +117,8 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
   "explain_en": "Plain-English, scene-by-scene description of the story for Aslam.",
   "why_this_topic": "trend/data reason in English",
   "scenes": [
-    {"bg": "mountains", "time": "day", "camera": "pan-up", "title": "hook with **highlight**", "art": "<svg ...>", "voiceover": "..."},
-    {"bg": "village", "time": "day", "camera": "zoom-out", "big": "**3.500** de ani", "art": "<svg ...>", "voiceover": "..."}
+    {"bg": "mountains", "time": "day", "camera": "pan-up", "title": "hook with **highlight**", "art": "<svg ...>", "voiceover": "...", "voiceover_en": "English translation"},
+    {"bg": "village", "time": "day", "camera": "zoom-out", "big": "**3.500** de ani", "art": "<svg ...>", "voiceover": "...", "voiceover_en": "English translation"}
   ],
   "thumbnail": {"text": "max 5 words with **highlight**"},
   "caption": "...",
@@ -132,6 +134,10 @@ No `<text>`, `<image>`, `<script>`, links, fonts, brands, flags or logos in the 
 - Thumbnail (cover) is automatic, locked minimal style: scene 0 full screen with a dark fade at the bottom, small logo
   top-left, and `thumbnail.text` in big white bold letters with ONE key word in an orange highlight box (`**word**`).
   Keep it 3–5 words (max 3 lines). Make scene 0's art strong in the top half (the main subject big and recognisable).
+- English for Aslam (required, checked): `title_en` (English title), `summary_en` (a simple, easy-to-understand
+  English paragraph of 4–6 sentences about the topic itself: the facts, the surprise, why it matters; not the scene list),
+  and `voiceover_en` in every scene (faithful English translation of that line). `scripts/english.py` turns these into
+  `english.md` next to the reel.json.
 - Reference example: `reels/2026-12-06-mos-nicolae-ghete/reel.json`.
 - Optional `first_comment`: posted as the first comment (e.g. a follow-up question).
 - To replace an already scheduled reel: delete its `status.json`, add `"replace_post_ids": ["<old post id>"]`
