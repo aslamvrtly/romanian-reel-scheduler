@@ -24,7 +24,8 @@ Never call any paid AI API from this repo.
 5. Run `python3 scripts/check_reel.py reels/<dir>` until it prints OK.
    Then test-render: `python3 scripts/process_reels.py --dry reels/<dir>`, look at frames
    (`ffmpeg -ss <t> -i reels/<dir>/reel.mp4 -frames:v 1 /tmp/f.png`) and `thumbnail.png` to check the art, then delete the outputs.
-6. Tick or add the topic in `topics.md`, commit `Add reel: <title>`, push to `main`.
+6. Run `python3 scripts/english.py reels/<dir>` (writes `english.md`, Aslam's English summary of the reel).
+7. Tick or add the topic in `topics.md`, commit `Add reel: <title>`, push to `main`.
 
 ## Fact-check rules (no exceptions)
 - Every fact, number, date and name must be confirmed by **at least 2 independent reliable sources**
