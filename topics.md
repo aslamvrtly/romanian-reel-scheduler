@@ -5,7 +5,7 @@ Every claim still needs 2 sources: some of these "firsts" are disputed, so use s
 Add new topics at the end when it runs low.
 
 - [x] traditions: De ce punem ghetele la geam de Moș Nicolae? (și cum a devenit Santa Claus)
-- [ ] science-why: De ce scârțâie zăpada sub picioare?
+- [x] science-why: De ce scârțâie zăpada sub picioare?
 - [ ] romania: Castelul Bran: Dracula n-a locuit niciodată acolo
 - [ ] ai-tech: Cum „ghicește” AI-ul următorul cuvânt?
 - [ ] nature: Peștera Scărișoara: un ghețar de mii de ani sub pământ

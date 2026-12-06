@@ -1,0 +1,144 @@
+{
+ "title": "De ce scârțâie zăpada sub picioare?",
+ "title_en": "Why does snow squeak under your feet?",
+ "summary_en": "Snow is made of countless tiny ice crystals with air between them. When it is very cold, roughly below -10°C (14°F), the crystals stay hard and dry, so the pressure of your boot crushes and breaks them, and that makes the squeaking or creaking sound. When it is closer to 0°C, the crystals are coated with a thin, almost liquid layer of water, so they slide past each other and the snow does not squeak (it just crunches softly or stays quiet). That means the sound of your steps is a rough natural thermometer: squeaky snow means hard frost. A bonus surprise: fresh, fluffy snow is porous and absorbs sound, which is why the world seems so quiet right after a snowfall; once it packs down or turns icy it reflects sound again.",
+ "pillar": "science-why",
+ "series": "DE CE?",
+ "publish_at": "2026-12-07T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller on a cold winter evening, gentle wonder, natural pace",
+ "explain_en": "Scene 1 (snowy day): the boy in a winter hat walks over the snow leaving footprints, little sound waves come from his boot and a big snowflake spins above. Hook: sometimes snow squeaks under your boots, other times it's silent. Why? Scene 2 (close-up of floating ice crystals): the boy explains: snow is made of tiny ice crystals. Below how many degrees does it squeak? 'GHICEȘTE!' quiz: A) Sub -10 grade (below -10 degrees) or B) La 0 grade (at 0 degrees), with the countdown ring. Scene 3 (snowy night, big text 'Sub -10°C'): the answer A turns green; a thermometer with a very low blue level, crystals shake under the amazed boy's feet with sound waves: roughly below minus ten degrees, the crystals don't melt and your step crushes them. Scene 4 (snow at sunset): the girl presents; the thermometer is higher (red), crystals with a thin blue water line slide past each other and a water drop floats: when it's less cold, a thin water layer lets the crystals slide without squeaking. Scene 5 (snowy night): the boy presents as sound waves draw in toward soft snow mounds while snowflakes float: surprise, fresh fluffy snow swallows sound like a sponge, that's why it's so quiet after snowfall. Scene 6 (snowy day): a snowman pops up, the girl cheers and the boy waves: so if the snow squeaks, it's seriously freezing. Is it squeaking where you are today?",
+ "why_this_topic": "Early December is the start of winter and the first snow and frost in Romania, so 'why does snow squeak' is a question every viewer has heard with their own boots this week. It is the next unchecked science-why topic in topics.md (rotating after yesterday's traditions reel), has a strong curiosity gap, a natural A/B guess (below -10 vs 0 degrees), a practical takeaway (the sound tells you how cold it is) and a bonus 'wow' about snow silence. Fully evergreen and safe: no news or weather forecasts are claimed.",
+ "scenes": [
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "De ce **scârțâie** zăpada?",
+   "voiceover": "Uneori zăpada scârțâie sub ghete, alteori tace. De ce?",
+   "voiceover_en": "Sometimes snow squeaks under your boots, other times it stays silent. Why?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"spin\"><g transform=\"translate(560 760) scale(1.9)\"><g stroke=\"#0b1d3a\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g><g stroke=\"#ffffff\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g></g></g><ellipse cx=\"130\" cy=\"1690\" rx=\"30\" ry=\"14\" fill=\"#c9dcef\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><ellipse cx=\"230\" cy=\"1716\" rx=\"30\" ry=\"14\" fill=\"#c9dcef\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><ellipse cx=\"330\" cy=\"1690\" rx=\"30\" ry=\"14\" fill=\"#c9dcef\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><ellipse cx=\"430\" cy=\"1716\" rx=\"30\" ry=\"14\" fill=\"#c9dcef\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><g data-char=\"boy\" data-x=\"620\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"walk\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g class=\"pulse\"><path d=\"M760 1660q30 40 0 80M790 1630q50 70 0 140\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "voiceover": "Zăpada e făcută din cristale mici de gheață. Sub câte grade crezi că scârțâie?",
+   "voiceover_en": "Snow is made of tiny ice crystals. Below how many degrees do you think it squeaks?",
+   "quiz": {
+    "options": [
+     "Sub -10 grade",
+     "La 0 grade"
+    ],
+    "options_en": [
+     "Below -10 degrees",
+     "At 0 degrees"
+    ],
+    "answer": 0
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><polygon points=\"761,935 700,970 639,935 639,865 700,830 761,865\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"float\"><polygon points=\"928,1048 880,1075 832,1048 832,992 880,965 928,992\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"float\"><polygon points=\"772,1160 720,1190 668,1160 668,1100 720,1070 772,1100\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"float\"><polygon points=\"939,1262 900,1285 861,1262 861,1218 900,1195 939,1218\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"spin\"><g transform=\"translate(830 1380) scale(0.6)\"><g stroke=\"#0b1d3a\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g><g stroke=\"#ffffff\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "static",
+   "big": "Sub **-10°C**",
+   "voiceover": "Cam sub minus zece grade! Cristalele nu se topesc, iar pasul tău le sfărâmă.",
+   "voiceover_en": "Roughly below minus ten degrees! The crystals don't melt, and your step crushes them.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(860 0)\"><rect x=\"-40\" y=\"770\" width=\"80\" height=\"520\" rx=\"40\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-16\" y=\"1230\" width=\"32\" height=\"60\" fill=\"#3a86ff\"/><circle cx=\"0\" cy=\"1330\" r=\"62\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M20 860h28M20 950h28M20 1040h28M20 1130h28\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"shake\"><polygon points=\"505,1580 470,1600 435,1580 435,1540 470,1520 505,1540\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"588,1591 560,1607 532,1591 532,1559 560,1543 588,1559\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"416,1595 390,1610 364,1595 364,1565 390,1550 416,1565\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><path d=\"M620 1460q30 40 0 80M650 1430q50 70 0 140\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/></g><g class=\"pulse\"><path d=\"M330 1460q-30 40 0 80M300 1430q-50 70 0 140\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/></g><g data-char=\"boy\" data-x=\"480\" data-y=\"1720\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "sunset",
+   "camera": "pan-right",
+   "voiceover": "Când e mai puțin frig, un strat fin de apă le ajută să alunece fără scârțâit.",
+   "voiceover_en": "When it's less cold, a thin layer of water helps them slide without squeaking.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(880 0)\"><rect x=\"-40\" y=\"770\" width=\"80\" height=\"520\" rx=\"40\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"-16\" y=\"1030\" width=\"32\" height=\"260\" fill=\"#ff6b6b\"/><circle cx=\"0\" cy=\"1330\" r=\"62\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M20 860h28M20 950h28M20 1040h28M20 1130h28\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"slide-r\"><polygon points=\"482,1050 430,1080 378,1050 378,990 430,960 482,990\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M380 1100q50 25 100 0\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/></g><g class=\"slide-l\"><polygon points=\"608,1178 560,1205 512,1178 512,1122 560,1095 608,1122\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M515 1225q45 22 90 0\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/></g><g class=\"float\"><path d=\"M660 960q-25 40 0 55q25-15 0-55z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g data-char=\"girl\" data-x=\"260\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-out",
+   "voiceover": "Surpriza? Zăpada proaspătă înghite sunetele, ca un burete. De asta e liniște după ninsoare.",
+   "voiceover_en": "The surprise? Fresh snow swallows sounds like a sponge. That's why it's so quiet after a snowfall.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M460 1560Q580.0 1300 760 1326.0Q940.0 1300 1060 1560Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M820 1560Q884.0 1420 980 1434.0Q1076.0 1420 1140 1560Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path class=\"draw\" d=\"M440 1040q40 60 0 120M500 1000q60 100 0 200M560 960q80 140 0 280\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"float\"><g transform=\"translate(600 800) scale(0.55)\"><g stroke=\"#0b1d3a\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g><g stroke=\"#ffffff\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g></g></g><g class=\"float\"><g transform=\"translate(900 900) scale(0.45)\"><g stroke=\"#0b1d3a\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g><g stroke=\"#ffffff\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g></g></g><g class=\"float\"><g transform=\"translate(420 700) scale(0.4)\"><g stroke=\"#0b1d3a\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g><g stroke=\"#ffffff\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"><path transform=\"rotate(0)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(60)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(120)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(180)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(240)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/><path transform=\"rotate(300)\" d=\"M0 0V-100M0-55L-28-85M0-55L28-85\"/></g></g></g><g data-char=\"boy\" data-x=\"220\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-out",
+   "voiceover": "Deci, dacă zăpada scârțâie, afară e ger serios. La tine scârțâie azi?",
+   "voiceover_en": "So if the snow squeaks, it's seriously freezing outside. Is it squeaking where you are today?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(540 1150)\"><circle cx=\"0\" cy=\"250\" r=\"150\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"40\" r=\"105\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"-35\" cy=\"20\" r=\"11\" fill=\"#0b1d3a\"/><circle cx=\"35\" cy=\"20\" r=\"11\" fill=\"#0b1d3a\"/><path d=\"M0 45l60 15-60 12z\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-110 120h220\" stroke=\"#ff6b6b\" stroke-width=\"30\" stroke-linecap=\"round\"/><circle cx=\"0\" cy=\"210\" r=\"12\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"270\" r=\"12\" fill=\"#0b1d3a\"/></g></g><g data-char=\"girl\" data-x=\"230\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"cheer\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g><g data-char=\"boy\" data-x=\"850\" data-y=\"1770\" data-s=\"0.9\" data-pose=\"wave\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "De ce **scârțâie** zăpada?",
+  "text_en": "Why does snow squeak?"
+ },
+ "caption": "Zăpada care scârțâie îți spune cât de frig e afară ❄️\nȘtiai că sub aproximativ -10°C cristalele de gheață se sfărâmă sub ghete?\nLa tine scârțâie zăpada azi?",
+ "first_comment": "Ați observat liniștea ciudată de după o ninsoare? Acum știți de ce 😄",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#zapada",
+  "#iarna",
+  "#stiinta",
+  "#deceoare"
+ ],
+ "fact_check": [
+  {
+   "claim": "Snow squeaks/creaks underfoot when it is very cold, roughly below -10°C (14°F); presented with 'cam' (roughly).",
+   "sources": [
+    "https://cimss.ssec.wisc.edu/wxwise/squeak.html",
+    "https://www.mprnews.org/story/2010/01/05/why-does-snow-squeak-underfoot",
+    "https://www.theweathernetwork.com/en/news/nature/animals/the-sound-of-snow-different-temperatures-winter-weather"
+   ]
+  },
+  {
+   "claim": "In very cold snow the ice crystals are crushed/broken (and rub against each other) under the boot, which makes the squeaking sound.",
+   "sources": [
+    "https://cimss.ssec.wisc.edu/wxwise/squeak.html",
+    "https://www.mprnews.org/story/2010/01/05/why-does-snow-squeak-underfoot",
+    "https://www.theweathernetwork.com/en/news/nature/animals/the-sound-of-snow-different-temperatures-winter-weather",
+    "https://www.scientificamerican.com/article/why-does-snow-squeak-when-stepped-on/"
+   ]
+  },
+  {
+   "claim": "Closer to freezing, the crystals have a thin liquid-like/water layer (from boot pressure or near-melting) that lubricates them so they slide and the snow doesn't squeak.",
+   "sources": [
+    "https://www.livescience.com/physics-mathematics/why-does-snow-squeak-when-you-walk-on-it",
+    "https://www.mprnews.org/story/2010/01/05/why-does-snow-squeak-underfoot",
+    "https://cimss.ssec.wisc.edu/wxwise/squeak.html"
+   ]
+  },
+  {
+   "claim": "Snow is made of ice crystals with air spaces between them.",
+   "sources": [
+    "https://www.foxweather.com/learn/why-its-quieter-after-a-snowstorm",
+    "https://www.accuweather.com/en/weather-news/why-does-it-become-so-quiet-after-a-fresh-snowfall/70000676"
+   ]
+  },
+  {
+   "claim": "Fresh, fluffy snow is porous and absorbs sound, which is why it is quiet after a snowfall; packed or icy snow reflects sound.",
+   "sources": [
+    "https://www.foxweather.com/learn/why-its-quieter-after-a-snowstorm",
+    "https://www.accuweather.com/en/weather-news/why-does-it-become-so-quiet-after-a-fresh-snowfall/70000676",
+    "https://cimss.ssec.wisc.edu/wxwise/squeak.html"
+   ]
+  }
+ ],
+ "sources": [
+  "https://cimss.ssec.wisc.edu/wxwise/squeak.html",
+  "https://www.mprnews.org/story/2010/01/05/why-does-snow-squeak-underfoot",
+  "https://www.theweathernetwork.com/en/news/nature/animals/the-sound-of-snow-different-temperatures-winter-weather",
+  "https://www.livescience.com/physics-mathematics/why-does-snow-squeak-when-you-walk-on-it",
+  "https://www.scientificamerican.com/article/why-does-snow-squeak-when-stepped-on/",
+  "https://www.foxweather.com/learn/why-its-quieter-after-a-snowstorm",
+  "https://www.accuweather.com/en/weather-news/why-does-it-become-so-quiet-after-a-fresh-snowfall/70000676"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Evergreen science 'why' topic matching the mainstream explanation (threshold given as approximate, 'cam sub minus zece grade'). No news, weather forecasts, accidents or official decisions; no politics, religion, ethnic groups, brands, logos, real people or copyrighted characters (generic cartoon kids and a generic snowman). Nothing unsafe to copy (just walking on snow). Correct comma-below diacritics."
+ }
+}
