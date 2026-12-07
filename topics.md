@@ -16,7 +16,7 @@ Add new topics at the end when it runs low.
 - [ ] money-life: Cât te costă aparatele lăsate în stand-by?
 - [ ] nature: Lacul Roșu: pădurea scufundată de sub apă
 - [ ] history: Henri Coandă și efectul care îi poartă numele
-- [ ] traditions: De ce împodobim bradul de Crăciun?
+- [x] traditions: De ce împodobim bradul de Crăciun? (mere → globuri de sticlă, Lauscha)
 - [ ] science-why: De ce se aburesc geamurile iarna?
 - [ ] romania: Transfăgărășan: drumul numit „cel mai frumos din lume”
 - [ ] ai-tech: 4 semne că un mesaj pe telefon e o țeapă
