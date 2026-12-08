@@ -1,0 +1,150 @@
+{
+ "title": "Dracula n-a locuit niciodată la Bran",
+ "title_en": "Dracula never lived at Bran Castle",
+ "summary_en": "Bran Castle, on a rocky hill near Brașov, is famous around the world as 'Dracula's Castle', but the link is a tourism myth. The castle was built by the Saxons of Brașov between 1377 and 1388, so it is more than 600 years old. Bram Stoker, the Irish author of the novel Dracula, is not known to have ever visited Romania, and Bran Castle is not mentioned anywhere in his book. Historians also agree that the real Vlad the Impaler never lived there. The castle's real famous resident was Queen Marie of Romania: in 1920 the city of Brașov gave her the castle, and she turned it into her summer home.",
+ "pillar": "romania",
+ "series": "ROMÂNIA",
+ "publish_at": "2026-12-09T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller busting a famous myth, a little playful mystery at the start, then a friendly 'aha', natural pace",
+ "explain_en": "Scene 1 (mountains at night, camera looks up): a white castle with red roofs on a grey rock, a pulsing moon and a floating cartoon bat; the boy looks amazed. Hook title: 'Dracula never lived HERE?' Voice: Dracula's Castle? Dracula never lived at Bran! Scene 2 (mountains by day): the boy points at the castle: it's over 600 years old and sits on a rock near Brașov. Scene 3 (room at night, GHICEȘTE! quiz): the boy thinks next to an open book with a big question mark: did the author of the novel Dracula ever visit Romania? A) Yes, he went there B) No, never, with the countdown ring. Scene 4 (bright close-up): answer B turns green; the book appears with a big red X shaking over it, the girl shrugs: no evidence he ever came here, and Bran isn't even in the book. Scene 5 (forest by day): a small castle in the distance and a dotted path drawing past it, the boy shrugs: and Vlad the Impaler? Historians say he didn't live here either. Scene 6 (sunset close-up, big text '1920'): a golden crown pops in and a golden key floats, the boy cheers: the real lady of the castle was a queen; in 1920 Brașov gave the castle to Queen Marie. Scene 7 (mountains at sunset): the castle with a pulsing crown above it, the girl cheers and the boy waves: it was her summer home. Have you been to Bran?",
+ "why_this_topic": "It's the next unchecked topic in topics.md and the 'romania' pillar is due after two traditions reels and one science reel (Moș Nicolae, snow, Christmas tree). CLAUDE.md lists 'myths busted (Dracula, Bran)' as a best performer for this audience, and Bran is a top December destination (winter/Christmas trips to Brașov), so the curiosity gap ('Dracula's Castle without Dracula?') is strong. This week's Romanian news is mostly snow warnings (yellow code for snow on 7 Dec), and we already did a snow reel on 7 Dec, so a fresh pillar is better. Evergreen, no news, no politics.",
+ "scenes": [
+  {
+   "bg": "mountains",
+   "time": "night",
+   "camera": "pan-up",
+   "title": "Dracula n-a locuit **aici**?",
+   "voiceover": "Castelul lui Dracula? Dracula n-a locuit niciodată la Bran!",
+   "voiceover_en": "Dracula's Castle? Dracula never lived at Bran!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(250 640) scale(1.15)\"><path d=\"M-40 600L40 420L120 380L380 370L470 430L540 600Z\" fill=\"#8a8f99\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"80\" y=\"180\" width=\"340\" height=\"200\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"80,180 250,90 420,180\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"110\" width=\"110\" height=\"270\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"30,110 95,10 160,110\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"330\" y=\"70\" width=\"110\" height=\"310\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"320,70 385,-40 450,70\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g fill=\"#0b1d3a\"><rect x=\"80\" y=\"170\" width=\"30\" height=\"45\"/><rect x=\"370\" y=\"130\" width=\"30\" height=\"45\"/><rect x=\"190\" y=\"230\" width=\"28\" height=\"40\"/><rect x=\"280\" y=\"230\" width=\"28\" height=\"40\"/><path d=\"M215 380v-60q35-30 70 0v60z\"/></g></g><g class=\"float\"><g transform=\"translate(860 700) scale(1.3)\"><path d=\"M0 0q-30-40-80-30q20 15 10 35q-25-10-40 10q40 0 60 25q20-25 50-40zM0 0q30-40 80-30q-20 15-10 35q25-10 40 10q-40 0-60 25q-20-25-50-40z\" fill=\"#5b3a8a\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "mountains",
+   "time": "day",
+   "camera": "zoom-in",
+   "voiceover": "Castelul are peste șase sute de ani și stă pe o stâncă, lângă Brașov.",
+   "voiceover_en": "The castle is more than six hundred years old and sits on a rock, near Brașov.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(470 640) scale(1.0)\"><path d=\"M-40 600L40 420L120 380L380 370L470 430L540 600Z\" fill=\"#8a8f99\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"80\" y=\"180\" width=\"340\" height=\"200\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"80,180 250,90 420,180\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"110\" width=\"110\" height=\"270\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"30,110 95,10 160,110\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"330\" y=\"70\" width=\"110\" height=\"310\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"320,70 385,-40 450,70\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g fill=\"#0b1d3a\"><rect x=\"80\" y=\"170\" width=\"30\" height=\"45\"/><rect x=\"370\" y=\"130\" width=\"30\" height=\"45\"/><rect x=\"190\" y=\"230\" width=\"28\" height=\"40\"/><rect x=\"280\" y=\"230\" width=\"28\" height=\"40\"/><path d=\"M215 380v-60q35-30 70 0v60z\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "static",
+   "voiceover": "Dar autorul romanului Dracula a fost vreodată în România? Ce crezi?",
+   "voiceover_en": "But did the author of the novel Dracula ever visit Romania? What do you think?",
+   "quiz": {
+    "options": [
+     "Da, a fost acolo",
+     "Nu, niciodată"
+    ],
+    "options_en": [
+     "Yes, he went there",
+     "No, never"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(760 1150)\"><rect x=\"-170\" y=\"-110\" width=\"170\" height=\"230\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"-110\" width=\"170\" height=\"230\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-140-60h110M-140-20h110M-140 20h80M30-60h110M30-20h110M30 20h90\" stroke=\"#8a8f99\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(760 880)\"><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"10\" cy=\"80\" r=\"15\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"290\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "voiceover": "Nu! Nicio dovadă că a fost aici. Branul nici nu apare în carte.",
+   "voiceover_en": "No! No evidence he was ever here. Bran isn't even in the book.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(760 1050)\"><rect x=\"-170\" y=\"-110\" width=\"170\" height=\"230\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"0\" y=\"-110\" width=\"170\" height=\"230\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-140-60h110M-140-20h110M-140 20h80M30-60h110M30-20h110M30 20h90\" stroke=\"#8a8f99\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></g><g class=\"shake\"><g transform=\"translate(760 1050)\"><path d=\"M-110-110l220 220M110-110l-220 220\" stroke=\"#0b1d3a\" stroke-width=\"34\" stroke-linecap=\"round\"/><path d=\"M-110-110l220 220M110-110l-220 220\" stroke=\"#ff6b6b\" stroke-width=\"18\" stroke-linecap=\"round\"/></g></g><g data-char=\"girl\" data-x=\"270\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>"
+  },
+  {
+   "bg": "forest",
+   "time": "day",
+   "camera": "pan-right",
+   "voiceover": "Și Vlad Țepeș? Istoricii spun că nici el n-a locuit aici.",
+   "voiceover_en": "And Vlad the Impaler? Historians say he didn't live here either.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(640 900) scale(0.65)\"><path d=\"M-40 600L40 420L120 380L380 370L470 430L540 600Z\" fill=\"#8a8f99\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"80\" y=\"180\" width=\"340\" height=\"200\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"80,180 250,90 420,180\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"110\" width=\"110\" height=\"270\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"30,110 95,10 160,110\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"330\" y=\"70\" width=\"110\" height=\"310\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"320,70 385,-40 450,70\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g fill=\"#0b1d3a\"><rect x=\"80\" y=\"170\" width=\"30\" height=\"45\"/><rect x=\"370\" y=\"130\" width=\"30\" height=\"45\"/><rect x=\"190\" y=\"230\" width=\"28\" height=\"40\"/><rect x=\"280\" y=\"230\" width=\"28\" height=\"40\"/><path d=\"M215 380v-60q35-30 70 0v60z\"/></g></g><g class=\"draw\"><path d=\"M60 1450C300 1380 450 1450 600 1400S900 1300 1060 1340\" stroke=\"#9b6845\" stroke-width=\"16\" stroke-dasharray=\"40 30\" stroke-linecap=\"round\" fill=\"none\"/></g><g data-char=\"boy\" data-x=\"270\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "big": "**1920**",
+   "voiceover": "Stăpâna adevărată? O regină! În o mie nouă sute douăzeci, Brașovul l-a dăruit reginei Maria.",
+   "voiceover_en": "The real lady of the castle? A queen! In nineteen twenty, Brașov gave it to Queen Marie.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(720 900) scale(1.3)\"><path d=\"M-110 50L-120-60L-60-10L0-90L60-10L120-60L110 50Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"10\" r=\"16\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"-65\" cy=\"20\" r=\"11\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"65\" cy=\"20\" r=\"11\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"float\"><g transform=\"translate(740 1220)\"><circle cx=\"-70\" cy=\"0\" r=\"40\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"26\"/><circle cx=\"-70\" cy=\"0\" r=\"40\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"12\"/><path d=\"M-30 0h150M90 0v35M120 0v35\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M-30 0h150M90 0v35M120 0v35\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "mountains",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "voiceover": "A fost casa ei de vară. Tu ai fost la Bran?",
+   "voiceover_en": "It was her summer home. Have you been to Bran?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(300 760) scale(0.9)\"><path d=\"M-40 600L40 420L120 380L380 370L470 430L540 600Z\" fill=\"#8a8f99\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"80\" y=\"180\" width=\"340\" height=\"200\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"80,180 250,90 420,180\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"40\" y=\"110\" width=\"110\" height=\"270\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"30,110 95,10 160,110\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"330\" y=\"70\" width=\"110\" height=\"310\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"320,70 385,-40 450,70\" fill=\"#c8462b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g fill=\"#0b1d3a\"><rect x=\"80\" y=\"170\" width=\"30\" height=\"45\"/><rect x=\"370\" y=\"130\" width=\"30\" height=\"45\"/><rect x=\"190\" y=\"230\" width=\"28\" height=\"40\"/><rect x=\"280\" y=\"230\" width=\"28\" height=\"40\"/><path d=\"M215 380v-60q35-30 70 0v60z\"/></g></g><g class=\"pulse\"><g transform=\"translate(540 600) scale(0.8)\"><path d=\"M-110 50L-120-60L-60-10L0-90L60-10L120-60L110 50Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"10\" r=\"16\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"-65\" cy=\"20\" r=\"11\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"65\" cy=\"20\" r=\"11\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"girl\" data-x=\"170\" data-y=\"1770\" data-s=\"0.8\" data-pose=\"cheer\" data-shirt=\"#ff6b6b\"></g><g data-char=\"boy\" data-x=\"910\" data-y=\"1770\" data-s=\"0.85\" data-pose=\"wave\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "Dracula n-a locuit **aici**",
+  "text_en": "Dracula never lived here"
+ },
+ "caption": "Toată lumea îi spune „Castelul lui Dracula”… dar Dracula n-a locuit niciodată la Bran 🏰\nAdevărata stăpână a castelului a fost o regină.\nTu ai fost la Bran?",
+ "first_comment": "Ce alt mit despre România vrei să-l verificăm?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#castelulbran",
+  "#bran",
+  "#brasov",
+  "#dracula"
+ ],
+ "fact_check": [
+  {
+   "claim": "Bran Castle was built by the Saxons of Brașov: privilege granted in 1377, completed by 1388, so it is more than 600 years old; it stands on a rocky hill near Brașov.",
+   "sources": [
+    "https://www.britannica.com/topic/Bran-Castle",
+    "https://www.bran-castle.com/en/cronologia-istorica/",
+    "https://en.wikipedia.org/wiki/Bran_Castle"
+   ]
+  },
+  {
+   "claim": "Bram Stoker, author of the novel Dracula, is not known to have ever visited Romania/Transylvania (no evidence he did).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bran_Castle",
+    "https://www.britannica.com/topic/Bran-Castle",
+    "https://www.nationalgeographic.com/travel/article/dracula-castle-things-to-do-brasov-transylvania"
+   ]
+  },
+  {
+   "claim": "Bran Castle is not mentioned in the novel Dracula; there is no evidence Stoker knew of it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bran_Castle",
+    "https://www.romaniatourism.com/press-famous-haunts-draculas-castle.html"
+   ]
+  },
+  {
+   "claim": "Historians agree Vlad III (Vlad Țepeș) never lived in Bran Castle (the old story that he was imprisoned there is not accepted by historians).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bran_Castle",
+    "https://www.britannica.com/topic/Bran-Castle",
+    "https://www.bran-castle.com/en/cronologia-istorica/",
+    "https://www.romaniatourism.com/press-famous-haunts-draculas-castle.html"
+   ]
+  },
+  {
+   "claim": "In 1920 the city of Brașov gave Bran Castle to Queen Marie of Romania, who made it a (summer) royal residence.",
+   "sources": [
+    "https://www.bran-castle.com/en/cronologia-istorica/",
+    "https://www.britannica.com/topic/Bran-Castle",
+    "https://en.wikipedia.org/wiki/Bran_Castle"
+   ]
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Bran_Castle",
+  "https://www.britannica.com/topic/Bran-Castle",
+  "https://www.bran-castle.com/en/cronologia-istorica/",
+  "https://www.nationalgeographic.com/travel/article/dracula-castle-things-to-do-brasov-transylvania",
+  "https://www.romaniatourism.com/press-famous-haunts-draculas-castle.html"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral myth-busting about a public museum and a 19th-century novel (public domain, 1897). No politics: the 1960s-70s communist-era tourism marketing angle was left out entirely; Vlad Țepeș is mentioned only as a medieval historical figure in one neutral sentence, with no violence or gore; Queen Marie is named only as the castle's historical resident (neutral, documented fact), not drawn — the art shows only a crown and a key, and all characters are the generic narrator boy and girl. No vampire character or film likeness is drawn (only a generic cartoon bat), no brands, logos, flags or real photos. Disputed claims dropped: Vlad's alleged imprisonment at Bran (historians now place it in Hungary), the castle's 13th-century wooden predecessor, visitor numbers (not confirmed), and the exact pass where Stoker set his castle. Safe wording used: 'nu există nicio dovadă' and 'istoricii spun'. Comma-below diacritics (ș, ț)."
+ }
+}
