@@ -8,7 +8,7 @@ Add new topics at the end when it runs low.
 - [x] science-why: De ce scârțâie zăpada sub picioare?
 - [x] romania: Castelul Bran: Dracula n-a locuit niciodată acolo
 - [ ] ai-tech: Cum „ghicește” AI-ul următorul cuvânt?
-- [ ] nature: Peștera Scărișoara: un ghețar de mii de ani sub pământ
+- [x] nature: Peștera Scărișoara: un ghețar de mii de ani sub pământ
 - [ ] history: Petrache Poenaru și stiloul (brevetul din 1827)
 - [ ] traditions: De unde vine colindatul? (pe lista UNESCO)
 - [ ] science-why: De ce fiecare fulg de zăpadă are șase colțuri?
