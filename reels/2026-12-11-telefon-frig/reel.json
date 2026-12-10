@@ -1,0 +1,165 @@
+{
+ "title": "De ce se descarcă telefonul la frig?",
+ "title_en": "Why does your phone die in the cold?",
+ "summary_en": "Phones run on lithium-ion batteries, which make electricity through chemical reactions. In the cold those reactions slow down, so the battery can't deliver power as easily, the percentage drops fast and the phone may even switch itself off. The surprising part is that the energy is not lost: once the phone warms up again, normal battery life comes back. Phone makers design phones to work best at roughly 0 to 35 °C. The safe fix is to keep the phone in an inside pocket close to your body and, if it gets ice-cold, let it warm up slowly instead of putting it on a radiator or using a hair dryer.",
+ "pillar": "science-why",
+ "series": "DE CE?",
+ "publish_at": "2026-12-11T19:00:00+02:00",
+ "voice_style": "warm, friendly Romanian storyteller with a little playful surprise at the start, clear and calm in the explanation, a helpful everyday-tip tone at the end, natural pace",
+ "explain_en": "Scene 1 (snowy day, slow zoom-in): a big phone with an almost empty red battery shakes in the snow, snowflakes float, the boy in a winter hat looks amazed. Hook title: 'Why does your phone DIE in the cold?' Voice: did you know your phone drains much faster outside in winter? Scene 2 (snow, pan right): the boy walks in the frost and the phone pops up with a dark screen and a red X: you go out with half a battery and suddenly it switches off. Scene 3 (GHICEȘTE! quiz, night close-up): the boy thinks next to the dead phone and a big question mark: where did the energy go? A) It's gone for good B) It's still there, with the countdown ring. Scene 4 (bright close-up): answer B turns green; the girl presents a big cut-away battery with blue particles wobbling slowly and a snowflake pulsing: it's still there, chemical reactions in the battery slow down in the cold. Scene 5 (close-up, big text '0–35 °C'): a thermometer grows between a snowflake and a sun while the boy points: many phones are made to work at roughly 0 to 35 degrees. Scene 6 (indoors at sunset): a radiator with a big red X and a small phone with a green battery floating near the boy: keep it in an inside pocket and don't put it on the radiator, let it warm slowly. Scene 7 (snowy sunset): the phone is back to a green battery, the girl cheers, the boy waves: once warm the battery recovers. Has your phone ever switched off in the frost?",
+ "why_this_topic": "Romania is in a cold, snowy week (ANM forecasts snow and frost through mid-December, mountain lows near -14 °C), so almost everyone is seeing their phone battery drop outdoors right now: a very relatable, timely 'why'. Phone tricks and everyday 'why' questions are listed as best performers for this audience. It is the 'science-why' topic already in topics.md and does not repeat the snow-squeak or ice-cave reels (different subject: phones, not snow). The quiz has a strong surprise (the energy is still there). Evergreen, no news angle, no politics, no brands.",
+ "scenes": [
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "De ce **moare** telefonul la frig?",
+   "voiceover": "Știai că telefonul se descarcă mult mai repede iarna, afară?",
+   "voiceover_en": "Did you know your phone drains much faster outside in winter?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"shake\"><g transform=\"translate(540 1020) scale(1.15)\"><rect x=\"-150\" y=\"-280\" width=\"300\" height=\"560\" rx=\"44\" fill=\"#3a3f55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-122\" y=\"-238\" width=\"244\" height=\"460\" rx=\"20\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cy=\"248\" r=\"14\" fill=\"#0b1d3a\"/><rect x=\"-75\" y=\"-40\" width=\"140\" height=\"80\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"65\" y=\"-18\" width=\"18\" height=\"36\" rx=\"5\" fill=\"#0b1d3a\"/><rect x=\"-65\" y=\"-30\" width=\"14\" height=\"60\" rx=\"6\" fill=\"#ff6b6b\"/></g></g><g class=\"float\"><g transform=\"translate(250 640) scale(0.9)\"><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#0b1d3a\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(850 760) scale(0.7)\"><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#0b1d3a\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1770\" data-s=\"0.72\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "pan-right",
+   "voiceover": "Ieși pe ger cu bateria pe jumătate și, deodată, telefonul se închide singur.",
+   "voiceover_en": "You go out in the frost with the battery half full and, suddenly, the phone switches itself off.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(720 1080) scale(0.75)\"><rect x=\"-150\" y=\"-280\" width=\"300\" height=\"560\" rx=\"44\" fill=\"#3a3f55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-122\" y=\"-238\" width=\"244\" height=\"460\" rx=\"20\" fill=\"#1b2740\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cy=\"248\" r=\"14\" fill=\"#0b1d3a\"/><path d=\"M-60-60L60 60M60-60L-60 60\" stroke=\"#ff6b6b\" stroke-width=\"22\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(880 620) scale(0.6)\"><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#0b1d3a\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"280\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"walk\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "night",
+   "camera": "static",
+   "voiceover": "Dar unde a dispărut energia? Ce crezi?",
+   "voiceover_en": "But where did the energy go? What do you think?",
+   "quiz": {
+    "options": [
+     "S-a pierdut de tot",
+     "E tot acolo"
+    ],
+    "options_en": [
+     "It's gone for good",
+     "It's still there"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(760 1230) scale(0.7)\"><rect x=\"-150\" y=\"-280\" width=\"300\" height=\"560\" rx=\"44\" fill=\"#3a3f55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-122\" y=\"-238\" width=\"244\" height=\"460\" rx=\"20\" fill=\"#1b2740\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cy=\"248\" r=\"14\" fill=\"#0b1d3a\"/></g><g class=\"pulse\"><g transform=\"translate(760 1230)\"><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"10\" cy=\"80\" r=\"15\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "voiceover": "E tot acolo! În baterie au loc reacții chimice, iar frigul le încetinește.",
+   "voiceover_en": "It's still there! Chemical reactions happen inside the battery, and the cold slows them down.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(560 1050)\"><rect x=\"-260\" y=\"-130\" width=\"500\" height=\"260\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"240\" y=\"-50\" width=\"40\" height=\"100\" rx=\"10\" fill=\"#0b1d3a\"/><path d=\"M0-110V110\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-dasharray=\"18 14\"/></g><g transform=\"translate(560 1050)\"><g class=\"wobble\"><circle cx=\"-180\" cy=\"-50\" r=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"-110\" cy=\"40\" r=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"-60\" cy=\"-70\" r=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"60\" r=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"130\" cy=\"-40\" r=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"180\" cy=\"50\" r=\"18\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"pulse\"><g transform=\"translate(880 820) scale(0.8)\"><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#0b1d3a\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"girl\" data-x=\"200\" data-y=\"1770\" data-s=\"0.78\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "static",
+   "big": "**0–35** °C",
+   "voiceover": "Multe telefoane sunt făcute pentru cam zero până la treizeci și cinci de grade.",
+   "voiceover_en": "Many phones are made for roughly zero to thirty-five degrees.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><g transform=\"translate(560 1150)\"><rect x=\"-40\" y=\"-320\" width=\"80\" height=\"400\" rx=\"40\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-18\" y=\"-120\" width=\"36\" height=\"200\" fill=\"#ff6b6b\"/><circle cy=\"130\" r=\"80\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(330 900) scale(0.9)\"><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#0b1d3a\" stroke-width=\"22\" stroke-linecap=\"round\"/><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(800 900)\"><circle r=\"60\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0-95v-30M0 95v30M-95 0h-30M95 0h30M-68-68l-20-20M68 68l20 20M-68 68l-20 20M68-68l20-20\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1780\" data-s=\"0.65\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "voiceover": "Ține-l în buzunarul interior, lângă corp. Nu-l pune pe calorifer, lasă-l să se încălzească încet.",
+   "voiceover_en": "Keep it in your inside pocket, close to your body. Don't put it on the radiator, let it warm up slowly.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(760 1230)\"><rect x=\"-170\" y=\"-130\" width=\"340\" height=\"230\" rx=\"20\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-110-110V80M-55-110V80M0-110V80M55-110V80M110-110V80\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-190\" y=\"100\" width=\"380\" height=\"30\" rx=\"10\" fill=\"#cfd8e6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><g transform=\"translate(760 1150)\"><path d=\"M-110-110L110 110M110-110L-110 110\" stroke=\"#0b1d3a\" stroke-width=\"40\" stroke-linecap=\"round\"/><path d=\"M-110-110L110 110M110-110L-110 110\" stroke=\"#ff6b6b\" stroke-width=\"24\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(330 860) scale(0.35)\"><rect x=\"-150\" y=\"-280\" width=\"300\" height=\"560\" rx=\"44\" fill=\"#3a3f55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-122\" y=\"-238\" width=\"244\" height=\"460\" rx=\"20\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cy=\"248\" r=\"14\" fill=\"#0b1d3a\"/><rect x=\"-75\" y=\"-40\" width=\"140\" height=\"80\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"65\" y=\"-18\" width=\"18\" height=\"36\" rx=\"5\" fill=\"#0b1d3a\"/><rect x=\"-65\" y=\"-30\" width=\"72\" height=\"60\" rx=\"6\" fill=\"#6bd16b\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "voiceover": "La căldură, bateria își revine. Ție ți s-a închis vreodată telefonul pe ger?",
+   "voiceover_en": "Once it's warm, the battery recovers. Has your phone ever switched off on you in the frost?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(540 1050) scale(0.85)\"><rect x=\"-150\" y=\"-280\" width=\"300\" height=\"560\" rx=\"44\" fill=\"#3a3f55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-122\" y=\"-238\" width=\"244\" height=\"460\" rx=\"20\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cy=\"248\" r=\"14\" fill=\"#0b1d3a\"/><rect x=\"-75\" y=\"-40\" width=\"140\" height=\"80\" rx=\"12\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"65\" y=\"-18\" width=\"18\" height=\"36\" rx=\"5\" fill=\"#0b1d3a\"/><rect x=\"-65\" y=\"-30\" width=\"72\" height=\"60\" rx=\"6\" fill=\"#6bd16b\"/></g></g><g data-char=\"girl\" data-x=\"180\" data-y=\"1770\" data-s=\"0.72\" data-pose=\"cheer\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g><g data-char=\"boy\" data-x=\"900\" data-y=\"1770\" data-s=\"0.78\" data-pose=\"wave\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "Telefonul **moare** la frig?",
+  "text_en": "Does your phone die in the cold?"
+ },
+ "caption": "Bateria nu se golește la frig, doar „adoarme” 🥶\nȚine telefonul aproape de corp și lasă-l să se încălzească încet, nu pe calorifer.\nȚie ți s-a închis vreodată telefonul pe ger?",
+ "first_comment": "Ce alt „de ce?” din iarnă vrei să-ți explicăm?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#telefon",
+  "#baterie",
+  "#iarna",
+  "#frig",
+  "#stiinta"
+ ],
+ "fact_check": [
+  {
+   "claim": "Phone batteries drain faster in the cold and a very cold phone can switch itself off.",
+   "sources": [
+    "https://support.apple.com/en-us/118431",
+    "https://www.cbsnews.com/minnesota/news/why-do-cell-phones-die-in-the-cold/",
+    "https://www.theweathernetwork.com/en/news/lifestyle/travel/why-phones-die-in-the-cold",
+    "https://www.farmersalmanac.com/phone-battery-cold-weather"
+   ]
+  },
+  {
+   "claim": "The reason: the chemical/electrochemical reactions inside the lithium-ion battery slow down in the cold (internal resistance rises), so it can't deliver energy as easily.",
+   "sources": [
+    "https://www.cbsnews.com/minnesota/news/why-do-cell-phones-die-in-the-cold/",
+    "https://www.theweathernetwork.com/en/news/lifestyle/travel/why-phones-die-in-the-cold"
+   ]
+  },
+  {
+   "claim": "The energy is not lost: battery life returns to normal when the phone warms up again.",
+   "sources": [
+    "https://support.apple.com/en-us/118431",
+    "https://www.farmersalmanac.com/phone-battery-cold-weather",
+    "https://www.cbsnews.com/minnesota/news/why-do-cell-phones-die-in-the-cold/"
+   ]
+  },
+  {
+   "claim": "Phones are designed to work at roughly 0 to 35 °C ambient temperature ('multe telefoane', 'cam').",
+   "sources": [
+    "https://support.apple.com/en-us/118431",
+    "https://www.theweathernetwork.com/en/news/lifestyle/travel/why-phones-die-in-the-cold"
+   ]
+  },
+  {
+   "claim": "Keep the phone in an inside pocket close to the body in the cold.",
+   "sources": [
+    "https://www.cbsnews.com/minnesota/news/why-do-cell-phones-die-in-the-cold/",
+    "https://www.theweathernetwork.com/en/news/lifestyle/travel/why-phones-die-in-the-cold",
+    "https://www.farmersalmanac.com/phone-battery-cold-weather"
+   ]
+  },
+  {
+   "claim": "Don't warm an ice-cold phone on a radiator or with a hair dryer; let it warm up slowly.",
+   "sources": [
+    "https://www.theweathernetwork.com/en/news/lifestyle/travel/why-phones-die-in-the-cold",
+    "https://www.farmersalmanac.com/phone-battery-cold-weather"
+   ]
+  },
+  {
+   "claim": "Timeliness: ANM forecasts a cold spell with snow in Romania through mid/late December 2026.",
+   "sources": [
+    "https://www.digi24.ro/meteo/zapada-si-vant-puternic-la-munte-cat-va-dura-valul-de-frig-si-ninsori-anuntul-anm-vremea-se-schimba-radical-3509347",
+    "https://financiarul.ro/actuale/anm-vremea-va-fi-mai-rece-decat-in-mod-obisnuit-in-urmatoarele-doua-saptamani/"
+   ]
+  }
+ ],
+ "sources": [
+  "https://support.apple.com/en-us/118431",
+  "https://www.cbsnews.com/minnesota/news/why-do-cell-phones-die-in-the-cold/",
+  "https://www.theweathernetwork.com/en/news/lifestyle/travel/why-phones-die-in-the-cold",
+  "https://www.farmersalmanac.com/phone-battery-cold-weather",
+  "https://www.digi24.ro/meteo/zapada-si-vant-puternic-la-munte-cat-va-dura-valul-de-frig-si-ninsori-anuntul-anm-vremea-se-schimba-radical-3509347",
+  "https://financiarul.ro/actuale/anm-vremea-va-fi-mai-rece-decat-in-mod-obisnuit-in-urmatoarele-doua-saptamani/"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Everyday science/tech 'why' question. No politics, religion, ethnic groups, news events or prices. No brands: the phone is a generic cartoon with no logo, no maker named in the reel or caption (a maker's support page is only used as a source). Characters are the generic narrator boy and girl. The tip is a safe one (keep the phone close to the body, warm slowly, don't put it on a radiator), so nothing unsafe to copy; no medical, legal or investment advice. Dropped claims I could not confirm with 2 sources: exact % loss at given temperatures, 'charging below freezing damages the battery', condensation details. Safe wording: 'multe telefoane', 'cam zero până la treizeci și cinci de grade'. Comma-below diacritics (ș, ț)."
+ }
+}

@@ -23,7 +23,7 @@ Add new topics at the end when it runs low.
 - [ ] nature: Trovanții: „pietrele care cresc” de la Costești
 - [ ] romania: Salina Turda: parc de distracții la 100 de metri sub pământ
 - [ ] history: Hermann Oberth, părintele rachetelor, născut lângă Sibiu
-- [ ] science-why: De ce se descarcă telefonul mai repede la frig?
+- [x] science-why: De ce se descarcă telefonul mai repede la frig?
 - [ ] romania: Cimitirul Vesel din Săpânța
 - [ ] money-life: Regula 50/30/20 pentru salariu
 - [ ] nature: Delta Dunării: casa pelicanilor
