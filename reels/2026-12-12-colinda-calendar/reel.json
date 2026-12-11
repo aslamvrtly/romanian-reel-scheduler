@@ -1,0 +1,154 @@
+{
+ "title": "Ce are colinda cu calendarul?",
+ "title_en": "What do carols have to do with the calendar?",
+ "summary_en": "In Romania, carollers go from house to house on Christmas Eve, singing for each family, and the hosts thank them with gifts. The surprise is in the word itself: 'colindă' goes back to the Latin 'calendae', the Romans' name for the first day of every month (it reached Romanian through Old Slavic 'kolenda'). The same Latin word gave us 'calendar': debts were due on the first of the month and written in an account book called a 'kalendarium'. So a Christmas carol and the calendar on your wall are word cousins. And the tradition is world heritage: the men's group carolling ('colindatul în ceată bărbătească') has been on UNESCO's intangible heritage list since 2013.",
+ "pillar": "traditions",
+ "series": "TRADIȚII",
+ "publish_at": "2026-12-12T19:00:00+02:00",
+ "voice_style": "warm, cosy Romanian storyteller with a festive winter-evening feel, playful surprise on the calendar reveal, natural pace, not over-excited",
+ "explain_en": "Scene 1 (snowy night, slow zoom-in): a big wall calendar pops up with its first day circled in orange; below, the boy (orange winter hat) looks amazed and a man in a blue hat waves. Hook title: 'What do CAROLS have to do with the calendar?' Voice: did you know that when you go carolling you use a word from Roman times? Scene 2 (village at night, pan right): the man and the boy walk past the red-roofed houses with a floating lantern, and a round 'colac' bread pops up: on Christmas Eve carollers go from house to house and the hosts give them gifts. Scene 3 (GHICEȘTE! quiz, room): the boy thinks next to a pulsing question mark: the word 'colindă' has a relative you see every day, which one? A) The calendar B) The hill ('colina'). Scene 4 (bright close-up): answer A turns green; the girl presents the big calendar with the first day circled: same root, the Latin 'calendae', the first day of each month for the Romans. Scene 5 (sunset close-up, big text 'The FIRST day of the month'): an open ledger with gold coins sliding up and the man pointing: debts were paid that day and written in a ledger, which gave us the word 'calendar'. Scene 6 (village night, zoom-out, big text 'UNESCO, 2013'): a gold medal pops up, the man cheers and the boy is amazed: since 2013 men's group carolling is on the UNESCO list. Scene 7 (snowy sunset): the boy waves, the girl cheers, a colac floats: do you still go carolling? Tell us your favourite carol!",
+ "why_this_topic": "Mid-December in Romania: carol season is starting (groups form around St Nicholas and rehearse until Christmas Eve), snow is forecast before Christmas and school winter holidays are close, so colinde are on everyone's mind. 'De unde vine colindatul? (UNESCO)' is the next unchecked traditions topic in topics.md, and it has a strong word-origin surprise (colindă and calendar share a Latin root) plus a national-pride 'wow' (UNESCO since 2013), both best performers for this audience. It doesn't repeat recent reels (Moș Nicolae shoes, tree decorations, Bran, ice cave, snow squeak, phone in the cold). Neutral tradition and language history, no religious teaching.",
+ "scenes": [
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Ce are **colinda** cu calendarul?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><g transform=\"translate(540 800) scale(0.95)\"><rect x=\"-200\" y=\"-230\" width=\"400\" height=\"460\" rx=\"26\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-200-140V-204q0-26 26-26h348q26 0 26 26v64z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-110\" y=\"-262\" width=\"22\" height=\"60\" rx=\"10\" fill=\"#0b1d3a\"/><rect x=\"88\" y=\"-262\" width=\"22\" height=\"60\" rx=\"10\" fill=\"#0b1d3a\"/><rect x=\"-160\" y=\"-110\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-110\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"60\" y=\"-110\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-160\" y=\"-5\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-5\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"60\" y=\"-5\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-160\" y=\"100\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-50\" y=\"100\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"60\" y=\"100\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g></g><g class=\"pulse\"><g transform=\"translate(540 800) scale(0.95)\"><circle cx=\"-115\" cy=\"-67\" r=\"70\" fill=\"none\" stroke=\"#fb5601\" stroke-width=\"14\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"man\" data-x=\"800\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"wave\" data-flip=\"1\" data-shirt=\"#9b6845\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Știai că, la colindat, folosești un cuvânt de pe vremea romanilor?",
+   "voiceover_en": "Did you know that when you go carolling, you use a word from the time of the Romans?"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(470 1080) scale(1.1)\"><path d=\"M0-120v30\" stroke=\"#0b1d3a\" stroke-width=\"8\"/><rect x=\"-55\" y=\"-95\" width=\"110\" height=\"30\" rx=\"8\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-45\" y=\"-65\" width=\"90\" height=\"120\" rx=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cy=\"-5\" r=\"22\" fill=\"#ffffff\"/><rect x=\"-55\" y=\"55\" width=\"110\" height=\"26\" rx=\"8\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(860 1150) scale(0.9)\"><circle r=\"80\" fill=\"#c98b4f\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"32\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-55-40q25 20 10 50M5-75q10 30-10 45M55-30q-25 15-20 45M20 60q-5-25 20-30M-45 50q10-20 35-15\" stroke=\"#7a4a26\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g data-char=\"man\" data-x=\"220\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"walk\" data-shirt=\"#9b6845\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g><g data-char=\"boy\" data-x=\"520\" data-y=\"1770\" data-s=\"0.7\" data-pose=\"walk\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "În Ajunul Crăciunului, colindătorii merg din casă în casă, iar gazdele le dau daruri.",
+   "voiceover_en": "On Christmas Eve, carollers go from house to house, and the hosts give them gifts."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Calendarul",
+     "Colina (dealul)"
+    ],
+    "options_en": [
+     "The calendar",
+     "The hill (colină)"
+    ],
+    "answer": 0
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(760 1050) scale(1.4)\"><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"10\" cy=\"80\" r=\"15\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1700\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Dar colinda are o rudă pe care o vezi zilnic. Care crezi că e?",
+   "voiceover_en": "But 'colindă' has a relative you see every day. Which one do you think it is?"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><g transform=\"translate(640 1080) scale(1.05)\"><rect x=\"-200\" y=\"-230\" width=\"400\" height=\"460\" rx=\"26\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-200-140V-204q0-26 26-26h348q26 0 26 26v64z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-110\" y=\"-262\" width=\"22\" height=\"60\" rx=\"10\" fill=\"#0b1d3a\"/><rect x=\"88\" y=\"-262\" width=\"22\" height=\"60\" rx=\"10\" fill=\"#0b1d3a\"/><rect x=\"-160\" y=\"-110\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-110\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"60\" y=\"-110\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-160\" y=\"-5\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-50\" y=\"-5\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"60\" y=\"-5\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-160\" y=\"100\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-50\" y=\"100\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"60\" y=\"100\" width=\"90\" height=\"85\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g></g><g class=\"pulse\"><g transform=\"translate(640 1080) scale(1.05)\"><circle cx=\"-115\" cy=\"-67\" r=\"70\" fill=\"none\" stroke=\"#fb5601\" stroke-width=\"14\"/></g></g><g data-char=\"girl\" data-x=\"230\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Calendarul! Au aceeași rădăcină: latinescul calende, prima zi a lunii la romani.",
+   "voiceover_en": "The calendar! They share the same root: the Latin 'calendae', the first day of the month for the Romans."
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "pan-right",
+   "big": "**Prima** zi a lunii",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(560 1080)\"><path d=\"M-300-150q150-40 300 0v300q-150-40-300 0z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M300-150q-150-40-300 0v300q150-40 300 0z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-250-80q110-25 210 0M-250-20q110-25 210 0M-250 40q110-25 210 0M40-80q110-25 210 0M40-20q110-25 210 0M40 40q110-25 210 0\" stroke=\"#9b6845\" stroke-width=\"8\" fill=\"none\"/></g><g class=\"slide-u\"><circle cx=\"380\" cy=\"1330\" r=\"42\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"380\" cy=\"1330\" r=\"20\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"480\" cy=\"1360\" r=\"42\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"480\" cy=\"1360\" r=\"20\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"590\" cy=\"1335\" r=\"42\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"590\" cy=\"1335\" r=\"20\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g><g data-char=\"man\" data-x=\"880\" data-y=\"1770\" data-s=\"0.75\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#9b6845\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Atunci se plăteau datoriile, trecute într-un registru. De aici vine calendarul.",
+   "voiceover_en": "On that day debts were paid, written down in a ledger. That's where 'calendar' comes from."
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**UNESCO**, 2013",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><g transform=\"translate(560 1000)\"><path d=\"M-70 60l-50 170 60-30 40 60 40-170zM70 60l50 170-60-30-40 60-40-170z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"140\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"95\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0-55l16 34 37 5-27 26 7 37-33-18-33 18 7-37-27-26 37-5z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g data-char=\"man\" data-x=\"250\" data-y=\"1760\" data-s=\"0.78\" data-pose=\"cheer\" data-shirt=\"#9b6845\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1770\" data-s=\"0.7\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Și surpriza? Din două mii treisprezece, colindatul în ceată bărbătească e pe lista UNESCO.",
+   "voiceover_en": "And the surprise? Since 2013, the men's group carolling ('colindatul în ceată bărbătească') is on the UNESCO list."
+  },
+  {
+   "bg": "snow",
+   "time": "sunset",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 1000) scale(0.9)\"><circle r=\"80\" fill=\"#c98b4f\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"32\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-55-40q25 20 10 50M5-75q10 30-10 45M55-30q-25 15-20 45M20 60q-5-25 20-30M-45 50q10-20 35-15\" stroke=\"#7a4a26\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"800\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"cheer\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Tu mai mergi la colindat? Care e colindul tău preferat?",
+   "voiceover_en": "Do you still go carolling? What's your favourite carol?"
+  }
+ ],
+ "thumbnail": {
+  "text": "**Colinda** vine din calendar?",
+  "text_en": "Does the carol come from the calendar?"
+ },
+ "caption": "Colinda și calendarul sunt „rude”: amândouă au rădăcina în latinescul calende, prima zi a lunii la romani 📅\nIar colindatul în ceată bărbătească e pe lista UNESCO din 2013.\nCare e colindul tău preferat?",
+ "first_comment": "La voi în zonă colindătorii primesc colaci, nuci sau mere?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#colinde",
+  "#colindat",
+  "#traditii",
+  "#craciun",
+  "#unesco"
+ ],
+ "fact_check": [
+  {
+   "claim": "The Romanian word 'colindă' goes back to Latin 'calendae' (via Old Slavic 'kolenda', itself from Latin calendae).",
+   "sources": [
+    "https://dexonline.ro/intrare/colind%C4%83/11620",
+    "https://historia.ro/sectiune/general/ce-sunt-colindele-565182.html"
+   ]
+  },
+  {
+   "claim": "The calends (Latin kalendae) were the first day of each month in the Roman calendar.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Calends",
+    "https://www.merriam-webster.com/dictionary/calends",
+    "https://www.dictionary.com/browse/calends"
+   ]
+  },
+  {
+   "claim": "The word 'calendar' comes from Latin kalendarium (an account book/ledger of debts due on the first of the month), from kalendae.",
+   "sources": [
+    "https://www.merriam-webster.com/dictionary/calendar",
+    "https://en.wikipedia.org/wiki/Calends"
+   ]
+  },
+  {
+   "claim": "On Christmas Eve, carollers go from house to house singing, and the hosts give them gifts.",
+   "sources": [
+    "https://ich.unesco.org/en/RL/men-s-group-colindat-christmas-time-ritual-00865?RL=00865",
+    "https://en.wikipedia.org/wiki/Colind%C4%83"
+   ]
+  },
+  {
+   "claim": "'Colindatul de ceată bărbătească' (Men's group Colindat, Christmas-time ritual) was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity in 2013.",
+   "sources": [
+    "https://ich.unesco.org/en/decisions/8.COM/8.24",
+    "https://ich.unesco.org/en/RL/men-s-group-colindat-christmas-time-ritual-00865?RL=00865",
+    "https://www.cnr-unesco.ro/uploads/media/f1552_patrimoniu-imaterial-ro-site.pdf"
+   ]
+  }
+ ],
+ "sources": [
+  "https://ich.unesco.org/en/RL/men-s-group-colindat-christmas-time-ritual-00865?RL=00865",
+  "https://ich.unesco.org/en/decisions/8.COM/8.24",
+  "https://www.cnr-unesco.ro/uploads/media/f1552_patrimoniu-imaterial-ro-site.pdf",
+  "https://en.wikipedia.org/wiki/Colind%C4%83",
+  "https://dexonline.ro/intrare/colind%C4%83/11620",
+  "https://historia.ro/sectiune/general/ce-sunt-colindele-565182.html",
+  "https://en.wikipedia.org/wiki/Calends",
+  "https://www.merriam-webster.com/dictionary/calendar",
+  "https://www.merriam-webster.com/dictionary/calends",
+  "https://www.dictionary.com/browse/calends"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral tradition and word-history topic. No religious teaching or comparison of churches: the reel only says carollers go house to house on Christmas Eve and hosts give gifts, and the carol content itself is not discussed. No politics: the UNESCO element is a joint Romania + Republic of Moldova nomination; the reel only says the custom is on the UNESCO list (true) and does not discuss either country's politics or claim Romania alone. No ethnic or regional stereotypes, no news, prices or official decisions beyond the 2013 UNESCO inscription from UNESCO's own site. No brands, logos, flags or real people; characters are the generic narrator boy, a man and a girl. No alcohol (the gift shown is a colac bread). Safe wording on etymology: 'au aceeași rădăcină' (colindă came through Old Slavic kolenda from Latin calendae, per DEX/MDA2/DER), not 'comes directly from Latin'. Dropped claims I couldn't confirm with 2 sources: Roman Calends of January gifts (strenae) as the origin of the custom, 'colindă means to announce'. Comma-below diacritics (ș, ț) throughout."
+ }
+}

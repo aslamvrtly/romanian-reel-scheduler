@@ -10,7 +10,7 @@ Add new topics at the end when it runs low.
 - [ ] ai-tech: Cum „ghicește” AI-ul următorul cuvânt?
 - [x] nature: Peștera Scărișoara: un ghețar de mii de ani sub pământ
 - [ ] history: Petrache Poenaru și stiloul (brevetul din 1827)
-- [ ] traditions: De unde vine colindatul? (pe lista UNESCO)
+- [x] traditions: De unde vine colindatul? (pe lista UNESCO)
 - [ ] science-why: De ce fiecare fulg de zăpadă are șase colțuri?
 - [ ] romania: Timișoara, primul oraș din Europa cu străzi luminate electric (1884)
 - [ ] money-life: Cât te costă aparatele lăsate în stand-by?
