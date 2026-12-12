@@ -1,0 +1,188 @@
+{
+ "title": "Ploaie de stele în noaptea asta",
+ "title_en": "A shower of shooting stars tonight",
+ "summary_en": "Every December the Earth passes through a trail of dust and the result is the Geminids, one of the best-known meteor showers of the year. In 2026 the peak is the night of 13 into 14 December, and the Moon sets early, so the sky stays dark. Under a perfect dark sky you can see up to about 120 shooting stars an hour, although in practice you usually see fewer. The surprise: most meteor showers come from comets, but the Geminids come from the dust of an asteroid called 3200 Phaethon. The tiny grains hit the atmosphere at about 35 km per second and burn up as streaks of light. You don't need a telescope: just go out after midnight, away from lights, dress warmly and give your eyes 20-30 minutes to adjust.",
+ "pillar": "nature",
+ "series": "CERUL",
+ "publish_at": "2026-12-13T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller with a sense of wonder about the night sky, playful surprise on the asteroid reveal, friendly practical tone for the viewing tips, natural pace, not over-excited",
+ "explain_en": "Scene 1 (space at night, slow zoom-in): shooting stars draw across the sky with glowing gold heads while the boy in his orange winter hat looks up amazed. Hook title: 'A shower of STARS tonight'. Voice: did you know that tonight you can see a shower of shooting stars? Scene 2 (snowy hills at night, pan up, big text 'up to 120 an hour'): several meteors streak over the snow, the girl points and the boy stares: they're called the Geminids and under a perfect sky they reach about 120 an hour. Scene 3 (GHICEȘTE! quiz, space, static): the boy thinks next to a big gold question mark and one meteor: where do you think they come from? A) From a comet B) From an asteroid, with the countdown ring. Scene 4 (space, zoom-in): answer B turns green; a big grey cratered asteroid pops up and a trail of dust slides out behind it while the girl presents it: from an asteroid! Most showers come from comets, but these come from the dust of the asteroid Phaethon. Scene 5 (space, pan down, big text '35 km per second'): one fiery meteor draws a line down towards a blue arc of atmosphere, its head shaking, the boy amazed: the grains hit the atmosphere at 35 km per second and burn up. Scene 6 (snowy night): a telescope with a big red X pops up, the boy points to it, the girl waits: you don't need a telescope, go out after midnight, away from lights, and give your eyes 20 minutes. Scene 7 (snowy night, zoom-out): two meteors and a big pulsing gold star; the boy waves and the girl cheers: dress warmly and make a wish. What would you wish for?",
+ "why_this_topic": "Perfectly timed: the reel posts at 19:00 on Sunday 13 December 2026, a few hours before the Geminid peak (night of 13 into 14 Dec), and NASA notes the Moon sets around 9 p.m., so skies are dark this year; Romanian media cover the Geminids every December, so people are already searching for it. It's a strong curiosity gap with a surprising quiz (an asteroid, not a comet), a practical 'go outside tonight' tip and a wish-making ending that invites comments. It's a new pillar/subject (sky) after recent snow, ice-cave, phone and carol reels, so no repeat, and it's evergreen-safe: no politics, no news, no brands.",
+ "scenes": [
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Ploaie de **stele** în noaptea asta",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M900 520l-340 204\" stroke=\"#fff4e0\" stroke-width=\"14\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(560 724)\"><circle r=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M700 760l-260 156\" stroke=\"#fff4e0\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(440 916)\"><circle r=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M1000 860l-300 180\" stroke=\"#fff4e0\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(700 1040)\"><circle r=\"19\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"float\"><g transform=\"translate(220 620) scale(0.8)\"><path d=\"M0-40l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g transform=\"translate(860 1120) scale(0.6)\"><path d=\"M0-40l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"380\" data-y=\"1720\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Știai că la noapte poți vedea o ploaie de stele căzătoare?",
+   "voiceover_en": "Did you know that tonight you can see a shower of shooting stars?"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "pan-up",
+   "big": "**120** pe oră",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M950 560l-300 180\" stroke=\"#fff4e0\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(650 740)\"><circle r=\"19\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M640 700l-240 144\" stroke=\"#fff4e0\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(400 844)\"><circle r=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M1020 900l-280 168\" stroke=\"#fff4e0\" stroke-width=\"11\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(740 1068)\"><circle r=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M420 820l-200 120\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(220 940)\"><circle r=\"14\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"girl\" data-x=\"300\" data-y=\"1740\" data-s=\"0.72\" data-pose=\"point\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g><g data-char=\"boy\" data-x=\"760\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Se numesc Geminide și, pe un cer perfect, ajung la o sută douăzeci pe oră.",
+   "voiceover_en": "They are called the Geminids and, under a perfect sky, they can reach one hundred and twenty an hour."
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Dintr-o cometă",
+     "Dintr-un asteroid"
+    ],
+    "options_en": [
+     "From a comet",
+     "From an asteroid"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(760 1060) scale(1.4)\"><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"10\" cy=\"80\" r=\"15\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M1040 1250l-200 120\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(840 1370)\"><circle r=\"14\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"320\" data-y=\"1720\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Dar de unde crezi că vin?",
+   "voiceover_en": "But where do you think they come from?"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(640 1000) scale(1.2)\"><path d=\"M-150-40q-10-90 80-110q60-40 130 0q90 10 90 100q30 80-40 130q-70 60-160 20q-110-20-100-140z\" fill=\"#8d8a9e\" stroke=\"#0b1d3a\" stroke-width=\"8\"/><circle cx=\"-50\" cy=\"-40\" r=\"30\" fill=\"#6f6c82\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cx=\"60\" cy=\"30\" r=\"40\" fill=\"#6f6c82\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cx=\"-40\" cy=\"70\" r=\"18\" fill=\"#6f6c82\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"slide-r\"><g transform=\"translate(600 1000) scale(1.2)\"><circle cx=\"170\" cy=\"-150\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"225\" cy=\"-200\" r=\"11\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"270\" cy=\"-250\" r=\"9\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"310\" cy=\"-290\" r=\"7\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"230\" cy=\"-140\" r=\"8\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"285\" cy=\"-190\" r=\"7\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g></g><g data-char=\"girl\" data-x=\"250\" data-y=\"1740\" data-s=\"0.78\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Dintr-un asteroid! Majoritatea vin din comete, dar acestea vin din praful asteroidului Phaethon.",
+   "voiceover_en": "From an asteroid! Most meteor showers come from comets, but these come from the dust of the asteroid Phaethon."
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "pan-down",
+   "big": "**35** km pe secundă",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M-100 1500q640-420 1280 0\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"18\" opacity=\"0.7\"/><path class=\"draw\" d=\"M980 620L560 1090\" stroke=\"#f2b632\" stroke-width=\"30\" stroke-linecap=\"round\" fill=\"none\"/><path class=\"draw\" d=\"M980 620L560 1090\" stroke=\"#fff4e0\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"shake\"><g transform=\"translate(560 1090)\"><circle r=\"44\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"20\" fill=\"#f2b632\"/></g></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1740\" data-s=\"0.8\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Firicelele intră în atmosferă cu treizeci și cinci de kilometri pe secundă și ard.",
+   "voiceover_en": "The tiny grains enter the atmosphere at thirty-five kilometres per second and burn up."
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1060)\"><rect x=\"-150\" y=\"-50\" width=\"300\" height=\"100\" rx=\"30\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" transform=\"rotate(-25)\"/><rect x=\"-175\" y=\"-60\" width=\"50\" height=\"120\" rx=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" transform=\"rotate(-25)\"/><path d=\"M-20 40l-60 140M20 40l60 140\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M-170-150L170 150M170-150L-170 150\" stroke=\"#ff6b6b\" stroke-width=\"26\" stroke-linecap=\"round\"/></g></g><path class=\"draw\" d=\"M1000 560l-240 144\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(760 704)\"><circle r=\"14\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"girl\" data-x=\"230\" data-y=\"1750\" data-s=\"0.72\" data-pose=\"idle\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Nu-ți trebuie telescop: ieși după miezul nopții, departe de lumini, și așteaptă douăzeci de minute să se obișnuiască ochii.",
+   "voiceover_en": "You don't need a telescope: go out after midnight, away from lights, and wait twenty minutes for your eyes to adjust."
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M920 540l-300 180\" stroke=\"#fff4e0\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(620 720)\"><circle r=\"19\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M560 700l-220 132\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(340 832)\"><circle r=\"14\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"pulse\"><g transform=\"translate(540 1000) scale(1.8)\"><path d=\"M0-40l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"280\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"800\" data-y=\"1750\" data-s=\"0.72\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Îmbracă-te gros și pune-ți o dorință. Tu ce ți-ai dori?",
+   "voiceover_en": "Dress warmly and make a wish. What would you wish for?"
+  }
+ ],
+ "thumbnail": {
+  "text": "Ploaie de **stele** la noapte",
+  "text_en": "Shooting-star shower tonight"
+ },
+ "caption": "În noaptea de 13 spre 14 decembrie e vârful Geminidelor: pe un cer perfect, până la 120 de stele căzătoare pe oră 🌠\nCel mai bine se văd după miezul nopții, departe de lumini, fără telescop.\nTu ieși să le vezi diseară?",
+ "first_comment": "Ai văzut vreodată o stea căzătoare? Ce dorință ți-ai pus?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#geminide",
+  "#steleCazatoare",
+  "#astronomie",
+  "#cerulNoptii"
+ ],
+ "fact_check": [
+  {
+   "claim": "The 2026 Geminid peak is the night of 13 into 14 December.",
+   "sources": [
+    "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+    "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see"
+   ]
+  },
+  {
+   "claim": "The Geminids are visible from all over the world, including Europe/Romania (broad maximum; local-time guidance applies to all parts of the globe).",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://www.stiripesurse.ro/fenomen-astronomic-ploaia-de-meteori-geminide_3839772"
+   ]
+  },
+  {
+   "claim": "Under ideal/perfect dark-sky conditions the Geminids can reach about 120 meteors per hour (NASA gives 50-150 depending on conditions; we say 'up to 120' with 'pe un cer perfect').",
+   "sources": [
+    "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://www.nationalgeographic.com/science/article/geminids-meteor-shower-phaethon-asteroid"
+   ]
+  },
+  {
+   "claim": "Most meteor showers come from comets; the Geminids come from the asteroid 3200 Phaethon.",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+    "https://www.nasa.gov/blogs/watch-the-skies/2024/12/12/its-an-asteroid-its-a-comet-its-the-geminids-meteor-shower",
+    "https://en.wikipedia.org/wiki/Geminids",
+    "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see"
+   ]
+  },
+  {
+   "claim": "Geminid meteors enter the atmosphere at about 35 km per second.",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+    "https://en.wikipedia.org/wiki/Geminids"
+   ]
+  },
+  {
+   "claim": "The meteors are bits of dust/debris that burn up in Earth's atmosphere.",
+   "sources": [
+    "https://www.space.com/38945-geminid-meteor-shower-facts.html",
+    "https://www.nasa.gov/blogs/watch-the-skies/2024/12/12/its-an-asteroid-its-a-comet-its-the-geminids-meteor-shower"
+   ]
+  },
+  {
+   "claim": "No telescope or binoculars are needed.",
+   "sources": [
+    "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+    "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://www.stiripesurse.ro/fenomen-astronomic-ploaia-de-meteori-geminide_3839772"
+   ]
+  },
+  {
+   "claim": "Best viewing is after midnight (radiant highest around 2 a.m.; NASA suggests around 3 a.m.), away from city lights.",
+   "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+    "https://www.stiripesurse.ro/fenomen-astronomic-ploaia-de-meteori-geminide_3839772"
+   ]
+  },
+  {
+   "claim": "Eyes need about 20-30 minutes to adapt to the dark.",
+   "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+    "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+    "https://science.nasa.gov/solar-system/meteors-meteorites/geminids"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+  "https://science.nasa.gov/solar-system/meteors-meteorites/geminids",
+  "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+  "https://www.rmg.co.uk/stories/space-astronomy/geminid-meteor-shower-uk-dates-how-to-see",
+  "https://www.stiripesurse.ro/fenomen-astronomic-ploaia-de-meteori-geminide_3839772",
+  "https://www.nationalgeographic.com/science/article/geminids-meteor-shower-phaethon-asteroid",
+  "https://www.nasa.gov/blogs/watch-the-skies/2024/12/12/its-an-asteroid-its-a-comet-its-the-geminids-meteor-shower",
+  "https://en.wikipedia.org/wiki/Geminids",
+  "https://www.space.com/38945-geminid-meteor-shower-facts.html"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral astronomy/nature topic with official sources (NASA, Royal Observatory Greenwich). No politics, religion, ethnic groups, brands, real people or flags. Not 'unverified news': the peak date comes from NASA and observatories. Safety: viewing advice is passive (look up, dress warmly, go away from lights); no dangerous stunts, no advice to drive or climb anywhere. Weather is not promised (voiceover says 'pe un cer perfect'). Rates use the cautious 'up to ~120 under perfect conditions' wording since sources range 50-150. 'Only shower from an asteroid' was avoided (Quadrantids also); we say most showers come from comets. Unconfirmed 'grain of sand' size dropped."
+ }
+}
