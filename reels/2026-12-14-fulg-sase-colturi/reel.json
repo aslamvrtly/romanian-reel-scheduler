@@ -1,0 +1,155 @@
+{
+ "title": "De ce are fulgul de zăpadă șase colțuri?",
+ "title_en": "Why does a snowflake have six points?",
+ "summary_en": "Every snowflake has six points, and the reason is hidden inside the water itself. A snow crystal starts high in a cloud, when water freezes onto a tiny speck of dust or pollen. As it grows, the water molecules lock together in a hexagon pattern, so the crystal grows six sides and six arms. The surprise is that the prettiest star-shaped flakes don't form in extreme cold but at around minus 15 degrees Celsius in humid air; at around minus 5 degrees the crystals grow as thin columns and needles instead. Because every flake takes its own path through the cloud, meeting slightly different temperatures and moisture, practically no two snowflakes end up exactly alike.",
+ "pillar": "science-why",
+ "series": "DE CE?",
+ "publish_at": "2026-12-14T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller with a gentle winter wonder, a playful 'aha' on the hexagon and the quiz reveal, friendly inviting ending, natural pace, not over-excited",
+ "explain_en": "Scene 1 (snowy hills, slow zoom-in): a big white snowflake with six arms spins in the top half while the boy in his orange winter hat looks up amazed. Hook title: 'Why does a snowflake have SIX points?' Voice: did you know every snowflake has six points? Why exactly six? Scene 2 (plain sky, pan down): a big fluffy cloud floats and inside it a tiny brown speck of dust pulses; the boy points at it: it all starts high in a cloud, on a speck of dust. Scene 3 (plain sky, zoom-in, big text '6 points'): a light-blue hexagon draws itself and six water molecules (a blue oxygen ball with two white hydrogen balls) pop in at its corners while the girl presents it: water freezes on the speck and its molecules arrange in a hexagon, hence six points. Scene 4 (GHICEȘTE! quiz, snowy hills, static): the boy thinks next to a wobbling snowflake: at what temperature do the most beautiful star flakes form? A) Minus 15 degrees B) Minus 40 degrees, with the countdown ring. Scene 5 (snowy hills, zoom-in): answer A turns green; a star snowflake pops up next to two floating ice needles and the girl cheers: at minus fifteen, in humid air! At minus five they come out like needles. Scene 6 (snowy hills, pan left, big text 'None alike'): two dashed light-blue paths draw down the screen and two different snowflakes (one white, one icy-blue with a different branch pattern) drift down along them while the boy shrugs: each flake falls on a different path through the cloud, so practically no two are alike. Scene 7 (snowy hills, zoom-out): snowflakes float and spin, the boy waves and the girl presents: next time it snows, catch a flake on your glove and count its points. Have you ever tried?",
+ "why_this_topic": "Timely and safe: Romanian forecasts (ANM via Digi24, Alba24, Playtech) announce a cold spell with snow before 20 December, and the school winter break starts right after, so snow is on everyone's mind. 'Why six points?' is a classic everyday 'why' question with a strong curiosity gap and a counter-intuitive quiz (the nicest flakes form at -15 °C, not in extreme cold). It's the next unchecked science-why topic in topics.md and rotates the pillar after traditions (carols) and nature (Geminids). No politics, religion, brands, people or news.",
+ "scenes": [
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "De ce are fulgul **șase** colțuri?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"spin\"><g transform=\"translate(540 880) scale(2.6)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#ffffff\" stroke-width=\"10\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"float\"><g transform=\"translate(880 1220) scale(0.7)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#ffffff\" stroke-width=\"10\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1740\" data-s=\"0.8\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Știai că fiecare fulg de zăpadă are șase colțuri? De ce tocmai șase?",
+   "voiceover_en": "Did you know every snowflake has six points? Why exactly six?"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "pan-down",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 700)\"><path d=\"M-260 60q-90 0-90-80t100-80q20-110 150-100q60-80 170-40q110-20 140 80q110 10 110 110t-110 110z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"8\"/></g></g><g class=\"pulse\"><g transform=\"translate(540 640)\"><circle r=\"26\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-60\" cy=\"40\" r=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Totul începe într-un nor, pe un firicel de praf.",
+   "voiceover_en": "It all starts inside a cloud, on a tiny speck of dust."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**6** colțuri",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M687 1085L540 1170L393 1085L393 915L540 830L687 915Z\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"14\" stroke-linejoin=\"round\"/><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"708\" cy=\"1128\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"735\" cy=\"1081\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"687\" cy=\"1085\" r=\"34\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"513\" cy=\"1210\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"567\" cy=\"1210\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"540\" cy=\"1170\" r=\"34\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"345\" cy=\"1081\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"372\" cy=\"1128\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"393\" cy=\"1085\" r=\"34\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"372\" cy=\"872\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"345\" cy=\"919\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"393\" cy=\"915\" r=\"34\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"567\" cy=\"790\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"513\" cy=\"790\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"540\" cy=\"830\" r=\"34\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(0 0)\"><circle cx=\"735\" cy=\"919\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"708\" cy=\"872\" r=\"17\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"687\" cy=\"915\" r=\"34\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"girl\" data-x=\"230\" data-y=\"1750\" data-s=\"0.7\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Apa îngheață pe el, iar moleculele ei se așază în hexagon. De aici, șase colțuri!",
+   "voiceover_en": "Water freezes onto it, and its molecules arrange themselves in a hexagon. Hence, six points!"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Minus 15 grade",
+     "Minus 40 de grade"
+    ],
+    "options_en": [
+     "Minus 15 degrees",
+     "Minus 40 degrees"
+    ],
+    "answer": 0
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(780 1080) scale(1.5)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#ffffff\" stroke-width=\"10\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"320\" data-y=\"1740\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "La ce temperatură crezi că ies cele mai frumoase steluțe?",
+   "voiceover_en": "At what temperature do you think the most beautiful star flakes form?"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(720 980) scale(1.7)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#ffffff\" stroke-width=\"10\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"float\"><g transform=\"translate(330 1100)\"><path d=\"M-14-110L14-110L22 0L14 110L-14 110L-22 0Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0-90V90\" stroke=\"#ffffff\" stroke-width=\"6\"/></g></g><g class=\"float\"><g transform=\"translate(440 1180)\"><path d=\"M-14-110L14-110L22 0L14 110L-14 110L-22 0Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0-90V90\" stroke=\"#ffffff\" stroke-width=\"6\"/></g></g><g data-char=\"girl\" data-x=\"860\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "La minus cincisprezece grade, în aer umed! La minus cinci, ies ace.",
+   "voiceover_en": "At minus fifteen degrees, in humid air! At minus five, needles come out."
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "pan-left",
+   "big": "Niciunul **la fel**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M300 560q-120 200 40 380t-20 380\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"12\" stroke-linecap=\"round\"/><path class=\"draw\" d=\"M780 560q140 220-20 400t40 360\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"12\" stroke-linecap=\"round\"/><g class=\"slide-d\"><g transform=\"translate(320 960) scale(1.1)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#ffffff\" stroke-width=\"10\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"slide-d\"><g transform=\"translate(800 960) scale(1.1)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#9fd3f2\" stroke-width=\"10\"><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-40l-30-14M0-40l30-14M0-70l-22-26M0-70l22-26\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"560\" data-y=\"1780\" data-s=\"0.7\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Și surpriza? Fiecare fulg cade pe alt drum, deci practic nu există doi la fel.",
+   "voiceover_en": "And the surprise? Every snowflake falls along a different path, so practically no two are alike."
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 900) scale(1.4)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#ffffff\" stroke-width=\"10\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"spin\"><g transform=\"translate(840 620) scale(0.6)\"><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#0b1d3a\" stroke-width=\"22\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><g fill=\"none\" stroke-linecap=\"round\" stroke=\"#ffffff\" stroke-width=\"10\"><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(0)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(60)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(120)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(180)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(240)\"/><path d=\"M0 0V-100M0-55l-26-22M0-55l26-22M0-82l-16-14M0-82l16-14\" transform=\"rotate(300)\"/></g><circle r=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"800\" data-y=\"1750\" data-s=\"0.72\" data-pose=\"present\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Când ninge, prinde un fulg pe mănușă și numără-i colțurile. Ai încercat?",
+   "voiceover_en": "When it snows, catch a snowflake on your glove and count its points. Have you tried?"
+  }
+ ],
+ "thumbnail": {
+  "text": "De ce **șase** colțuri?",
+  "text_en": "Why six points?"
+ },
+ "caption": "Fiecare fulg de zăpadă are șase colțuri, și totul pornește de la un firicel de praf și forma moleculelor de apă ❄️\nCele mai frumoase steluțe apar la aproximativ minus 15 grade, nu la ger cumplit.\nTu ai prins vreodată un fulg pe mănușă să-i numeri colțurile?",
+ "first_comment": "Ce crezi: există undeva pe lume doi fulgi perfect identici?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#zapada",
+  "#fulgi",
+  "#iarna",
+  "#stiinta"
+ ],
+ "fact_check": [
+  {
+   "claim": "Snowflakes have six sides/points because water molecules arrange themselves in a hexagonal (six-sided) crystal structure when they freeze.",
+   "sources": [
+    "https://metoffice.gov.uk/learning/snow/snowflake",
+    "https://www.scientificamerican.com/article/why-do-snowflakes-crystal/",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes",
+    "https://www.storyofsnow.com/blog1.php/why-six"
+   ]
+  },
+  {
+   "claim": "A snow crystal starts forming in a cloud around a tiny particle such as dust or pollen.",
+   "sources": [
+    "https://metoffice.gov.uk/learning/snow/snowflake",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes",
+    "https://archive.las.iastate.edu/?p=1715"
+   ]
+  },
+  {
+   "claim": "Star-shaped / thin branched plate crystals (dendrites) form around -15 °C in high humidity.",
+   "sources": [
+    "https://caltech.edu/news/snowflake-science-2023",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes",
+    "https://www.scientificamerican.com/article/why-do-snowflakes-crystal/"
+   ]
+  },
+  {
+   "claim": "Around -5 °C snow crystals grow as slender columns and needles.",
+   "sources": [
+    "https://caltech.edu/news/snowflake-science-2023",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes"
+   ]
+  },
+  {
+   "claim": "Because each flake follows a different path through changing temperature and humidity in the cloud, practically no two snowflakes are alike (said with 'practic').",
+   "sources": [
+    "https://metoffice.gov.uk/learning/snow/snowflake",
+    "https://archive.las.iastate.edu/?p=1715",
+    "https://caltech.edu/news/snowflake-science-2023",
+    "https://www.pbs.org/newshour/science/the-science-of-snowflakes"
+   ]
+  }
+ ],
+ "sources": [
+  "https://metoffice.gov.uk/learning/snow/snowflake",
+  "https://www.scientificamerican.com/article/why-do-snowflakes-crystal/",
+  "https://www.pbs.org/newshour/science/the-science-of-snowflakes",
+  "https://caltech.edu/news/snowflake-science-2023",
+  "https://archive.las.iastate.edu/?p=1715",
+  "https://www.storyofsnow.com/blog1.php/why-six",
+  "https://www.digi24.ro/stiri/vremea-pe-doua-saptamani-prognoza-meteo-pentru-fiecare-regiune-cand-se-face-mai-frig-si-cand-sunt-asteptate-precipitatii-importante-3038993",
+  "https://alba24.ro/vremea-pana-in-20-decembrie-ger-si-ninsori-inainte-de-craciun-in-mai-multe-regiuni-cand-scad-temperaturile-la-10-grade-1171621"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral science 'why' topic based on Met Office, Caltech (Libbrecht's research), Scientific American (NCAR scientist), PBS NewsHour and Iowa State. No politics, religion, ethnic groups, brands, logos, real people or flags; characters are generic. No news, forecast or weather promise in the voiceover (weather is only background in why_this_topic). Safety: catching a snowflake on a glove is harmless. Uniqueness is hedged with 'practic' (Met Office: 'as a general rule'). Met Office gives -20 to -25 °C for dendrites, but Caltech, PBS and Scientific American agree on about -15 °C, so -15 is used; the quiz wrong option (-40) is clearly outside all sources. Dropped unconfirmed numbers (molecules per crystal, crystals per flake, fall speed)."
+ }
+}
