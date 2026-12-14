@@ -1,0 +1,161 @@
+{
+ "title": "Stiloul are un strămoș românesc",
+ "title_en": "The fountain pen has a Romanian ancestor",
+ "summary_en": "In 1827, a young Romanian student in Paris, Petrache Poenaru, received a French patent for a 'never-ending portable pen that feeds itself with ink'. Before that, most people wrote with a quill that had to be dipped into an inkwell again and again. Poenaru's pen carried its own ink reservoir, so the writer didn't need to keep dipping. It is often called the first fountain pen; historians also mention earlier reservoir pens, so the safe way to say it is that it was an early ancestor of today's fountain pen, which became really practical later in the 1800s. Poenaru is also considered the first Romanian to ride a train, on the Liverpool–Manchester line in England in 1831.",
+ "pillar": "history",
+ "series": "ISTORIE",
+ "publish_at": "2026-12-15T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller with a proud little smile on 'un român', a playful pause before the quiz, a light 'aha' on France and the train surprise, natural pace, not over-excited",
+ "explain_en": "Scene 1 (room, slow zoom-in): a big teal fountain pen floats in the top half with a blue ink drop pulsing under its gold nib; the boy looks amazed. Hook title: 'The fountain pen has a ROMANIAN ancestor'. Voice: did you know a Romanian patented an ancestor of the fountain pen? Scene 2 (room at night, pan right): a wooden desk with a sheet of paper, a dark inkwell and a white quill wobbling as if being dipped, a lit candle; a man in a brown jacket (generic 19th-century student, not a likeness) thinks: back then people wrote with a quill, always dipping it in the inkwell. Scene 3 (city street, zoom-in): the man presents while a thought bubble pops up with a glass pen full of blue ink and an ink drop: Petrache Poenaru, a student in Paris, had an idea, a pen that takes its ink by itself. Scene 4 (GHICEȘTE! quiz, room, static): the boy thinks next to a wobbling patent document with a red seal: where do you think he patented it? A) In Romania B) In France, with the countdown ring. Scene 5 (room, zoom-in): answer B turns green; the patent pops in and a see-through pen shows its ink reservoir while the girl cheers: in France, in 1827! The pen had its own ink reservoir. Scene 6 (city, pan left, big text '1831'): a colourful old steam train slides in with smoke puffs and the man watches amazed: and the surprise? he's also considered the first Romanian to ride a train, in England. Scene 7 (room, zoom-out): the pen floats, a blue squiggle writes itself, the boy waves and the girl presents: have you ever written with a fountain pen? Tell us in the comments!",
+ "why_this_topic": "Rotates the pillar after three science-why and three traditions reels in a row, and fits the page's best-performing format for this audience: 'Romanian inventors / Romania was first at…'. School is in its last week before the winter break (starting 20 December), so a pen-and-school story lands with students and parents, and the claim 'Romanian invented the fountain pen' circulates widely online; we tell it accurately (an ancestor, patented in France in 1827) with a strong quiz and a surprising train twist. Next unchecked history topic in topics.md. No politics, religion, brands or news.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "Stiloul are un strămoș **românesc**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(640 860) rotate(-30) scale(1.15)\"><rect x=\"-55\" y=\"-300\" width=\"110\" height=\"400\" rx=\"40\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-55\" y=\"-300\" width=\"110\" height=\"120\" rx=\"40\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-10\" y=\"-280\" width=\"20\" height=\"150\" rx=\"8\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-50 95L50 95L0 290Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 160V270\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cy=\"160\" r=\"9\" fill=\"#0b1d3a\"/></g></g><g class=\"pulse\"><g transform=\"translate(810 1180) scale(1.3)\"><path d=\"M0-40C20-10 30 5 30 18a30 30 0 0 1-60 0C-30 5-20-10 0-40Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"boy\" data-x=\"270\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Știai că un român a brevetat un strămoș al stiloului?",
+   "voiceover_en": "Did you know a Romanian patented an ancestor of the fountain pen?"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"1220\" width=\"26\" height=\"180\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"594\" y=\"1220\" width=\"26\" height=\"180\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"90\" y=\"1180\" width=\"560\" height=\"44\" rx=\"10\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g transform=\"translate(300 1110) scale(0.35) rotate(-8)\"><rect x=\"-160\" y=\"-190\" width=\"320\" height=\"400\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-120 -130H60\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 -85H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 -40H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 5H60\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 50H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 95H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(520 1178)\"><path d=\"M-55 0V-70Q-55-95-30-95H30Q55-95 55-70V0Z\" fill=\"#0b1d3a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-25\" y=\"-125\" width=\"50\" height=\"32\" rx=\"6\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"wobble\"><g transform=\"translate(530 1080) rotate(15) scale(0.9)\"><path d=\"M0 0C40-80 70-200 40-330C-10-260-40-140 0 0Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 0C10-110 25-210 40-330\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M0 0L-6 40\" stroke=\"#0b1d3a\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></g><g transform=\"translate(170 1178)\"><rect x=\"-20\" y=\"-110\" width=\"40\" height=\"110\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pulse\"><g transform=\"translate(170 1048)\"><path d=\"M0-40C18-15 20 0 0 20C-20 0-18-15 0-40Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"man\" data-x=\"840\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#9b6845\" data-pants=\"#0b1d3a\" data-hair=\"#3b2a1a\"></g></svg>",
+   "voiceover": "Pe atunci, oamenii scriau cu pana, muiată mereu în călimară.",
+   "voiceover_en": "Back then, people wrote with a quill, dipping it into the inkwell again and again."
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(620 900)\"><ellipse rx=\"260\" ry=\"210\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-200\" cy=\"250\" r=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-250\" cy=\"320\" r=\"18\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"float\"><g transform=\"translate(600 880) rotate(-30) scale(0.55)\"><rect x=\"-55\" y=\"-300\" width=\"110\" height=\"400\" rx=\"40\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-35\" y=\"-150\" width=\"70\" height=\"230\" rx=\"20\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-50 95L50 95L0 290Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 160V270\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cy=\"160\" r=\"9\" fill=\"#0b1d3a\"/></g></g><g class=\"pulse\"><g transform=\"translate(740 980) scale(0.9)\"><path d=\"M0-40C20-10 30 5 30 18a30 30 0 0 1-60 0C-30 5-20-10 0-40Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"man\" data-x=\"300\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#9b6845\" data-pants=\"#0b1d3a\" data-hair=\"#3b2a1a\"></g></svg>",
+   "voiceover": "Petrache Poenaru, student la Paris, a avut o idee: o pană care își ia singură cerneala.",
+   "voiceover_en": "Petrache Poenaru, a student in Paris, had an idea: a pen that takes its ink by itself."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "În România",
+     "În Franța"
+    ],
+    "options_en": [
+     "In Romania",
+     "In France"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(760 1080) rotate(6)\"><rect x=\"-160\" y=\"-190\" width=\"320\" height=\"400\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-120 -130H60\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 -85H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 -40H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 5H60\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 50H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 95H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"150\" r=\"42\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"90\" cy=\"150\" r=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Unde crezi că și-a brevetat invenția?",
+   "voiceover_en": "Where do you think he patented his invention?"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(330 1080) rotate(-6)\"><rect x=\"-160\" y=\"-190\" width=\"320\" height=\"400\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-120 -130H60\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 -85H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 -40H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 5H60\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 50H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-120 95H120\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"150\" r=\"42\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"90\" cy=\"150\" r=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"float\"><g transform=\"translate(760 1000) rotate(20) scale(0.8)\"><rect x=\"-55\" y=\"-300\" width=\"110\" height=\"400\" rx=\"40\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-35\" y=\"-150\" width=\"70\" height=\"230\" rx=\"20\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-50 95L50 95L0 290Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 160V270\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cy=\"160\" r=\"9\" fill=\"#0b1d3a\"/></g></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1770\" data-s=\"0.7\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "În Franța, în anul o mie opt sute douăzeci și șapte! Condeiul avea rezervor de cerneală.",
+   "voiceover_en": "In France, in the year 1827! The pen had its own ink reservoir."
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "pan-left",
+   "big": "**1831**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g transform=\"translate(560 1400)\"><rect x=\"-330\" y=\"-150\" width=\"250\" height=\"150\" rx=\"12\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-300\" y=\"-125\" width=\"70\" height=\"60\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-200\" y=\"-125\" width=\"70\" height=\"60\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-60\" y=\"-120\" width=\"250\" height=\"120\" rx=\"40\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"110\" y=\"-230\" width=\"110\" height=\"230\" rx=\"10\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"125\" y=\"-205\" width=\"80\" height=\"60\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><rect x=\"-30\" y=\"-210\" width=\"50\" height=\"95\" fill=\"#0b1d3a\"/><rect x=\"-45\" y=\"-230\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#0b1d3a\"/><circle cx=\"-280\" cy=\"15\" r=\"38\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-280\" cy=\"15\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"-130\" cy=\"15\" r=\"38\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-130\" cy=\"15\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"-10\" cy=\"15\" r=\"38\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-10\" cy=\"15\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"110\" cy=\"15\" r=\"38\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"110\" cy=\"15\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"190\" cy=\"15\" r=\"38\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"190\" cy=\"15\" r=\"10\" fill=\"#0b1d3a\"/></g></g><g class=\"float\"><g transform=\"translate(560 1040)\"><circle r=\"45\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-60\" cy=\"-70\" r=\"35\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-130\" cy=\"-120\" r=\"26\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"man\" data-x=\"900\" data-y=\"1770\" data-s=\"0.65\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#9b6845\" data-pants=\"#0b1d3a\" data-hair=\"#3b2a1a\"></g></svg>",
+   "voiceover": "Și surpriza? Tot el e considerat primul român care a mers cu trenul, în Anglia.",
+   "voiceover_en": "And the surprise? He is also considered the first Romanian to ride a train, in England."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 880) rotate(-25) scale(0.7)\"><rect x=\"-55\" y=\"-300\" width=\"110\" height=\"400\" rx=\"40\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-55\" y=\"-300\" width=\"110\" height=\"120\" rx=\"40\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-10\" y=\"-280\" width=\"20\" height=\"150\" rx=\"8\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-50 95L50 95L0 290Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 160V270\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cy=\"160\" r=\"9\" fill=\"#0b1d3a\"/></g></g><path class=\"draw\" d=\"M380 1240q40-60 80 0t80 0t80 0t80 0\" fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><g data-char=\"boy\" data-x=\"260\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"830\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"present\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Tu ai scris vreodată cu stiloul? Spune-ne în comentarii!",
+   "voiceover_en": "Have you ever written with a fountain pen? Tell us in the comments!"
+  }
+ ],
+ "thumbnail": {
+  "text": "Stiloul are strămoș **românesc**",
+  "text_en": "The pen has a Romanian ancestor"
+ },
+ "caption": "În 1827, un student român din Paris, Petrache Poenaru, a brevetat un condei care își purta singur cerneala ✒️\nUn strămoș al stiloului de azi, cu un nume superb: „condeiul portăreț fără sfârșit”.\nTu mai scrii cu stiloul sau doar cu pixul?",
+ "first_comment": "Ce invenție românească ai vrea să vezi în următorul reel?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#istorie",
+  "#inventatoriromani",
+  "#stilou",
+  "#scoala"
+ ],
+ "fact_check": [
+  {
+   "claim": "Petrache Poenaru received a French patent on 25 May 1827 for a 'never-ending portable pen that feeds itself with ink' (condeiul portăreț fără sfârșit, alimentându-se însuși cu cerneală).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petrache_Poenaru",
+    "https://hotnews.ro/?p=52385",
+    "https://hotnews.ro/?p=897005",
+    "https://www.romania-insider.com/life/inspiring-people-romanian-inventors-and-discoverers",
+    "https://www.goethe.de/ins/us/en/kul/wir/erb/21451622.html"
+   ]
+  },
+  {
+   "claim": "He was a student in Paris (École Polytechnique) when he patented it.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petrache_Poenaru",
+    "https://hotnews.ro/?p=52385",
+    "https://www.romania-insider.com/life/inspiring-people-romanian-inventors-and-discoverers"
+   ]
+  },
+  {
+   "claim": "The pen had a built-in ink reservoir, so the writer did not need to dip it into an inkwell.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petrache_Poenaru",
+    "https://www.goethe.de/ins/us/en/kul/wir/erb/21451622.html",
+    "https://www.dayspringpens.com/blogs/the-jotted-line/when-was-the-fountain-pen-invented-a-brief-history-1"
+   ]
+  },
+  {
+   "claim": "Before that, people commonly wrote with quills dipped into an inkwell.",
+   "sources": [
+    "https://www.goethe.de/ins/us/en/kul/wir/erb/21451622.html",
+    "https://www.dayspringpens.com/blogs/the-jotted-line/when-was-the-fountain-pen-invented-a-brief-history-1"
+   ]
+  },
+  {
+   "claim": "Called an 'ancestor' (strămoș) rather than 'the first fountain pen' because earlier reservoir pens are recorded (Schwenter 1636, Fölsch 1809 patent) and the practical modern fountain pen came later (Waterman 1884); Romanian sources call it 'precursorul stiloului'.",
+   "sources": [
+    "https://www.goethe.de/ins/us/en/kul/wir/erb/21451622.html",
+    "https://www.dayspringpens.com/blogs/the-jotted-line/when-was-the-fountain-pen-invented-a-brief-history-1",
+    "https://hotnews.ro/?p=897005"
+   ]
+  },
+  {
+   "claim": "Poenaru is considered the first Romanian to travel by train, Liverpool–Manchester, England, 27 October 1831.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Petrache_Poenaru",
+    "https://hotnews.ro/?p=52385",
+    "https://hotnews.ro/?p=897005"
+   ]
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Petrache_Poenaru",
+  "https://hotnews.ro/?p=52385",
+  "https://hotnews.ro/?p=897005",
+  "https://www.romania-insider.com/life/inspiring-people-romanian-inventors-and-discoverers",
+  "https://www.goethe.de/ins/us/en/kul/wir/erb/21451622.html",
+  "https://www.dayspringpens.com/blogs/the-jotted-line/when-was-the-fountain-pen-invented-a-brief-history-1",
+  "https://www.digi24.ro/stiri/actualitate/educatie/vacanta-de-iarna-2025-2026-cate-zile-libere-au-elevii-si-profesorii-in-decembrie-cand-incepe-al-treilea-modul-de-cursuri-3522207"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral history-of-invention topic about a 19th-century Romanian scholar. Only his student years, the 1827 patent and the 1831 train ride are mentioned; his political/revolutionary roles (e.g. with Tudor Vladimirescu) and any flag-related claims are deliberately left out. No politics, religion, ethnic groups, brands or logos. He appears only as a generic cartoon man with no attempt at a likeness (no portrait exists in the art). 'First fountain pen' is disputed, so the reel says 'strămoș al stiloului' and 'e considerat' for the train. Dropped single-source details: the swan-quill reservoir, copying lecture notes as the motive, the patent number. No news, prices or unsafe content."
+ }
+}
