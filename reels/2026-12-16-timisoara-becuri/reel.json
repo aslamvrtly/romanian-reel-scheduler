@@ -1,0 +1,145 @@
+{
+ "title": "Primele becuri pe stradă din România",
+ "title_en": "The first electric street lights in Romania",
+ "summary_en": "On 12 November 1884, Timișoara switched on 731 electric light bulbs in its streets, the first electric street lighting in Romania. At that time the electric bulb was still very new: Edison had shown his practical incandescent lamp only in 1879, and the 1884 bulbs had carbon filaments. Romanian sources and the national grid company Transelectrica call Timișoara the first city in Europe with electric street lighting; because a few earlier small installations existed elsewhere, the reel uses the safer wording 'one of the first cities in Europe'. It is a fun story for December, when every Romanian city switches on its holiday lights.",
+ "pillar": "romania",
+ "series": "ROMÂNIA",
+ "publish_at": "2026-12-16T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller, a little wonder on 'noutate uimitoare', a playful pause before the quiz, proud and bright on 'Timișoara!', cosy and friendly at the end about holiday lights, natural pace, not over-excited",
+ "explain_en": "Scene 1 (city at night, slow pan up): a tall old-style street lamp glows warm yellow in the top half; the boy looks up amazed. Hook title: 'Where were the first BULBS lit on a street?' Voice: where were the first bulbs lit on a street in Romania? Scene 2 (room at night, zoom-in): a giant glowing light bulb with an orange carbon filament pulses while a generic 19th-century man stares amazed: more than 140 years ago the electric bulb was an amazing novelty. Scene 3 (GHICEȘTE! quiz, dark street, static): two unlit grey lamps, the boy thinks: one Romanian city brought them to its streets first, which one? A) București B) Timișoara, with the countdown ring. Scene 4 (city at night, zoom-out): answer B turns green, two street lamps pop in and their glow blinks on, the girl cheers: Timișoara! In 1884, 731 bulbs were switched on. Scene 5 (city at night, pan right, big text '1884'): a row of three glowing lamps, the boy presents to an amazed woman: and the surprise? Timișoara is considered one of the first cities in Europe with electrically lit streets. Scene 6 (city at night, zoom-out): a string of colourful holiday lights draws itself across the sky and the bulbs blink; the boy waves and the girl presents: so when you see the holiday lights, think of it! Which city have you seen most beautifully lit?",
+ "why_this_topic": "It is mid-December and every Romanian city has just switched on its Christmas lights and opened its Christmas markets, so a story about the very first electric street lights lands right now. It is the next unchecked 'romania' topic in topics.md, rotates the pillar after history (Poenaru) and three science/nature reels, and matches the page's best format for this audience: 'Romania was first in Europe at…'. Told accurately ('printre primele' instead of 'primul') with an easy, debate-friendly quiz (București vs Timișoara) and a comment question about the best-lit city. No politics, religion, brands or news.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "pan-up",
+   "title": "Unde s-au aprins primele **becuri** pe stradă?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(600 773.0) scale(0.85)\"><circle r=\"150\" fill=\"#ffd21f\" opacity=\"0.35\"/></g></g><g transform=\"translate(600 1640) scale(0.85)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(600 892.0) scale(0.85)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#fff4b0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"7\"/></g><g data-char=\"boy\" data-x=\"270\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Unde s-au aprins primele becuri pe o stradă din România?",
+   "voiceover_en": "Where were the first light bulbs switched on in a street in Romania?"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(640 850) scale(1.1)\"><circle r=\"230\" fill=\"#ffd21f\" opacity=\"0.3\"/><path d=\"M-70 110C-70 40-150 0-150-90a150 150 0 0 1 300 0C150 0 70 40 70 110Z\" fill=\"#fff4b0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-40 110V0Q-40-70 0-70Q40-70 40 0V110\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"8\"/><path d=\"M-30-10Q0-60 30-10\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"8\"/><rect x=\"-75\" y=\"110\" width=\"150\" height=\"40\" rx=\"10\" fill=\"#c9d3dc\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-65\" y=\"150\" width=\"130\" height=\"40\" rx=\"10\" fill=\"#c9d3dc\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-35 190H35L15 225H-15Z\" fill=\"#0b1d3a\"/></g></g><g data-char=\"man\" data-x=\"270\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#9b6845\" data-pants=\"#0b1d3a\" data-hair=\"#3b2a1a\"></g></svg>",
+   "voiceover": "Imaginează-ți: acum peste o sută patruzeci de ani, becul electric era o noutate uimitoare.",
+   "voiceover_en": "Imagine this: more than 140 years ago, the electric light bulb was an amazing novelty."
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "București",
+     "Timișoara"
+    ],
+    "options_en": [
+     "Bucharest",
+     "Timișoara"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(620 1640) scale(0.8)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(620 936.0) scale(0.8)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#c9d3dc\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#7a8794\" stroke-width=\"7\"/></g><g transform=\"translate(930 1640) scale(0.8)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(930 936.0) scale(0.8)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#c9d3dc\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#7a8794\" stroke-width=\"7\"/></g><g data-char=\"boy\" data-x=\"270\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Un oraș românesc le-a adus primul pe străzi. Care crezi că a fost?",
+   "voiceover_en": "One Romanian city brought them to its streets first. Which one do you think it was?"
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g class=\"blink\"><g transform=\"translate(230 875.0) scale(0.75)\"><circle r=\"150\" fill=\"#ffd21f\" opacity=\"0.35\"/></g></g><g transform=\"translate(230 1640) scale(0.75)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(230 980.0) scale(0.75)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#fff4b0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g class=\"blink\"><g transform=\"translate(540 875.0) scale(0.75)\"><circle r=\"150\" fill=\"#ffd21f\" opacity=\"0.35\"/></g></g><g transform=\"translate(540 1640) scale(0.75)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(540 980.0) scale(0.75)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#fff4b0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"7\"/></g></g><g data-char=\"girl\" data-x=\"850\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Timișoara! În o mie opt sute optzeci și patru s-au aprins șapte sute treizeci și unu de becuri.",
+   "voiceover_en": "Timișoara! In 1884, 731 light bulbs were switched on."
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "pan-right",
+   "big": "**1884**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(250 926.0) scale(0.7)\"><circle r=\"150\" fill=\"#ffd21f\" opacity=\"0.35\"/></g></g><g transform=\"translate(250 1640) scale(0.7)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(250 1024.0) scale(0.7)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#fff4b0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"7\"/></g><g class=\"pulse\"><g transform=\"translate(540 926.0) scale(0.7)\"><circle r=\"150\" fill=\"#ffd21f\" opacity=\"0.35\"/></g></g><g transform=\"translate(540 1640) scale(0.7)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(540 1024.0) scale(0.7)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#fff4b0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"7\"/></g><g class=\"pulse\"><g transform=\"translate(830 926.0) scale(0.7)\"><circle r=\"150\" fill=\"#ffd21f\" opacity=\"0.35\"/></g></g><g transform=\"translate(830 1640) scale(0.7)\"><rect x=\"-22\" y=\"-880\" width=\"44\" height=\"880\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-40\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70-880H70L40-940H-40Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g transform=\"translate(830 1024.0) scale(0.7)\"><path d=\"M-60-60L-45-220H45L60-60Z\" fill=\"#fff4b0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70-220H70L0-290Z\" fill=\"#2b3a55\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20-90V-150Q0-190 20-150V-90\" fill=\"none\" stroke=\"#f28c28\" stroke-width=\"7\"/></g><g data-char=\"boy\" data-x=\"400\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"woman\" data-x=\"700\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#3a86ff\"></g></svg>",
+   "voiceover": "Și surpriza? Timișoara e considerată printre primele orașe din Europa cu străzi luminate electric.",
+   "voiceover_en": "And the surprise? Timișoara is considered one of the first cities in Europe with electrically lit streets."
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M80 820Q300 960 540 820T1000 820\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g class=\"blink\"><g transform=\"translate(130 868)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(230 911)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(330 926)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(430 903)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(540 838)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(650 781)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(750 753)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(850 768)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"blink\"><g transform=\"translate(950 813)\"><path d=\"M0-14C18 0 18 30 0 44C-18 30-18 0 0-14Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"boy\" data-x=\"270\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"830\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"present\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Așa că, la luminițele de sărbători, gândește-te la ea! Tu ce oraș ai văzut cel mai frumos luminat?",
+   "voiceover_en": "So when you see the holiday lights, think of it! Which city have you seen most beautifully lit?"
+  }
+ ],
+ "thumbnail": {
+  "text": "Primele **becuri** pe stradă",
+  "text_en": "The first street light bulbs"
+ },
+ "caption": "Pe 12 noiembrie 1884, Timișoara a aprins 731 de becuri pe străzi 💡\nPrimul oraș din România cu iluminat stradal electric și printre primele din Europa.\nTu ce oraș ai văzut cel mai frumos luminat de sărbători?",
+ "first_comment": "Ce alt „primul din România” vrei să aflăm data viitoare?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#timisoara",
+  "#istorie",
+  "#craciun",
+  "#luminite"
+ ],
+ "fact_check": [
+  {
+   "claim": "On 12 November 1884 electric street lighting was switched on in Timișoara (commissioned November 1884).",
+   "sources": [
+    "https://www.digi24.ro/regional/digi24-timisoara/timisoara-130-de-ani-de-iluminat-electric-stradal-320305",
+    "https://stirileprotv.ro/stiri/timis/in-urma-cu-129-de-ani-timisoara-devenea-primul-oras-din-europa-iluminat-public-stradal.html",
+    "https://www.vde.com/de/geschichte/karte/thueringen/erste-elektrische-strassenbeleuchtung",
+    "https://www.transelectrica.ro/web/tel/istoric-1884"
+   ]
+  },
+  {
+   "claim": "731 electric (incandescent, carbon-filament) lamps were put into operation.",
+   "sources": [
+    "https://www.digi24.ro/regional/digi24-timisoara/timisoara-130-de-ani-de-iluminat-electric-stradal-320305",
+    "https://stirileprotv.ro/stiri/timis/in-urma-cu-129-de-ani-timisoara-devenea-primul-oras-din-europa-iluminat-public-stradal.html"
+   ]
+  },
+  {
+   "claim": "Timișoara was the first city in Romania with electrically lit streets.",
+   "sources": [
+    "https://www.digi24.ro/regional/digi24-timisoara/timisoara-130-de-ani-de-iluminat-electric-stradal-320305",
+    "https://stirileprotv.ro/stiri/timis/in-urma-cu-129-de-ani-timisoara-devenea-primul-oras-din-europa-iluminat-public-stradal.html",
+    "https://www.transelectrica.ro/web/tel/istoric-1884"
+   ]
+  },
+  {
+   "claim": "Timișoara is considered among the first cities in Europe with electric street lighting (sources say 'first in Europe'; we use the safer 'printre primele' because small earlier installations existed elsewhere).",
+   "sources": [
+    "https://www.transelectrica.ro/web/tel/istoric-1884",
+    "https://en.wikipedia.org/wiki/Timi%C8%99oara",
+    "https://www.vde.com/de/geschichte/karte/thueringen/erste-elektrische-strassenbeleuchtung",
+    "https://stirileprotv.ro/stiri/timis/in-urma-cu-129-de-ani-timisoara-devenea-primul-oras-din-europa-iluminat-public-stradal.html"
+   ]
+  },
+  {
+   "claim": "The electric incandescent bulb was very new then (Edison's practical lamp, 1879); 1884 is more than 140 years ago.",
+   "sources": [
+    "https://si.edu/newsdesk/snapshot/edison-light-bulb",
+    "https://www.census.gov/newsroom/stories/incandescent-light-bulb.html"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.digi24.ro/regional/digi24-timisoara/timisoara-130-de-ani-de-iluminat-electric-stradal-320305",
+  "https://stirileprotv.ro/stiri/timis/in-urma-cu-129-de-ani-timisoara-devenea-primul-oras-din-europa-iluminat-public-stradal.html",
+  "https://www.transelectrica.ro/web/tel/istoric-1884",
+  "https://en.wikipedia.org/wiki/Timi%C8%99oara",
+  "https://www.vde.com/de/geschichte/karte/thueringen/erste-elektrische-strassenbeleuchtung",
+  "https://si.edu/newsdesk/snapshot/edison-light-bulb",
+  "https://www.census.gov/newsroom/stories/incandescent-light-bulb.html",
+  "https://www.romania-insider.com/romanias-2026-christmas-markets-open-mid-november"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral history-of-technology topic about a Romanian city. No politics (the Austro-Hungarian context and the English concession company are left out), no religion (holiday lights are mentioned only as decoration), no ethnic or regional comparisons (the quiz just names two cities, nobody is mocked), no brands, no real people (Edison is only in the fact-check, not in the reel; the man is a generic cartoon), no news, prices or unsafe content. 'First in Europe' is softened to 'considerată printre primele' and dropped single-source details (59 km of streets, steam engine, 1882 contract)."
+ }
+}

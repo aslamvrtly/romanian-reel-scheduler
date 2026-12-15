@@ -12,7 +12,7 @@ Add new topics at the end when it runs low.
 - [x] history: Petrache Poenaru și stiloul (brevetul din 1827)
 - [x] traditions: De unde vine colindatul? (pe lista UNESCO)
 - [x] science-why: De ce fiecare fulg de zăpadă are șase colțuri?
-- [ ] romania: Timișoara, primul oraș din Europa cu străzi luminate electric (1884)
+- [x] romania: Timișoara, primul oraș din Europa cu străzi luminate electric (1884)
 - [ ] money-life: Cât te costă aparatele lăsate în stand-by?
 - [ ] nature: Lacul Roșu: pădurea scufundată de sub apă
 - [ ] history: Henri Coandă și efectul care îi poartă numele
