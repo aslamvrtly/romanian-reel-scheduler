@@ -40,3 +40,4 @@ Add new topics at the end when it runs low.
 - [ ] history: Columna lui Traian: o „bandă desenată” de 1.900 de ani
 - [ ] nature: Ursul brun: de ce doarme toată iarna?
 - [x] nature: Geminidele: ploaia de stele care vine dintr-un asteroid (vârf 13–14 decembrie)
+- [x] science-why: Iarna suntem mai aproape de Soare (periheliu 3 ianuarie, solstițiu 21 decembrie)

@@ -1,0 +1,149 @@
+{
+ "title": "Iarna suntem mai aproape de Soare",
+ "title_en": "In winter we are closer to the Sun",
+ "summary_en": "It sounds backwards, but in early January the Earth is at its closest point to the Sun all year (perihelion), about 147 million km away, roughly 5 million km closer than in early July. So winter in Romania is not caused by being far from the Sun. The real reason is the tilt of Earth's axis, about 23.5 degrees: in December the northern half of the planet leans away from the Sun, so sunlight arrives at a low, slanted angle and the days are short. On the winter solstice, Monday 21 December 2026, Bucharest gets only about 8 hours and 50 minutes of daylight. After that the days slowly get longer again.",
+ "pillar": "science-why",
+ "series": "DE CE?",
+ "publish_at": "2026-12-17T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller, playful disbelief on the hook, a little shiver on 'Afară e ger', a teasing pause before the quiz, bright and confident on 'Axa e înclinată!', wonder on the big number, friendly question at the end, natural pace, not over-excited",
+ "explain_en": "Scene 1 (space at night, slow zoom-in): a big glowing gold Sun fills the top half, a small tilted Earth floats beside it; the boy looks amazed. Hook title: 'In winter we're CLOSER to the Sun?' Voice: did you know that in winter we are closer to the Sun than in summer? Scene 2 (snowy hills, static): the boy in an orange winter hat shrugs next to a wobbling thermometer with a low blue level and spinning snowflakes: sounds impossible! It's freezing, and on Monday comes the shortest day of the year. Scene 3 (GHICEȘTE! quiz, space, static): Sun on the left, tilted Earth wobbling on the right, the boy thinks: so why is it cold in winter? A) The Sun is far B) The axis is tilted, with the countdown ring. Scene 4 (space, zoom-out): answer B turns green; a big tilted Earth floats while slanted yellow sunrays draw in from the left; the girl presents: the axis is tilted! In winter the rays hit us at a slant and the day is short. Scene 5 (space, pan right, big text '147 million km'): Sun on the left, a dashed line draws across to a small Earth, the boy presents and the girl is amazed: and the surprise? On 3 January Earth is closest to the Sun, about 147 million km. Scene 6 (snowy sunset, zoom-out): a low sun sinks slowly behind a snowman, the boy waves and the girl cheers: so it's not the distance that brings winter, it's the tilt. Would you have guessed?",
+ "why_this_topic": "The winter solstice (shortest day of the year) falls on Monday 21 December, four days after this reel, and Romania is in its first cold, snowy weeks, so 'why is it cold in winter?' is on everyone's mind. The hook busts a very common myth (that winter happens because we are farther from the Sun), which gives a strong curiosity gap, an easy debate-friendly quiz and a comment question. It is a science-why topic, rotating the pillar after the romania (Timișoara) and history (Poenaru) reels, and it's 100% safe: no politics, religion, people, brands or news.",
+ "scenes": [
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Iarna suntem mai **aproape** de Soare?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(560 860)\"><circle r=\"260\" fill=\"#fff4b0\" opacity=\"0.18\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(45)\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(90)\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(135)\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(225)\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(270)\"/><path d=\"M0 -230V-280\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(315)\"/><circle r=\"200\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"float\"><g transform=\"translate(880 1220) rotate(23.5)\"><path d=\"M0 -125V125\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle r=\"80\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-44 -28q24 -24 48 -4q8 24 -20 36q-24 0 -28 -32Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M8 16q28 -8 40 16q-8 28 -32 24Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-40 -70A80 80 0 0 1 40 -70Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Știai că iarna suntem mai aproape de Soare decât vara?",
+   "voiceover_en": "Did you know that in winter we are closer to the Sun than in summer?"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(800 1050)\"><rect x=\"-38\" y=\"-300\" width=\"76\" height=\"320\" rx=\"38\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"-120\" width=\"28\" height=\"140\" fill=\"#3a86ff\"/><circle cy=\"60\" r=\"70\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"spin\"><g transform=\"translate(880 620) scale(1)\"><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(60)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(120)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(240)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(300)\"/></g></g><g class=\"spin\"><g transform=\"translate(640 760) scale(0.7)\"><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(60)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(120)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(240)\"/><path d=\"M0 0V-70M0 -45L-18 -60M0 -45L18 -60\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\" transform=\"rotate(300)\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"shrug\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Pare imposibil! Afară e ger, iar luni vine cea mai scurtă zi a anului.",
+   "voiceover_en": "Sounds impossible! It's freezing outside, and on Monday comes the shortest day of the year."
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Soarele e departe",
+     "Axa e înclinată"
+    ],
+    "options_en": [
+     "The Sun is far",
+     "The axis is tilted"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(250 1000)\"><circle r=\"190\" fill=\"#fff4b0\" opacity=\"0.18\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(45)\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(90)\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(135)\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(225)\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(270)\"/><path d=\"M0 -160V-210\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(315)\"/><circle r=\"130\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"wobble\"><g transform=\"translate(830 1000) rotate(23.5)\"><path d=\"M0 -145V145\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle r=\"100\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-55 -35q30 -30 60 -5q10 30 -25 45q-30 0 -35 -40Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M10 20q35 -10 50 20q-10 35 -40 30Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-50 -87A100 100 0 0 1 50 -87Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Atunci de ce e frig iarna? Ce crezi?",
+   "voiceover_en": "So why is it cold in winter? What do you think?"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M40 760L360 1020\" fill=\"none\" stroke=\"#ffd21f\" stroke-width=\"12\" stroke-linecap=\"round\"/><path class=\"draw\" d=\"M40 860L360 1120\" fill=\"none\" stroke=\"#ffd21f\" stroke-width=\"12\" stroke-linecap=\"round\"/><path class=\"draw\" d=\"M40 960L360 1220\" fill=\"none\" stroke=\"#ffd21f\" stroke-width=\"12\" stroke-linecap=\"round\"/><g class=\"float\"><g transform=\"translate(640 1060) rotate(23.5)\"><path d=\"M0 -255V255\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle r=\"210\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-116 -74q63 -63 126 -10q21 63 -52 94q-63 0 -74 -84Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M21 42q74 -21 105 42q-21 74 -84 63Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-105 -183A210 210 0 0 1 105 -183Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"girl\" data-x=\"250\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Axa e înclinată! Iarna, razele Soarelui ne cad pieziș, iar ziua e scurtă.",
+   "voiceover_en": "The axis is tilted! In winter the Sun's rays hit us at a slant, and the day is short."
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "pan-right",
+   "big": "**147** milioane km",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(210 980)\"><circle r=\"210\" fill=\"#fff4b0\" opacity=\"0.18\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(0)\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(45)\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(90)\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(135)\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(180)\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(225)\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(270)\"/><path d=\"M0 -180V-230\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\" transform=\"rotate(315)\"/><circle r=\"150\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><path class=\"draw\" d=\"M400 980H780\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-dasharray=\"30 22\"/><g class=\"float\"><g transform=\"translate(880 980) rotate(23.5)\"><path d=\"M0 -120V120\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><circle r=\"75\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-41 -26q22 -22 45 -4q8 22 -19 34q-22 0 -26 -30Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M8 15q26 -8 38 15q-8 26 -30 22Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-38 -65A75 75 0 0 1 38 -65Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"boy\" data-x=\"380\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"760\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Și surpriza? Pe trei ianuarie, Pământul ajunge cel mai aproape de Soare: cam o sută patruzeci și șapte de milioane de kilometri.",
+   "voiceover_en": "And the surprise? On 3 January, Earth gets closest to the Sun: about 147 million kilometres."
+  },
+  {
+   "bg": "snow",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-d\"><g transform=\"translate(830 1250)\"><circle r=\"150\" fill=\"#ffd21f\" opacity=\"0.3\"/><circle r=\"95\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(560 1560)\"><circle r=\"110\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cy=\"-170\" r=\"75\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-5 -175l50 12l-50 10Z\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"-25\" cy=\"-195\" r=\"9\" fill=\"#0b1d3a\"/><circle cx=\"20\" cy=\"-195\" r=\"9\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Deci nu distanța aduce iarna, ci înclinarea. Tu ai fi ghicit?",
+   "voiceover_en": "So it's not the distance that brings winter, it's the tilt. Would you have guessed?"
+  }
+ ],
+ "thumbnail": {
+  "text": "Iarna, mai **aproape** de Soare?",
+  "text_en": "In winter, closer to the Sun?"
+ },
+ "caption": "Iarna suntem mai aproape de Soare decât vara! ☀️\nPe 3 ianuarie Pământul ajunge la doar ~147 milioane km de Soare. Frigul vine din înclinarea axei, nu din distanță.\nTu ai fi ghicit?",
+ "first_comment": "Ce altă întrebare „de ce?” despre iarnă vrei să lămurim?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#iarna",
+  "#solstitiu",
+  "#stiinta",
+  "#astronomie"
+ ],
+ "fact_check": [
+  {
+   "claim": "Earth is closest to the Sun (perihelion) in early January; in 2027 on 3 January (02:33 UTC, i.e. 04:33 Romanian time).",
+   "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+   ]
+  },
+  {
+   "claim": "At perihelion Earth is about 147 million km from the Sun (EarthSky: 147,104,598 km for 2027; Space.com: 147,103,686 km for 2025).",
+   "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://space.com/what-is-perihelion",
+    "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html"
+   ]
+  },
+  {
+   "claim": "In early July (aphelion) Earth is farther, roughly 5 million km more (timeanddate 2027: 94,510,857 mi ≈ 152.1 million km vs 91,406,556 mi; Space.com: about 5 million km difference). Not stated with a number in the voiceover.",
+   "sources": [
+    "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+    "https://space.com/what-is-perihelion"
+   ]
+  },
+  {
+   "claim": "Seasons are caused by the tilt of Earth's axis, not by the distance from the Sun.",
+   "sources": [
+    "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+    "https://www.nationalgeographic.com/science/article/what-is-perihelion-earth-orbit",
+    "https://space.com/what-is-perihelion",
+    "https://www.digi24.ro/stiri/actualitate/evenimente/solstitiul-de-iarna-2026-cand-este-cea-mai-lunga-noapte-din-an-si-de-la-ce-data-se-maresc-zilele-4035187"
+   ]
+  },
+  {
+   "claim": "In winter sunlight arrives at a slant (low Sun) and days are short in the Northern Hemisphere; the solstice is the shortest day.",
+   "sources": [
+    "https://www.digi24.ro/stiri/actualitate/evenimente/solstitiul-de-iarna-2026-cand-este-cea-mai-lunga-noapte-din-an-si-de-la-ce-data-se-maresc-zilele-4035187",
+    "https://agerpres.ro/documentare/2025/12/21/21-decembrie---solstitiul-de-iarna--1513744",
+    "https://www.nationalgeographic.com/science/article/what-is-perihelion-earth-orbit"
+   ]
+  },
+  {
+   "claim": "The 2026 winter solstice and shortest day of the year is Monday 21 December 2026 (exact hour differs between sources, 22:50 vs 23:50, so no hour is used); Bucharest gets about 8 h 50 min of daylight.",
+   "sources": [
+    "https://www.digi24.ro/stiri/actualitate/evenimente/solstitiul-de-iarna-2026-cand-este-cea-mai-lunga-noapte-din-an-si-de-la-ce-data-se-maresc-zilele-4035187",
+    "https://agerpres.ro/documentare/2025/12/21/21-decembrie---solstitiul-de-iarna--1513744"
+   ]
+  }
+ ],
+ "sources": [
+  "https://earthsky.org/tonight/earth-comes-closest-to-sun-every-year-in-early-january/",
+  "https://timeanddate.com/astronomy/perihelion-aphelion-solstice.html",
+  "https://www.nationalgeographic.com/science/article/what-is-perihelion-earth-orbit",
+  "https://space.com/what-is-perihelion",
+  "https://www.digi24.ro/stiri/actualitate/evenimente/solstitiul-de-iarna-2026-cand-este-cea-mai-lunga-noapte-din-an-si-de-la-ce-data-se-maresc-zilele-4035187",
+  "https://agerpres.ro/documentare/2025/12/21/21-decembrie---solstitiul-de-iarna--1513744"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Pure astronomy/science-why topic based on NASA-style mainstream explanation (axial tilt causes seasons). No politics, religion (solstice treated only astronomically, no folk or religious customs), no ethnic or regional content, no brands, no real people (generic cartoon kids), no news, prices or unsafe content. The exact solstice hour was dropped because two Romanian sources disagree; the caption uses '~147 milioane km'. Distance and tilt numbers are only in fact_check where needed."
+ }
+}
