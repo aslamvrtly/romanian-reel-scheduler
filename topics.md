@@ -33,7 +33,7 @@ Add new topics at the end when it runs low.
 - [ ] ai-tech: Cum funcționează un cod QR?
 - [ ] nature: Vulcanii Noroioși de la Berca
 - [ ] traditions: Mărțișorul: de ce snurul alb-roșu? (pe lista UNESCO)
-- [ ] money-life: De ce prețurile se termină în ,99?
+- [x] money-life: De ce prețurile se termină în ,99?
 - [ ] romania: Coloana Infinitului: ce ascunde forma ei
 - [ ] science-why: De ce cerul e albastru, dar apusul e portocaliu?
 - [ ] ai-tech: Cum știe GPS-ul unde ești, fără internet?

@@ -1,0 +1,138 @@
+{
+ "title": "De ce prețurile se termină în 99?",
+ "title_en": "Why do prices end in 99?",
+ "summary_en": "Shops price things at 19.99 instead of 20 because of a trick of the brain called the left-digit effect: we read prices from left to right and the first digit sticks, so 19.99 feels like 'nineteen-something', much cheaper than 20, even though it's only one cent less. Researchers Eric Anderson (University of Chicago) and Duncan Simester (MIT) tested this in real women's clothing catalogs: in all three field experiments a price ending in 9 increased sales. In one test the same clothes sold to about 24% more customers at $39 than at the cheaper $35. That's why so many prices end in .99, especially in busy shopping seasons like Christmas. A simple defence: round the price up in your head before you decide.",
+ "pillar": "money-life",
+ "series": "BANI",
+ "publish_at": "2026-12-18T19:00:00+02:00",
+ "voice_style": "warm, playful Romanian storyteller sharing a shop secret, curious on the hook, a knowing tone on 'creierul nu vede asta', a teasing pause before the quiz, surprised and bright on the reveal, clear and simple on the explanation, friendly question at the end; natural pace, not over-excited",
+ "explain_en": "Scene 1 (city, slow zoom-in): a big orange price tag with a white '99' drawn on it wobbles in the top half, a blue shopping bag pops in, the boy looks amazed. Hook title: 'Why do prices end in 99?' Voice: do you know why so many prices end in ninety-nine? Scene 2 (room, big text '19,99 lei'): a gold '99' tag and a floating coin; the boy thinks: 19.99 is just one cent below 20, but the brain doesn't see it that way. Scene 3 (GHICEȘTE! quiz, room): two identical teal dresses on hangers slide in, one with a white tag and one with an orange tag; the girl thinks: the same clothes were put on sale at 35 or 39 dollars (a real experiment), which sold better? A) 35 dollars B) 39 dollars, with the countdown ring. Scene 4 (city, zoom-out, big text '+24% buyers'): answer B turns green; the dress pulses with shopping bags popping in, the girl cheers and the boy is amazed: the 39-dollar ones, almost a quarter more buyers even though they cost more. Scene 5 (plain sky, pan right): a big '99' tag, an arrow drawing left to right with a blinking eye under it; the boy presents: we read the price from the left and the first digit feels like the real price. Scene 6 (city sunset, zoom-out): a floating gift box, the boy waves in a winter hat, the girl shrugs: at Christmas, round the price up. Has it ever fooled you?",
+ "why_this_topic": "This is the last full shopping week before Christmas in Romania, so everyone is looking at price tags. 'Why does everything cost X,99?' is an everyday 'why' question with a strong curiosity gap and a surprising quiz (the more expensive price sold better), plus a useful money tip, which fits the money-life pillar that hasn't been used yet on the page (the last week was mostly science-why, romania and history). It's fully safe: no brands, people, politics or news, and only well-sourced research facts.",
+ "scenes": [
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "De ce prețurile se termină în **99**?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(560 860) scale(1.25) rotate(-8)\"><path d=\"M-220 -120H140L250 0L140 120H-220Z\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-110\" cy=\"-30\" r=\"34\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\"/><path d=\"M-76 -30Q-72 60 -136 70\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"10\" cy=\"-30\" r=\"34\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\"/><path d=\"M44 -30Q48 60 -16 70\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(870 1330)\"><path d=\"M-70 -40q0 -70 70 -70q70 0 70 70\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-110\" y=\"-40\" width=\"220\" height=\"200\" rx=\"16\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Știai de ce atâtea prețuri se termină în nouăzeci și nouă?",
+   "voiceover_en": "Do you know why so many prices end in ninety-nine?"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "big": "**19,99** lei",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(760 820) scale(0.9)\"><path d=\"M-220 -120H140L250 0L140 120H-220Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-110\" cy=\"-30\" r=\"34\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\"/><path d=\"M-76 -30Q-72 60 -136 70\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"10\" cy=\"-30\" r=\"34\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\"/><path d=\"M44 -30Q48 60 -16 70\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(860 1120)\"><circle r=\"60\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"36\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1700\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Nouăsprezece și nouăzeci și nouă e doar cu un ban sub douăzeci. Dar creierul nu vede asta.",
+   "voiceover_en": "Nineteen ninety-nine is just one cent below twenty. But your brain doesn't see it that way."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "35 de dolari",
+     "39 de dolari"
+    ],
+    "options_en": [
+     "35 dollars",
+     "39 dollars"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g transform=\"translate(250 1060)\"><path d=\"M0 -215a22 22 0 1 1 22 -22M-95 -165L0 -215L95 -165\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-45 -170h90l22 70l-30 12l58 230h-190l58 -230l-30 -12Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g transform=\"translate(100 -60) scale(0.35)\"><path d=\"M-220 -120H140L250 0L140 120H-220Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g class=\"slide-l\"><g transform=\"translate(830 1060)\"><path d=\"M0 -215a22 22 0 1 1 22 -22M-95 -165L0 -215L95 -165\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-45 -170h90l22 70l-30 12l58 230h-190l58 -230l-30 -12Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g transform=\"translate(100 -60) scale(0.35)\"><path d=\"M-220 -120H140L250 0L140 120H-220Z\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g data-char=\"girl\" data-x=\"540\" data-y=\"1720\" data-s=\"0.8\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Aceleași haine, puse la reducere: la treizeci și cinci sau la treizeci și nouă de dolari. Care s-au vândut mai bine?",
+   "voiceover_en": "The same clothes, put on sale: at 35 or at 39 dollars. Which sold better?"
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "**+24%** cumpărători",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(540 1050) scale(1.15)\"><path d=\"M0 -215a22 22 0 1 1 22 -22M-95 -165L0 -215L95 -165\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M-45 -170h90l22 70l-30 12l58 230h-190l58 -230l-30 -12Z\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g transform=\"translate(100 -60) scale(0.35)\"><path d=\"M-220 -120H140L250 0L140 120H-220Z\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g class=\"pop\"><g transform=\"translate(200 1380) scale(0.7)\"><path d=\"M-70 -40q0 -70 70 -70q70 0 70 70\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-110\" y=\"-40\" width=\"220\" height=\"200\" rx=\"16\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(880 1380) scale(0.7)\"><path d=\"M-70 -40q0 -70 70 -70q70 0 70 70\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-110\" y=\"-40\" width=\"220\" height=\"200\" rx=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"girl\" data-x=\"300\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g><g data-char=\"boy\" data-x=\"800\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Cele de treizeci și nouă! Aproape un sfert mai mulți cumpărători, deși erau mai scumpe.",
+   "voiceover_en": "The 39-dollar ones! Almost a quarter more buyers, even though they cost more."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(540 900) scale(1.2)\"><path d=\"M-220 -120H140L250 0L140 120H-220Z\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"170\" cy=\"0\" r=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-110\" cy=\"-30\" r=\"34\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\"/><path d=\"M-76 -30Q-72 60 -136 70\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"10\" cy=\"-30\" r=\"34\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\"/><path d=\"M44 -30Q48 60 -16 70\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g><path class=\"draw\" d=\"M200 1130H880\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><path class=\"draw\" d=\"M840 1095L885 1130L840 1165\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"12\" stroke-linecap=\"round\"/><g class=\"blink\"><g transform=\"translate(330 1270)\"><path d=\"M-80 0Q0 -60 80 0Q0 60 -80 0Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"24\" fill=\"#0b1d3a\"/></g></g><g data-char=\"boy\" data-x=\"760\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Citim prețul de la stânga, iar prima cifră pare prețul adevărat.",
+   "voiceover_en": "We read the price from the left, and the first digit feels like the real price."
+  },
+  {
+   "bg": "city",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(540 1000)\"><rect x=\"-110\" y=\"-90\" width=\"220\" height=\"180\" rx=\"10\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 -90V90M-110 0H110\" stroke=\"#f2b632\" stroke-width=\"20\"/><path d=\"M0 -90q-60 -70 -80 -10q20 20 80 10q60 10 80 -10q-20 -60 -80 10Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"boy\" data-x=\"260\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"830\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"shrug\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "De Crăciun, rotunjește prețul în sus. Pe tine te-a păcălit vreodată?",
+   "voiceover_en": "At Christmas, round the price up. Has it ever fooled you?"
+  }
+ ],
+ "thumbnail": {
+  "text": "De ce prețul e **,99**?",
+  "text_en": "Why is the price .99?"
+ },
+ "caption": "De ce costă totul 19,99 și nu 20? 🛍️\nCreierul citește prețul de la stânga, iar un singur ban schimbă tot. Într-un experiment, hainele de 39$ s-au vândut mai bine decât cele de 35$!\nPe tine te-a păcălit vreodată un preț cu ,99?",
+ "first_comment": "Ce alt „truc” din magazine vrei să lămurim?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#bani",
+  "#cumparaturi",
+  "#craciun",
+  "#psihologie"
+ ],
+ "fact_check": [
+  {
+   "claim": "In field experiments with women's clothing catalogs, Anderson (Chicago) & Simester (MIT) found that a $9 price ending increased demand in all three experiments (Quantitative Marketing and Economics, 2003).",
+   "sources": [
+    "https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Price%20Cues%20Book%20Chapter%20Jan%203.pdf",
+    "https://courses.lumenlearning.com/clinton-marketing/chapter/reading-the-psychology-of-pricing/",
+    "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/mind-your-pricing-cues"
+   ]
+  },
+  {
+   "claim": "The same clothing discounted to $39 sold to about 24% more customers than when discounted to $35 (said as 'almost a quarter' in the voiceover).",
+   "sources": [
+    "https://courses.lumenlearning.com/clinton-marketing/chapter/reading-the-psychology-of-pricing/",
+    "https://www.inc.com/help-scout/how-pricing-psychology-can-improve-your-sales.html",
+    "https://pressbooks.pub/agreatmarketingtextbook/chapter/reading-the-psychology-of-pricing/"
+   ]
+  },
+  {
+   "claim": "In the related catalog test the $39 price outsold the cheaper $34 (not used in the voiceover, supports the story).",
+   "sources": [
+    "https://cxl.com/blog/pricing-experiments-you-might-not-know-but-can-learn-from/",
+    "https://theamericangenius.com/why-prices-ending-9-sell-best-mit-study/amp"
+   ]
+  },
+  {
+   "claim": "Left-digit effect: shoppers notice the leftmost digit first, so 19.99 feels closer to 19 than to 20.",
+   "sources": [
+    "https://www.simon-kucher.com/en/insights/why-prices-end-99-and-other-psychological-pricing-tactics",
+    "https://adevarul.ro/stiri-interne/societate/strategia-care-ne-goleste-buzunarele-cum-ne-2521149.html",
+    "https://theamericangenius.com/why-prices-ending-9-sell-best-mit-study/amp"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.kellogg.northwestern.edu/faculty/anderson_e/htm/personalpage_files/Papers/Price%20Cues%20Book%20Chapter%20Jan%203.pdf",
+  "https://courses.lumenlearning.com/clinton-marketing/chapter/reading-the-psychology-of-pricing/",
+  "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/mind-your-pricing-cues",
+  "https://www.inc.com/help-scout/how-pricing-psychology-can-improve-your-sales.html",
+  "https://pressbooks.pub/agreatmarketingtextbook/chapter/reading-the-psychology-of-pricing/",
+  "https://cxl.com/blog/pricing-experiments-you-might-not-know-but-can-learn-from/",
+  "https://theamericangenius.com/why-prices-ending-9-sell-best-mit-study/amp",
+  "https://www.simon-kucher.com/en/insights/why-prices-end-99-and-other-psychological-pricing-tactics",
+  "https://adevarul.ro/stiri-interne/societate/strategia-care-ne-goleste-buzunarele-cum-ne-2521149.html"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "General money-life/consumer psychology topic. No brands, shops or companies are named or shown (generic clothes, bags and a price tag drawn without text). The 19,99 lei figure is an illustrative example, not a real or news price. Research is named only generically ('cercetătorii'); no real people are shown (generic cartoon kids). The advice ('round the price up in your head') is a general budgeting tip, not financial/investment advice. No politics, religion (Christmas mentioned only as a shopping season), ethnic content, news or unsafe content. The popular cash-register/anti-theft origin story of .99 prices was dropped because it could not be confirmed by 2 reliable sources; the counter-study on round prices (Wadhwa & Zhang) was left out to keep the story simple, and the wording avoids saying .99 always works."
+ }
+}
