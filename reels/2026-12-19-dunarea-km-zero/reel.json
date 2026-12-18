@@ -1,0 +1,1165 @@
+{
+ "scenes": [
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "title": "Un fluviu care trece prin **10 țări**",
+   "map": {
+    "view": [
+     7.5,
+     42.8,
+     30.5,
+     50.2
+    ],
+    "rivers": true,
+    "routes": [
+     {
+      "points": [
+       [
+        8.5,
+        47.95
+       ],
+       [
+        9.99,
+        48.4
+       ],
+       [
+        11.42,
+        48.76
+       ],
+       [
+        12.1,
+        49.02
+       ],
+       [
+        13.46,
+        48.57
+       ],
+       [
+        14.29,
+        48.31
+       ],
+       [
+        15.6,
+        48.39
+       ],
+       [
+        16.37,
+        48.21
+       ],
+       [
+        17.21,
+        48.06
+       ],
+       [
+        17.76,
+        47.77
+       ],
+       [
+        18.9,
+        47.8
+       ],
+       [
+        19.06,
+        47.5
+       ],
+       [
+        18.88,
+        47.15
+       ],
+       [
+        18.98,
+        46.74
+       ],
+       [
+        18.87,
+        46.59
+       ],
+       [
+        18.92,
+        46.27
+       ],
+       [
+        18.73,
+        46.01
+       ],
+       [
+        18.92,
+        45.6
+       ],
+       [
+        19.06,
+        45.52
+       ],
+       [
+        19.0,
+        45.4
+       ],
+       [
+        19.27,
+        45.28
+       ],
+       [
+        19.86,
+        45.27
+       ],
+       [
+        20.25,
+        45.15
+       ],
+       [
+        20.35,
+        44.91
+       ],
+       [
+        20.64,
+        44.83
+       ],
+       [
+        20.73,
+        44.69
+       ],
+       [
+        21.36,
+        44.83
+       ],
+       [
+        22.09,
+        44.54
+       ],
+       [
+        22.5,
+        44.71
+       ],
+       [
+        22.64,
+        44.65
+       ],
+       [
+        22.73,
+        44.57
+       ],
+       [
+        22.55,
+        44.54
+       ],
+       [
+        22.49,
+        44.44
+       ],
+       [
+        23.03,
+        44.08
+       ],
+       [
+        22.87,
+        43.95
+       ],
+       [
+        22.92,
+        43.83
+       ],
+       [
+        23.6,
+        43.82
+       ],
+       [
+        24.4,
+        43.72
+       ],
+       [
+        24.9,
+        43.7
+       ],
+       [
+        25.35,
+        43.62
+       ],
+       [
+        25.69,
+        43.71
+       ],
+       [
+        26.49,
+        44.08
+       ],
+       [
+        27.41,
+        44.14
+       ],
+       [
+        28.02,
+        44.34
+       ],
+       [
+        28.08,
+        44.48
+       ],
+       [
+        27.83,
+        44.8
+       ],
+       [
+        28.01,
+        45.36
+       ],
+       [
+        28.21,
+        45.45
+       ],
+       [
+        28.76,
+        45.23
+       ],
+       [
+        29.66,
+        45.16
+       ]
+      ],
+      "color": "#3a86ff",
+      "icon": "ship",
+      "time": 3.4,
+      "start": 0.4
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       29.66,
+       45.16
+      ],
+      "label": "Marea Neagră",
+      "side": "top",
+      "start": 3.4
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"170\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Știai că un singur fluviu trece prin zece țări? E Dunărea!",
+   "voiceover_en": "Did you know that a single river flows through ten countries? It's the Danube!"
+  },
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "map": {
+    "view": [
+     7.0,
+     46.6,
+     13.5,
+     49.6
+    ],
+    "to": [
+     8.0,
+     43.5,
+     22.5,
+     49.8
+    ],
+    "fly_time": 3.2,
+    "rivers": true,
+    "routes": [
+     {
+      "points": [
+       [
+        8.5,
+        47.95
+       ],
+       [
+        9.99,
+        48.4
+       ],
+       [
+        11.42,
+        48.76
+       ],
+       [
+        12.1,
+        49.02
+       ],
+       [
+        13.46,
+        48.57
+       ],
+       [
+        14.29,
+        48.31
+       ],
+       [
+        15.6,
+        48.39
+       ],
+       [
+        16.37,
+        48.21
+       ],
+       [
+        17.21,
+        48.06
+       ],
+       [
+        17.76,
+        47.77
+       ],
+       [
+        18.9,
+        47.8
+       ],
+       [
+        19.06,
+        47.5
+       ],
+       [
+        18.88,
+        47.15
+       ],
+       [
+        18.98,
+        46.74
+       ],
+       [
+        18.87,
+        46.59
+       ],
+       [
+        18.92,
+        46.27
+       ],
+       [
+        18.73,
+        46.01
+       ],
+       [
+        18.92,
+        45.6
+       ],
+       [
+        19.06,
+        45.52
+       ],
+       [
+        19.0,
+        45.4
+       ],
+       [
+        19.27,
+        45.28
+       ],
+       [
+        19.86,
+        45.27
+       ],
+       [
+        20.25,
+        45.15
+       ],
+       [
+        20.35,
+        44.91
+       ],
+       [
+        20.64,
+        44.83
+       ]
+      ],
+      "color": "#3a86ff",
+      "icon": "none",
+      "time": 3.6,
+      "start": 0.2
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       8.5,
+       47.95
+      ],
+      "label": "Pădurea Neagră",
+      "side": "top",
+      "start": 0.3
+     },
+     {
+      "at": [
+       16.37,
+       48.21
+      ],
+      "label": "Viena",
+      "side": "left",
+      "start": 2.4
+     },
+     {
+      "at": [
+       17.11,
+       48.15
+      ],
+      "label": "Bratislava",
+      "side": "top",
+      "start": 3.0
+     },
+     {
+      "at": [
+       19.04,
+       47.5
+      ],
+      "label": "Budapesta",
+      "side": "right",
+      "start": 3.6
+     },
+     {
+      "at": [
+       20.46,
+       44.82
+      ],
+      "label": "Belgrad",
+      "side": "right",
+      "start": 4.2
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"girl\" data-x=\"160\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Pornește din Pădurea Neagră, în Germania, și trece prin patru capitale: Viena, Bratislava, Budapesta și Belgrad.",
+   "voiceover_en": "It starts in the Black Forest, in Germany, and flows through four capitals: Vienna, Bratislava, Budapest and Belgrade."
+  },
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "big": "**1.075** km",
+   "map": {
+    "view": [
+     20.0,
+     43.3,
+     30.2,
+     48.4
+    ],
+    "highlight": [
+     "ROU"
+    ],
+    "rivers": true,
+    "routes": [
+     {
+      "points": [
+       [
+        21.36,
+        44.83
+       ],
+       [
+        22.09,
+        44.54
+       ],
+       [
+        22.5,
+        44.71
+       ],
+       [
+        22.64,
+        44.65
+       ],
+       [
+        22.73,
+        44.57
+       ],
+       [
+        22.55,
+        44.54
+       ],
+       [
+        22.49,
+        44.44
+       ],
+       [
+        23.03,
+        44.08
+       ],
+       [
+        22.87,
+        43.95
+       ],
+       [
+        22.92,
+        43.83
+       ],
+       [
+        23.6,
+        43.82
+       ],
+       [
+        24.4,
+        43.72
+       ],
+       [
+        24.9,
+        43.7
+       ],
+       [
+        25.35,
+        43.62
+       ],
+       [
+        25.69,
+        43.71
+       ],
+       [
+        26.49,
+        44.08
+       ],
+       [
+        27.41,
+        44.14
+       ],
+       [
+        28.02,
+        44.34
+       ],
+       [
+        28.08,
+        44.48
+       ],
+       [
+        27.83,
+        44.8
+       ],
+       [
+        28.01,
+        45.36
+       ],
+       [
+        28.21,
+        45.45
+       ],
+       [
+        28.76,
+        45.23
+       ],
+       [
+        29.66,
+        45.16
+       ]
+      ],
+      "color": "#3a86ff",
+      "icon": "ship",
+      "time": 3.2,
+      "start": 0.5
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"170\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Peste o treime din drum o face prin România: o mie șaptezeci și cinci de kilometri.",
+   "voiceover_en": "More than a third of its journey runs through Romania: 1,075 kilometres."
+  },
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "La izvor, Germania",
+     "La Sulina"
+    ],
+    "options_en": [
+     "At the source, Germany",
+     "At Sulina"
+    ],
+    "answer": 1
+   },
+   "map": {
+    "view": [
+     6.5,
+     40.8,
+     31.0,
+     51.2
+    ],
+    "rivers": true,
+    "routes": [
+     {
+      "points": [
+       [
+        8.5,
+        47.95
+       ],
+       [
+        9.99,
+        48.4
+       ],
+       [
+        11.42,
+        48.76
+       ],
+       [
+        12.1,
+        49.02
+       ],
+       [
+        13.46,
+        48.57
+       ],
+       [
+        14.29,
+        48.31
+       ],
+       [
+        15.6,
+        48.39
+       ],
+       [
+        16.37,
+        48.21
+       ],
+       [
+        17.21,
+        48.06
+       ],
+       [
+        17.76,
+        47.77
+       ],
+       [
+        18.9,
+        47.8
+       ],
+       [
+        19.06,
+        47.5
+       ],
+       [
+        18.88,
+        47.15
+       ],
+       [
+        18.98,
+        46.74
+       ],
+       [
+        18.87,
+        46.59
+       ],
+       [
+        18.92,
+        46.27
+       ],
+       [
+        18.73,
+        46.01
+       ],
+       [
+        18.92,
+        45.6
+       ],
+       [
+        19.06,
+        45.52
+       ],
+       [
+        19.0,
+        45.4
+       ],
+       [
+        19.27,
+        45.28
+       ],
+       [
+        19.86,
+        45.27
+       ],
+       [
+        20.25,
+        45.15
+       ],
+       [
+        20.35,
+        44.91
+       ],
+       [
+        20.64,
+        44.83
+       ],
+       [
+        20.73,
+        44.69
+       ],
+       [
+        21.36,
+        44.83
+       ],
+       [
+        22.09,
+        44.54
+       ],
+       [
+        22.5,
+        44.71
+       ],
+       [
+        22.64,
+        44.65
+       ],
+       [
+        22.73,
+        44.57
+       ],
+       [
+        22.55,
+        44.54
+       ],
+       [
+        22.49,
+        44.44
+       ],
+       [
+        23.03,
+        44.08
+       ],
+       [
+        22.87,
+        43.95
+       ],
+       [
+        22.92,
+        43.83
+       ],
+       [
+        23.6,
+        43.82
+       ],
+       [
+        24.4,
+        43.72
+       ],
+       [
+        24.9,
+        43.7
+       ],
+       [
+        25.35,
+        43.62
+       ],
+       [
+        25.69,
+        43.71
+       ],
+       [
+        26.49,
+        44.08
+       ],
+       [
+        27.41,
+        44.14
+       ],
+       [
+        28.02,
+        44.34
+       ],
+       [
+        28.08,
+        44.48
+       ],
+       [
+        27.83,
+        44.8
+       ],
+       [
+        28.01,
+        45.36
+       ],
+       [
+        28.21,
+        45.45
+       ],
+       [
+        28.76,
+        45.23
+       ],
+       [
+        29.66,
+        45.16
+       ]
+      ],
+      "color": "#3a86ff",
+      "icon": "none",
+      "time": 0.8,
+      "start": 0.0
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       8.5,
+       47.95
+      ],
+      "label": "A",
+      "side": "bottom",
+      "start": 0.6
+     },
+     {
+      "at": [
+       29.66,
+       45.16
+      ],
+      "label": "B",
+      "side": "bottom",
+      "start": 0.9
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"540\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Distanțele pe Dunăre se măsoară în kilometri. Unde crezi că e kilometrul zero?",
+   "voiceover_en": "Distances on the Danube are measured in kilometres. Where do you think kilometre zero is?"
+  },
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "map": {
+    "view": [
+     20.0,
+     42.5,
+     31.0,
+     48.5
+    ],
+    "to": [
+     26.8,
+     43.9,
+     30.4,
+     46.3
+    ],
+    "fly_time": 3.0,
+    "rivers": true,
+    "routes": [
+     {
+      "points": [
+       [
+        21.36,
+        44.83
+       ],
+       [
+        22.09,
+        44.54
+       ],
+       [
+        22.5,
+        44.71
+       ],
+       [
+        22.64,
+        44.65
+       ],
+       [
+        22.73,
+        44.57
+       ],
+       [
+        22.55,
+        44.54
+       ],
+       [
+        22.49,
+        44.44
+       ],
+       [
+        23.03,
+        44.08
+       ],
+       [
+        22.87,
+        43.95
+       ],
+       [
+        22.92,
+        43.83
+       ],
+       [
+        23.6,
+        43.82
+       ],
+       [
+        24.4,
+        43.72
+       ],
+       [
+        24.9,
+        43.7
+       ],
+       [
+        25.35,
+        43.62
+       ],
+       [
+        25.69,
+        43.71
+       ],
+       [
+        26.49,
+        44.08
+       ],
+       [
+        27.41,
+        44.14
+       ],
+       [
+        28.02,
+        44.34
+       ],
+       [
+        28.08,
+        44.48
+       ],
+       [
+        27.83,
+        44.8
+       ],
+       [
+        28.01,
+        45.36
+       ],
+       [
+        28.21,
+        45.45
+       ],
+       [
+        28.76,
+        45.23
+       ],
+       [
+        29.66,
+        45.16
+       ]
+      ],
+      "color": "#3a86ff",
+      "icon": "none",
+      "time": 0.6,
+      "start": 0.0
+     }
+    ],
+    "glow": [
+     {
+      "at": [
+       29.66,
+       45.16
+      ],
+      "r_km": 25
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       29.66,
+       45.16
+      ],
+      "label": "km 0",
+      "side": "top",
+      "start": 2.6
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"girl\" data-x=\"170\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "La Sulina! Kilometrii se numără de la vărsare, unde Dunărea întâlnește Marea Neagră.",
+   "voiceover_en": "At Sulina! The kilometres are counted from the mouth, where the Danube meets the Black Sea."
+  },
+  {
+   "bg": "map",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "map": {
+    "view": [
+     20.0,
+     43.3,
+     30.2,
+     48.4
+    ],
+    "highlight": [
+     "ROU"
+    ],
+    "rivers": true,
+    "routes": [
+     {
+      "points": [
+       [
+        29.66,
+        45.16
+       ],
+       [
+        28.76,
+        45.23
+       ],
+       [
+        28.21,
+        45.45
+       ],
+       [
+        28.01,
+        45.36
+       ],
+       [
+        27.83,
+        44.8
+       ],
+       [
+        28.08,
+        44.48
+       ],
+       [
+        28.02,
+        44.34
+       ],
+       [
+        27.41,
+        44.14
+       ],
+       [
+        26.49,
+        44.08
+       ],
+       [
+        25.69,
+        43.71
+       ],
+       [
+        25.35,
+        43.62
+       ],
+       [
+        24.9,
+        43.7
+       ],
+       [
+        24.4,
+        43.72
+       ],
+       [
+        23.6,
+        43.82
+       ],
+       [
+        22.92,
+        43.83
+       ],
+       [
+        22.87,
+        43.95
+       ],
+       [
+        23.03,
+        44.08
+       ],
+       [
+        22.49,
+        44.44
+       ],
+       [
+        22.55,
+        44.54
+       ],
+       [
+        22.73,
+        44.57
+       ],
+       [
+        22.64,
+        44.65
+       ],
+       [
+        22.5,
+        44.71
+       ],
+       [
+        22.09,
+        44.54
+       ],
+       [
+        21.36,
+        44.83
+       ]
+      ],
+      "color": "#fb5601",
+      "icon": "ship",
+      "time": 3.0,
+      "start": 0.3
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"170\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"910\" data-y=\"1780\" data-s=\"0.58\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Deci, pe hărțile marinarilor, Dunărea se numără de la noi. Tu unde ai văzut Dunărea?",
+   "voiceover_en": "So, on sailors' charts, the Danube is counted from our country. Where have you seen the Danube?"
+  }
+ ],
+ "title": "Unde e kilometrul zero al Dunării?",
+ "title_en": "Where is kilometre zero of the Danube?",
+ "summary_en": "The Danube flows through or along ten countries: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova and Ukraine. It rises in Germany's Black Forest, near Donaueschingen, and runs about 2,850 km to the Black Sea, passing four capital cities on the way: Vienna, Bratislava, Budapest and Belgrade. About 1,075 km of it, more than a third, runs through Romania, from Baziaș to Sulina. The surprise: distances on the Danube are counted from the mouth upstream, so kilometre zero is not at the source in Germany but at Sulina, in Romania, where the river meets the Black Sea. That's why river signs and sailors' charts count kilometres 'backwards' from the sea.",
+ "pillar": "romania",
+ "series": "PE HARTĂ",
+ "publish_at": "2026-12-19T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller on a map journey, amazed on the hook, steady travelling rhythm while listing the capitals, a little proud on Romania's 1,075 km, a teasing pause before the quiz, bright reveal on 'La Sulina!', friendly question at the end; natural pace, not over-excited",
+ "thumbnail": {
+  "text": "Dunărea: **10** țări",
+  "text_en": "The Danube: 10 countries"
+ },
+ "caption": "Un singur fluviu, zece țări și patru capitale 🗺️\nDunărea pornește din Pădurea Neagră, dar kilometrul zero e la Sulina: distanțele se numără de la vărsare.\nTu unde ai văzut Dunărea?",
+ "first_comment": "Ce alt loc din România vrei să-l vedem pe hartă?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#dunarea",
+  "#sulina",
+  "#geografie",
+  "#harta"
+ ],
+ "fact_check": [
+  {
+   "claim": "The Danube flows through or along 10 countries: Germany, Austria, Slovakia, Hungary, Croatia, Serbia, Romania, Bulgaria, Moldova, Ukraine.",
+   "sources": [
+    "https://www.ebsco.com/research-starters/environmental-sciences/danube-river",
+    "https://www.worldatlas.com/articles/where-does-the-danube-river-flow.html",
+    "https://ihk.de/ulm/international/kompetenzzentrum/danube-river-facts-3492670",
+    "https://spotmedia.ro/stiri/timp-liber/dunarea-inegalabilul-fluviu-care-ascunde-taine-nebanuite-lmt"
+   ]
+  },
+  {
+   "claim": "It rises in the Black Forest in Germany (Breg and Brigach meet at Donaueschingen).",
+   "sources": [
+    "https://www.ebsco.com/research-starters/environmental-sciences/danube-river",
+    "https://ihk.de/ulm/international/kompetenzzentrum/danube-river-facts-3492670",
+    "https://www.worldatlas.com/articles/where-does-the-danube-river-flow.html"
+   ]
+  },
+  {
+   "claim": "It passes four capitals: Vienna, Bratislava, Budapest and Belgrade.",
+   "sources": [
+    "https://arhitectura-1906.ro/en/2023/04/1075-km-2/",
+    "https://ihk.de/ulm/international/kompetenzzentrum/danube-river-facts-3492670",
+    "https://spotmedia.ro/stiri/timp-liber/dunarea-inegalabilul-fluviu-care-ascunde-taine-nebanuite-lmt"
+   ]
+  },
+  {
+   "claim": "About 1,075 km of the Danube runs through Romania (Baziaș to Sulina); with a total length of about 2,850 km that is more than a third (1,075/2,850 = 38%). Spotmedia calls it 'o treime'; the voiceover says 'peste o treime'.",
+   "sources": [
+    "https://arhitectura-1906.ro/en/2023/04/1075-km-2/",
+    "https://spotmedia.ro/stiri/timp-liber/dunarea-inegalabilul-fluviu-care-ascunde-taine-nebanuite-lmt",
+    "https://www.ebsco.com/research-starters/environmental-sciences/danube-river",
+    "https://www.worldatlas.com/articles/where-does-the-danube-river-flow.html"
+   ]
+  },
+  {
+   "claim": "Distances on the Danube are counted from the mouth upstream; kilometre zero is at Sulina (AFDJ uses Mile 0 = Sulina harbour; Brăila is at km 175).",
+   "sources": [
+    "https://spotmedia.ro/stiri/timp-liber/dunarea-inegalabilul-fluviu-care-ascunde-taine-nebanuite-lmt",
+    "https://afdj.ro/en/node/27",
+    "https://arhitectura-1906.ro/en/2023/04/1075-km-2/"
+   ]
+  }
+ ],
+ "explain_en": "A new MAP-style reel: every scene is a clean cartoon map of Europe (sea, land, rivers) that zooms and pans, with an animated route, pins with name labels and the usual narrator kids in the corner. Scene 1 (wide map of Europe): a blue line draws the whole Danube from Germany to the Black Sea while a little boat sails along it, a pin pops up at the Black Sea, the boy is amazed. Hook title: 'A river that flows through 10 countries'. Voice: did you know one river flows through ten countries? It's the Danube! Scene 2 (map flies out from the Black Forest): pins pop up one by one: Black Forest, Vienna, Bratislava, Budapest, Belgrade, while the girl presents: it starts in the Black Forest in Germany and passes four capitals. Scene 3 (map of Romania, Romania highlighted in orange, big text '1,075 km'): the boat sails the Romanian stretch of the Danube, the boy points: more than a third of its journey is through Romania, 1,075 km. Scene 4 (GHICEȘTE! quiz, wide map with pin A at the source and pin B at the Black Sea): where do you think kilometre zero is? A) At the source, Germany B) At Sulina. Scene 5 (answer B turns green, the map flies into the Danube Delta, a yellow glow and a 'km 0' pin at Sulina, the girl cheers): At Sulina! Kilometres are counted from the mouth, where the Danube meets the Black Sea. Scene 6 (Romania at sunset, an orange route sails back upstream from Sulina): so on sailors' charts the Danube is counted from our country. Where have you seen the Danube?",
+ "why_this_topic": "Aslam asked for a new map-style format about interesting history/geography; the Danube is the perfect first map story for Romania: everyone knows the river, but few know it crosses ten countries and that its kilometre zero is at Sulina, in Romania, which gives a strong proud-and-surprised twist and an easy A/B quiz. It's evergreen (no news needed), 100% non-political when told as geography, and it shows off what the map can do (a long animated route, pins with labels, a fly-in zoom to the Delta). It also rotates the pillar after the money-life reel.",
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral geography/navigation topic. Countries are only listed as places the river passes; no politics, borders, disputes or governments are discussed. Only Romania is highlighted on the map (no other borders drawn, coastlines only), so no disputed borders (e.g. Crimea, Transnistria, Kosovo) are shown. Moldova and Ukraine are only named in fact_check/summary, not in the voiceover. Capitals are named only as cities on the river. No brands, real people (generic cartoon kids), religion, news or unsafe content. The 'most international river in the world' claim was left out because only one type of source supported it. Map data: Natural Earth (public domain)."
+ },
+ "sources": [
+  "https://www.ebsco.com/research-starters/environmental-sciences/danube-river",
+  "https://www.worldatlas.com/articles/where-does-the-danube-river-flow.html",
+  "https://ihk.de/ulm/international/kompetenzzentrum/danube-river-facts-3492670",
+  "https://spotmedia.ro/stiri/timp-liber/dunarea-inegalabilul-fluviu-care-ascunde-taine-nebanuite-lmt",
+  "https://arhitectura-1906.ro/en/2023/04/1075-km-2/",
+  "https://afdj.ro/en/node/27"
+ ]
+}

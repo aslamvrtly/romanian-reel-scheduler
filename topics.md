@@ -41,3 +41,8 @@ Add new topics at the end when it runs low.
 - [ ] nature: Ursul brun: de ce doarme toată iarna?
 - [x] nature: Geminidele: ploaia de stele care vine dintr-un asteroid (vârf 13–14 decembrie)
 - [x] science-why: Iarna suntem mai aproape de Soare (periheliu 3 ianuarie, solstițiu 21 decembrie)
+- [x] romania (PE HARTĂ): Dunărea trece prin 10 țări, dar kilometrul zero e la Sulina
+- [ ] nature (PE HARTĂ): Drumul berzelor: din România până în Africa și înapoi
+- [ ] science-why (PE HARTĂ): Marea Neagră: de ce e „neagră” și ce ascunde la adâncime
+- [ ] nature (PE HARTĂ): Delta Dunării crește spre mare în fiecare an
+- [ ] romania (PE HARTĂ): Paralela 45: România e la jumătatea drumului dintre Ecuator și Polul Nord
