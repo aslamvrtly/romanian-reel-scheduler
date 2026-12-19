@@ -28,7 +28,7 @@ Add new topics at the end when it runs low.
 - [ ] money-life: Regula 50/30/20 pentru salariu
 - [ ] nature: Delta Dunării: casa pelicanilor
 - [ ] history: Traian Vuia și zborul din 1906
-- [ ] science-why: De ce sarea topește gheața de pe drum?
+- [x] science-why: De ce sarea topește gheața de pe drum?
 - [ ] romania: Sfinxul din Bucegi: l-a sculptat vântul?
 - [ ] ai-tech: Cum funcționează un cod QR?
 - [ ] nature: Vulcanii Noroioși de la Berca

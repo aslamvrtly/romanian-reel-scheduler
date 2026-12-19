@@ -1,0 +1,146 @@
+{
+ "title": "De ce sarea „topește” gheața de pe drum?",
+ "title_en": "Why does salt 'melt' the ice on the road?",
+ "summary_en": "Salt doesn't really melt ice on its own: a dry grain of salt just sits on frozen ice. It only works once it dissolves in a little liquid water, which the sun or the friction of car tyres provides. Salty water has a lower freezing point than pure water (0 °C), so the ice turns to slush that doesn't refreeze. This 'freezing point depression' has a limit: ordinary road salt works well only down to about -9 °C (15 °F); below that it works very slowly, and under about -21 °C it doesn't work at all, which is why sand is used in very hard frosts. The same effect explains why the sea freezes later than lakes: seawater only freezes at about -2 °C.",
+ "pillar": "science-why",
+ "series": "DE CE?",
+ "publish_at": "2026-12-20T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller, playful surprise on the hook, clear and simple on the explanation, a teasing pause before the quiz, confident 'Aproape deloc!', light wonder on the sea twist, friendly question at the end, natural pace, not over-excited",
+ "explain_en": "Scene 1 (snowy hills, slow zoom-in): a big blue ice block, a salt shaker tipped over it with salt grains drifting down; the boy in an orange winter hat looks amazed. Hook title: 'Salt does NOT melt ice?' Voice: did you know road salt doesn't actually melt ice? Scene 2 (city street, static): a long slab of ice with one big salt grain pulsing on it; the boy shrugs: a dry grain of salt just sits on the ice. Scene 3 (snowy hills, zoom-in, big text '0°C? No!'): a sun and a spinning car tyre above an ice slab; a blue puddle of water grows on the ice and salt grains float into it; the boy presents: first the sun or the tyres melt a drop of water, the salt dissolves in it, and salty water no longer freezes at zero. Scene 4 (GHICEȘTE! quiz, snowy night): a shaking thermometer with a very low level, a wobbling salt shaker, the boy thinks: at minus twenty degrees, does salt still help? A) Yes, just as well B) Hardly at all, with the countdown ring. Scene 5 (snowy night, zoom-out, big text 'only down to -9°C'): answer B turns green; the boy points at a thermometer, the girl is amazed: hardly at all, salt only works well down to about minus nine. Scene 6 (beach at sunset, zoom-out, big text 'the sea: -2°C'): a small ice floe floats on the sea, a snowflake spins, the boy waves and the girl cheers: and the surprise? Because of salt, the sea only freezes at about minus two degrees. Would you have guessed?",
+ "why_this_topic": "Mid-December in Romania: ANM forecasts cold spells and snow before Christmas, and every driver and pedestrian sees salt spread on roads and pavements right now, so it's a timely everyday 'why' question. The myth-busting hook ('salt doesn't melt ice') gives a strong curiosity gap, the -20 °C quiz is easy to argue about in comments, and the sea twist adds a second 'wow'. It's on the topic bank (science-why), rotates after the money-life (prices ,99) and map (Danube) reels, and is 100% safe: no politics, religion, people, brands, news or prices.",
+ "scenes": [
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "Sarea **nu** topește gheața?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(0 0)\"><rect x=\"380\" y=\"980\" width=\"560\" height=\"200\" rx=\"26\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M410 1005l60 0M410 1030l30 0\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"wobble\"><g><g transform=\"translate(660 700) rotate(150) scale(1.25)\"><rect x=\"-70\" y=\"-60\" width=\"140\" height=\"200\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -50q0 -70 70 -70q70 0 70 70Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-25\" cy=\"-80\" r=\"8\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"-95\" r=\"8\" fill=\"#0b1d3a\"/><circle cx=\"25\" cy=\"-80\" r=\"8\" fill=\"#0b1d3a\"/></g></g></g><g class=\"slide-d\"><g><rect x=\"620\" y=\"860\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 620 860)\"/><rect x=\"680\" y=\"900\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 680 900)\"/><rect x=\"600\" y=\"930\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 600 930)\"/><rect x=\"720\" y=\"950\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 720 950)\"/><rect x=\"650\" y=\"970\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 650 970)\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Știai că sarea de pe drum nu topește, de fapt, gheața?",
+   "voiceover_en": "Did you know that the salt on the road doesn't actually melt the ice?"
+  },
+  {
+   "bg": "city",
+   "time": "day",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><rect x=\"80\" y=\"1180\" width=\"640\" height=\"150\" rx=\"26\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M110 1205l60 0M110 1230l30 0\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(400 1140)\"><rect x=\"-55\" y=\"-55\" width=\"110\" height=\"110\" rx=\"14\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" transform=\"rotate(15)\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"shrug\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Un bob de sare uscat stă pur și simplu pe gheață.",
+   "voiceover_en": "A dry grain of salt just sits there on the ice."
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**0°C**? Nu!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(200 640)\"><circle r=\"85\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"spin\"><g transform=\"translate(830 760)\"><circle r=\"95\" fill=\"#3a3a48\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle r=\"38\" fill=\"#cfd6de\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><rect x=\"140\" y=\"1080\" width=\"800\" height=\"140\" rx=\"26\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M170 1105l60 0M170 1130l30 0\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/><g class=\"grow\"><g><path d=\"M300 1080q240 -70 480 0Z\" fill=\"#3a86ff\" opacity=\"0.55\"/><path d=\"M300 1080q240 -70 480 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"float\"><g><rect x=\"450\" y=\"1000\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 450 1000)\"/><rect x=\"560\" y=\"985\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 560 985)\"/><rect x=\"660\" y=\"1005\" width=\"28\" height=\"28\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 660 1005)\"/></g></g><g data-char=\"boy\" data-x=\"240\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Mai întâi, soarele sau roțile topesc un strop de apă. Sarea se dizolvă în el, iar apa sărată nu mai îngheață la zero grade.",
+   "voiceover_en": "First, the sun or car tyres melt a little bit of water. The salt dissolves in it, and salty water no longer freezes at zero degrees."
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Da, la fel de bine",
+     "Aproape deloc"
+    ],
+    "options_en": [
+     "Yes, just as well",
+     "Hardly at all"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"shake\"><g><g transform=\"translate(820 1180)\"><rect x=\"-38\" y=\"-320\" width=\"76\" height=\"340\" rx=\"38\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"-20\" width=\"28\" height=\"40\" fill=\"#3a86ff\"/><circle cy=\"60\" r=\"70\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M38 -260h30M38 -200h20M38 -140h30M38 -80h20\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g class=\"wobble\"><g><g transform=\"translate(560 1100) rotate(0) scale(0.8)\"><rect x=\"-70\" y=\"-60\" width=\"140\" height=\"200\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -50q0 -70 70 -70q70 0 70 70Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-25\" cy=\"-80\" r=\"8\" fill=\"#0b1d3a\"/><circle cx=\"0\" cy=\"-95\" r=\"8\" fill=\"#0b1d3a\"/><circle cx=\"25\" cy=\"-80\" r=\"8\" fill=\"#0b1d3a\"/></g></g></g><g data-char=\"boy\" data-x=\"260\" data-y=\"1760\" data-s=\"0.78\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>",
+   "voiceover": "Dar la minus douăzeci de grade, mai ajută sarea? Ce crezi?",
+   "voiceover_en": "But at minus twenty degrees, does salt still help? What do you think?"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "doar până la **-9°C**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g><g transform=\"translate(800 1200)\"><rect x=\"-38\" y=\"-320\" width=\"76\" height=\"340\" rx=\"38\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"-110\" width=\"28\" height=\"130\" fill=\"#3a86ff\"/><circle cy=\"60\" r=\"70\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M38 -260h30M38 -200h20M38 -140h30M38 -80h20\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g class=\"pop\"><g><rect x=\"180\" y=\"1230\" width=\"420\" height=\"120\" rx=\"26\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M210 1255l60 0M210 1280l30 0\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g><rect x=\"300\" y=\"1190\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 300 1190)\"/><rect x=\"380\" y=\"1200\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 380 1200)\"/><rect x=\"460\" y=\"1185\" width=\"18\" height=\"18\" rx=\"3\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"4\" transform=\"rotate(20 460 1185)\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Aproape deloc! Sarea merge bine doar până pe la minus nouă grade.",
+   "voiceover_en": "Hardly at all! Salt only works well down to about minus nine degrees."
+  },
+  {
+   "bg": "sea",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "big": "marea: **-2°C**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(560 1250)\"><path d=\"M-190 10l40 -40l90 10l60 -30l110 20l70 40l-50 40l-120 -10l-80 20l-90 -20Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-120 0l70 5M30 -5l80 10\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"spin\"><g transform=\"translate(830 700)\"><path d=\"M0 0V-60M0 0V60M0 0H-60M0 0H60M0 0L-42 -42M0 0L42 42M0 0L42 -42M0 0L-42 42\" stroke=\"#ffffff\" stroke-width=\"12\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>",
+   "voiceover": "Și surpriza? Tot din cauza sării, marea îngheață abia pe la minus două grade. Ai fi ghicit?",
+   "voiceover_en": "And the surprise? Because of the salt too, the sea only freezes at about minus two degrees. Would you have guessed?"
+  }
+ ],
+ "thumbnail": {
+  "text": "Sarea **nu** topește gheața",
+  "text_en": "Salt does NOT melt ice"
+ },
+ "caption": "Sarea de pe drum nu topește gheața singură! 🧂\nAre nevoie de un strop de apă, și merge bine doar până pe la -9°C. Iar marea îngheață abia pe la -2°C.\nTu ai fi ghicit?",
+ "first_comment": "Ce altă întrebare „de ce?” despre iarnă vrei să lămurim?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#iarna",
+  "#zapada",
+  "#stiinta",
+  "#deCe"
+ ],
+ "fact_check": [
+  {
+   "claim": "Salt doesn't directly melt ice; it must dissolve in liquid water (go into solution) to act, which is why a dry grain just sits on ice.",
+   "sources": [
+    "https://www.scientificamerican.com/article/why-does-salting-roads-make-them-safer/",
+    "https://www.fhwa.dot.gov/publications/research/safety/95202/005.cfm",
+    "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/"
+   ]
+  },
+  {
+   "claim": "The first bit of liquid water comes from the sun or the friction of car tyres; the salt dissolves in that slush.",
+   "sources": [
+    "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+    "https://www.scientificamerican.com/article/why-does-salting-roads-make-them-safer/"
+   ]
+  },
+  {
+   "claim": "Pure water freezes at 0 °C; dissolved salt lowers the freezing point (freezing point depression), so salty water doesn't freeze at 0 °C.",
+   "sources": [
+    "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
+    "https://www.scientificamerican.com/article/why-does-salting-roads-make-them-safer/",
+    "https://oceanservice.noaa.gov/facts/oceanfreeze.html"
+   ]
+  },
+  {
+   "claim": "Road salt (sodium chloride) works well only down to about 15 °F ≈ -9 °C; below that it works very slowly and melts little ice (theoretical limit about -21 °C / -6 °F), so at -20 °C it barely helps.",
+   "sources": [
+    "https://mnltap.umn.edu/guides/smartwintersalt/homeowners/pavement/deicing-use",
+    "https://www.fhwa.dot.gov/publications/research/safety/95202/005.cfm",
+    "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+    "https://mnltap.umn.edu/ltapnews/2022/december/salt-chemistry"
+   ]
+  },
+  {
+   "claim": "Because of its salt, seawater freezes at about -1.8 to -1.9 °C (said as 'about minus two degrees').",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/oceanfreeze.html",
+    "https://www.metoffice.gov.uk/research/climate/cryosphere-oceans/sea-ice/overview"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.scientificamerican.com/article/why-does-salting-roads-make-them-safer/",
+  "https://www.scientificamerican.com/article/salt-doesnt-melt-ice-heres-how-it-makes-winter-streets-safer/",
+  "https://www.pbs.org/newshour/science/why-does-salt-melt-road-ice",
+  "https://www.fhwa.dot.gov/publications/research/safety/95202/005.cfm",
+  "https://mnltap.umn.edu/guides/smartwintersalt/homeowners/pavement/deicing-use",
+  "https://mnltap.umn.edu/ltapnews/2022/december/salt-chemistry",
+  "https://oceanservice.noaa.gov/facts/oceanfreeze.html",
+  "https://www.metoffice.gov.uk/research/climate/cryosphere-oceans/sea-ice/overview"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Pure everyday science (freezing point depression) based on mainstream explanations from Scientific American, PBS, US FHWA, University of Minnesota LTAP, NOAA and the UK Met Office. No politics, religion, ethnic or regional content, no brands (generic salt shaker), no real people (generic cartoon kids), no news, prices or official decisions (no claims about Romanian road services or amounts of salt). No unsafe behaviour shown or encouraged. Numbers use safe 'pe la' (about) wording."
+ }
+}
