@@ -46,3 +46,4 @@ Add new topics at the end when it runs low.
 - [ ] science-why (PE HARTĂ): Marea Neagră: de ce e „neagră” și ce ascunde la adâncime
 - [ ] nature (PE HARTĂ): Delta Dunării crește spre mare în fiecare an
 - [ ] romania (PE HARTĂ): Paralela 45: România e la jumătatea drumului dintre Ecuator și Polul Nord
+- [x] nature: Vâscul de Revelion e un parazit (pe jumătate) și îl „plantează” păsările
