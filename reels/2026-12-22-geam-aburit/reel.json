@@ -1,0 +1,151 @@
+{
+ "title": "De ce se aburesc geamurile iarna?",
+ "title_en": "Why do windows fog up in winter?",
+ "summary_en": "The water that fogs up your windows in winter doesn't come from outside: it was already in the air of your home, as invisible water vapour from breathing, cooking and showers. Warm air can carry a lot of vapour, but when it touches cold glass it cools down, and once it reaches its 'dew point' the vapour turns into tiny droplets on the inside of the window. Surprisingly, the glass doesn't need to be freezing: in a 20 °C room with normal humidity, glass colder than about 5–6 °C is already enough. The same physics makes morning dew on grass and even the clouds in the sky, which form when rising air cools and its vapour condenses.",
+ "pillar": "science-why",
+ "series": "DE CE?",
+ "publish_at": "2026-12-22T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller, cosy winter-evening tone, playful surprise on the hook, clear and simple on the explanation, a teasing pause before the quiz, confident 'Nu!' on the reveal, light wonder on the clouds twist, friendly question at the end, natural pace, not over-excited",
+ "explain_en": "Scene 1 (room at night, slow zoom-in): the window is covered by a white fog layer with water drops sliding down; the boy looks amazed. Hook title: 'Where does the water on the window come from?' Voice: did you know the water on fogged-up windows in winter actually comes from the air in your home? Scene 2 (room, pan right): a steaming red mug and a shaking blue cooking pot with steam, little blue vapour dots floating; the boy presents them: you breathe, cook, shower, and the air fills with invisible vapour. Scene 3 (room, zoom-in): small warm (coral) air dots slide toward the window, the fog pops on the glass and drops run down; the boy points: warm air carries lots of vapour, when it touches cold glass it cools and the vapour turns into droplets. Scene 4 (GHICEȘTE! quiz, snowy night outside): a shaking thermometer with a low level, the boy thinks: how cold must the glass be, below zero? A) Yes, below 0°C B) No, about 6°C is enough, with the countdown ring. Scene 5 (room, zoom-out, big text 'around 6°C'): answer B turns green; the boy points at a pulsing thermometer by the foggy window, the girl is amazed: no, in a 20-degree room the glass already fogs at about five or six degrees. Scene 6 (mountains by day, zoom-out): a floating cloud, green grass with blinking dew drops, the boy waves and the girl cheers: and the surprise? That's exactly how dew on grass and clouds in the sky form. What do you draw on a fogged-up window?",
+ "why_this_topic": "The week before Christmas, Romanian forecasts (ANM via ProTV/Digi24) announce a cold spell with frosts and snow, heating is on everywhere and every home and car has fogged-up windows right now; Romanian news sites (Adevărul, ProTV, Playtech) are running 'why do windows fog up' explainers this month, so it's a relatable, searched everyday 'why' question. It's on the topic bank (science-why), the myth-ish quiz ('does the glass need to be below zero?') gives a strong curiosity gap and comment debate, and the dew/clouds twist adds a second 'wow'. It rotates after the nature (mistletoe) reel and is 100% safe.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "De unde vine **apa** de pe geam?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><rect x=\"610\" y=\"430\" width=\"360\" height=\"440\" rx=\"10\" fill=\"#ffffff\" opacity=\"0.78\"/></g></g><g class=\"draw\"><path d=\"M790 760c-40 -40 -90 0 -50 50l50 50l50 -50c40 -50 -10 -90 -50 -50Z\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"14\" stroke-linecap=\"round\"/></g><g class=\"float\"><g><path d=\"M680 560q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><path d=\"M800 620q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><path d=\"M900 540q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><path d=\"M740 720q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Știai că apa de pe geamurile aburite iarna vine, de fapt, din aerul din casă?",
+   "voiceover_en": "Did you know that the water on fogged-up windows in winter actually comes from the air inside your home?"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(180 1180)\"><rect x=\"-60\" y=\"-70\" width=\"120\" height=\"140\" rx=\"18\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M60 -30q50 0 50 30q0 30 -50 30\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"float\"><g><path d=\"M150 1080q-25 -40 0 -80q25 -40 0 -80M210 1080q-25 -40 0 -80q25 -40 0 -80\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"12\" stroke-linecap=\"round\" opacity=\"0.9\"/></g></g><g class=\"shake\"><g transform=\"translate(470 1240)\"><rect x=\"-110\" y=\"-60\" width=\"220\" height=\"120\" rx=\"20\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-125\" y=\"-80\" width=\"250\" height=\"26\" rx=\"12\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"float\"><g><path d=\"M430 1130q-25 -50 0 -100q25 -50 0 -100M510 1130q-25 -50 0 -100q25 -50 0 -100\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"14\" stroke-linecap=\"round\" opacity=\"0.9\"/></g></g><g class=\"float\"><g fill=\"#9fd3f2\" opacity=\"0.8\"><circle cx=\"560\" cy=\"980\" r=\"14\"/><circle cx=\"640\" cy=\"900\" r=\"10\"/><circle cx=\"520\" cy=\"860\" r=\"12\"/><circle cx=\"700\" cy=\"1000\" r=\"9\"/><circle cx=\"600\" cy=\"780\" r=\"11\"/></g></g><g data-char=\"boy\" data-x=\"830\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Respiri, gătești, faci duș și aerul se umple de vapori invizibili.",
+   "voiceover_en": "You breathe, you cook, you shower, and the air fills up with invisible water vapour."
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g fill=\"#ff6b6b\" opacity=\"0.85\"><circle cx=\"420\" cy=\"620\" r=\"22\"/><circle cx=\"480\" cy=\"700\" r=\"18\"/><circle cx=\"400\" cy=\"780\" r=\"20\"/></g></g><g class=\"pop\"><g><rect x=\"610\" y=\"430\" width=\"360\" height=\"440\" rx=\"10\" fill=\"#ffffff\" opacity=\"0.78\"/></g></g><g class=\"float\"><g><path d=\"M680 560q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><path d=\"M800 620q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><path d=\"M900 540q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><path d=\"M740 720q-14 22 0 30q14 -8 0 -30Z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g></g><g data-char=\"boy\" data-x=\"260\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Aerul cald duce mulți vapori. Când atinge sticla rece, se răcește, iar vaporii devin picături.",
+   "voiceover_en": "Warm air carries a lot of water vapour. When it touches the cold glass, it cools down and the vapour turns into droplets."
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Da, sub 0°C",
+     "Nu, ajung vreo 6°C"
+    ],
+    "options_en": [
+     "Yes, below 0°C",
+     "No, about 6°C is enough"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"shake\"><g><g transform=\"translate(330 1200)\"><rect x=\"-38\" y=\"-320\" width=\"76\" height=\"340\" rx=\"38\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"-60\" width=\"28\" height=\"80\" fill=\"#ff6b6b\"/><circle cy=\"60\" r=\"70\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M38 -260h30M38 -200h20M38 -140h30M38 -80h20\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g data-char=\"boy\" data-x=\"780\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Și cât de rece trebuie să fie sticla? Neapărat sub zero grade? Ce crezi?",
+   "voiceover_en": "So how cold does the glass have to be? Does it have to be below zero? What do you think?"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "pe la **6°C**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><rect x=\"610\" y=\"430\" width=\"360\" height=\"440\" rx=\"10\" fill=\"#ffffff\" opacity=\"0.78\"/></g></g><g class=\"pulse\"><g><g transform=\"translate(330 1200)\"><rect x=\"-38\" y=\"-320\" width=\"76\" height=\"340\" rx=\"38\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"-140\" width=\"28\" height=\"160\" fill=\"#ff6b6b\"/><circle cy=\"60\" r=\"70\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M38 -260h30M38 -200h20M38 -140h30M38 -80h20\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g data-char=\"boy\" data-x=\"220\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"900\" data-y=\"1760\" data-s=\"0.68\" data-pose=\"amazed\" data-shirt=\"#ff6b6b\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Nu! Într-o cameră cu douăzeci de grade, sticla se aburește deja pe la cinci, șase grade.",
+   "voiceover_en": "No! In a room at twenty degrees, the glass already fogs up at around five or six degrees."
+  },
+  {
+   "bg": "mountains",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(700 720)\"><path d=\"M-170 60q-60 0 -60 -55q0 -55 65 -55q20 -70 100 -60q55 -70 140 -20q90 -10 105 70q60 10 50 70q-5 50 -60 50Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><g transform=\"translate(330 1300)\"><path d=\"M-120 60q20 -120 10 -200M-60 60q-10 -140 30 -220M0 60q20 -110 -10 -190M60 60q10 -130 50 -200\" fill=\"none\" stroke=\"#6bd16b\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g><g class=\"blink\"><g fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"><circle cx=\"220\" cy=\"1150\" r=\"14\"/><circle cx=\"300\" cy=\"1110\" r=\"12\"/><circle cx=\"340\" cy=\"1170\" r=\"13\"/><circle cx=\"410\" cy=\"1140\" r=\"12\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g><g data-char=\"girl\" data-x=\"560\" data-y=\"1760\" data-s=\"0.66\" data-pose=\"cheer\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Și surpriza? Exact așa apar roua pe iarbă și norii de pe cer. Tu ce desenezi pe geamul aburit?",
+   "voiceover_en": "And the surprise? That's exactly how dew forms on grass and clouds form in the sky. What do you draw on a fogged-up window?"
+  }
+ ],
+ "thumbnail": {
+  "text": "De unde vine **apa** de pe geam?",
+  "text_en": "Where does the window water come from?"
+ },
+ "caption": "Apa de pe geamurile aburite nu vine de afară, ci din aerul din casă! ❄️\nȘi sticla nici nu trebuie să fie înghețată: pe la 5–6°C e deja de ajuns.\nTu ce desenezi pe geamul aburit?",
+ "first_comment": "Ce altă întrebare „de ce?” despre iarnă vrei să lămurim?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#iarna",
+  "#stiinta",
+  "#deCe",
+  "#geamuri"
+ ],
+ "fact_check": [
+  {
+   "claim": "Winter window fog is condensation: water vapour already in the indoor air condenses on the inside of the cold glass (the water comes from the room air, not from outside).",
+   "sources": [
+    "https://andersenwindows.com/ideas-and-inspiration/blog/tips/window-condensation-101",
+    "https://www.omnicalculator.com/physics/dew-point",
+    "https://adevarul.ro/stil-de-viata/magazin/cum-scapam-de-condensul-care-se-formeaza-pe-2404440.html"
+   ]
+  },
+  {
+   "claim": "Everyday activities like breathing, cooking and showering add (invisible) water vapour to indoor air.",
+   "sources": [
+    "https://andersenwindows.com/ideas-and-inspiration/blog/tips/window-condensation-101",
+    "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
+    "https://www.nyc.gov/site/doh/health/health-topics/air-quality-indoor-moisture.page",
+    "https://adevarul.ro/stil-de-viata/magazin/cum-scapam-de-condensul-care-se-formeaza-pe-2404440.html"
+   ]
+  },
+  {
+   "claim": "Warm air can carry more water vapour than cold air; when air is cooled to its dew point, the vapour condenses into liquid droplets.",
+   "sources": [
+    "https://www.weather.gov/lmk/humidity",
+    "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/what-are-clouds-and-how-do-they-form",
+    "https://courses.ems.psu.edu/meteo101/node/1947",
+    "https://www.vaisala.com/ko/node/95726"
+   ]
+  },
+  {
+   "claim": "The glass doesn't need to be below 0 °C: at 20 °C indoor air with ordinary humidity (~40%), the dew point is about 5–6 °C (Vaisala: 40% RH at 20 °C = 6.0 °C; TIS table: +5 °C), so glass colder than that already fogs (said as 'around five, six degrees'; at higher humidity it fogs even sooner, e.g. ~9 °C at 50%).",
+   "sources": [
+    "https://www.vaisala.com/ko/node/95726",
+    "https://www.tis-gdv.de/?p=170",
+    "https://www.omnicalculator.com/physics/dew-point"
+   ]
+  },
+  {
+   "claim": "Dew on grass forms the same way (surface cooled below the dew point), and clouds form when rising air cools and its vapour condenses into tiny droplets.",
+   "sources": [
+    "https://www.omnicalculator.com/physics/dew-point",
+    "https://andersenwindows.com/ideas-and-inspiration/blog/tips/window-condensation-101",
+    "https://www.noaa.gov/jetstream/clouds/how-clouds-form",
+    "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/what-are-clouds-and-how-do-they-form"
+   ]
+  }
+ ],
+ "sources": [
+  "https://andersenwindows.com/ideas-and-inspiration/blog/tips/window-condensation-101",
+  "https://extension.umn.edu/garden-and-home/home-maintenance/caring-for-a-home/controlling-moisture-problems-in-your-home",
+  "https://www.nyc.gov/site/doh/health/health-topics/air-quality-indoor-moisture.page",
+  "https://adevarul.ro/stil-de-viata/magazin/cum-scapam-de-condensul-care-se-formeaza-pe-2404440.html",
+  "https://www.weather.gov/lmk/humidity",
+  "https://weather.metoffice.gov.uk/learn-about/weather/types-of-weather/clouds/what-are-clouds-and-how-do-they-form",
+  "https://courses.ems.psu.edu/meteo101/node/1947",
+  "https://www.vaisala.com/ko/node/95726",
+  "https://www.tis-gdv.de/?p=170",
+  "https://www.omnicalculator.com/physics/dew-point",
+  "https://www.noaa.gov/jetstream/clouds/how-clouds-form"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Pure everyday science (condensation / dew point) based on mainstream explanations from the US National Weather Service, NOAA, the UK Met Office, Penn State meteorology, Vaisala (humidity instrument maker) and University of Minnesota Extension, NYC Health, a window manufacturer's technical guide, cross-checked with Adevărul. No politics, religion, ethnic or regional content, no brands (generic mug, pot, window), no real people (generic cartoon kids), no news, prices or official decisions, no health or mould-remediation advice. Drawing on a fogged window is harmless. Numbers use safe 'pe la' (about) wording."
+ }
+}
