@@ -47,3 +47,4 @@ Add new topics at the end when it runs low.
 - [ ] nature (PE HARTĂ): Delta Dunării crește spre mare în fiecare an
 - [ ] romania (PE HARTĂ): Paralela 45: România e la jumătatea drumului dintre Ecuator și Polul Nord
 - [x] nature: Vâscul de Revelion e un parazit (pe jumătate) și îl „plantează” păsările
+- [x] nature: Ochii renilor devin albaștri iarna, iar renii cu coarne de Crăciun sunt femele
