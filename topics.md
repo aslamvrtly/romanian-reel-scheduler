@@ -48,3 +48,4 @@ Add new topics at the end when it runs low.
 - [ ] romania (PE HARTĂ): Paralela 45: România e la jumătatea drumului dintre Ecuator și Polul Nord
 - [x] nature: Vâscul de Revelion e un parazit (pe jumătate) și îl „plantează” păsările
 - [x] nature: Ochii renilor devin albaștri iarna, iar renii cu coarne de Crăciun sunt femele
+- [x] history: Jingle Bells, primele instrumente cântate în spațiu (Gemini 6, 16 decembrie 1965)

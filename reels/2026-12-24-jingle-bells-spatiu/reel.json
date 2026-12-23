@@ -1,0 +1,154 @@
+{
+ "title": "Jingle Bells, primul hit din spațiu",
+ "title_en": "Jingle Bells: the first tune played in space",
+ "summary_en": "On 16 December 1965, near the end of NASA's Gemini 6 mission, astronauts Wally Schirra and Tom Stafford radioed Mission Control that they could see an unknown object, 'like a satellite going from north to south, in a polar orbit'. It was a Christmas joke: who flies from the North Pole just before Christmas? Moments later the ground heard music: the two astronauts played 'Jingle Bells' on a tiny 8-note harmonica and a handful of small bells they had brought on board among their personal items, without telling anyone on the ground. NASA and the Smithsonian describe these as the first musical instruments ever played in space. The harmonica and bells were donated to the Smithsonian's National Air and Space Museum in Washington, D.C., in 1967, where they are on display.",
+ "pillar": "history",
+ "series": "ISTORIE",
+ "publish_at": "2026-12-24T19:00:00+02:00",
+ "voice_style": "warm, playful Romanian storyteller on Christmas Eve, a little mysterious on the 'strange object' hook, a knowing smile on the North Pole joke, a teasing pause before the quiz, bright and happy on 'Jingle Bells!', cosy wink at the end; natural pace, not over-excited",
+ "scenes": [
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Un „OZN” înainte de **Crăciun**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"blink\"><g fill=\"#fff4e0\"><circle cx=\"120\" cy=\"560\" r=\"7\"/><circle cx=\"960\" cy=\"620\" r=\"6\"/><circle cx=\"820\" cy=\"480\" r=\"5\"/><circle cx=\"260\" cy=\"1300\" r=\"6\"/><circle cx=\"930\" cy=\"1180\" r=\"7\"/></g></g><g class=\"float\"><g><g transform=\"translate(400 930) rotate(-12) scale(1.25)\"><path d=\"M-150 170L150 170L80 -110L-80 -110Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-190\" width=\"120\" height=\"80\" rx=\"16\" fill=\"#d9e2ec\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-175\" y=\"170\" width=\"350\" height=\"70\" rx=\"14\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-62 -40h50v70h-62zM12 -40h50l12 70h-62z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-110 110h220\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g class=\"pulse\"><g><circle cx=\"830\" cy=\"640\" r=\"95\" fill=\"#ff6b6b\" opacity=\"0.3\"/><circle cx=\"830\" cy=\"640\" r=\"45\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Anul o mie nouă sute șaizeci și cinci. Doi astronauți anunță un obiect ciudat pe orbită!",
+   "voiceover_en": "1965. Two astronauts report a strange object in orbit!"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "pan-down",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"blink\"><g fill=\"#fff4e0\"><circle cx=\"120\" cy=\"560\" r=\"7\"/><circle cx=\"960\" cy=\"620\" r=\"6\"/><circle cx=\"820\" cy=\"480\" r=\"5\"/><circle cx=\"260\" cy=\"1300\" r=\"6\"/><circle cx=\"930\" cy=\"1180\" r=\"7\"/></g></g><g class=\"slide-d\"><g><g transform=\"translate(700 620) scale(1.3)\"><circle r=\"120\" fill=\"#ff6b6b\" opacity=\"0.25\"/><path d=\"M-70 10h120q35 0 35 -35v-50h-45v40h-110z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-85 40h150q35 0 45 -35\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/><rect x=\"-40\" y=\"-75\" width=\"60\" height=\"45\" rx=\"8\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g class=\"float\"><g><g transform=\"translate(300 1150) rotate(8) scale(0.8)\"><path d=\"M-150 170L150 170L80 -110L-80 -110Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-190\" width=\"120\" height=\"80\" rx=\"16\" fill=\"#d9e2ec\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-175\" y=\"170\" width=\"350\" height=\"70\" rx=\"14\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-62 -40h50v70h-62zM12 -40h50l12 70h-62z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-110 110h220\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Zbura de la nord spre sud. Cine vine de la Polul Nord chiar înainte de Crăciun?",
+   "voiceover_en": "It was flying from north to south. Who comes from the North Pole just before Christmas?"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Jingle Bells",
+     "O, brad frumos"
+    ],
+    "options_en": [
+     "Jingle Bells",
+     "O Christmas Tree"
+    ],
+    "answer": 0
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"blink\"><g fill=\"#fff4e0\"><circle cx=\"120\" cy=\"560\" r=\"7\"/><circle cx=\"960\" cy=\"620\" r=\"6\"/><circle cx=\"820\" cy=\"480\" r=\"5\"/><circle cx=\"260\" cy=\"1300\" r=\"6\"/><circle cx=\"930\" cy=\"1180\" r=\"7\"/></g></g><g class=\"wobble\"><g><g transform=\"translate(430 1150) rotate(-6) scale(1.0)\"><path d=\"M-150 170L150 170L80 -110L-80 -110Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-190\" width=\"120\" height=\"80\" rx=\"16\" fill=\"#d9e2ec\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-175\" y=\"170\" width=\"350\" height=\"70\" rx=\"14\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-62 -40h50v70h-62zM12 -40h50l12 70h-62z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-110 110h220\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g class=\"float\"><g><g transform=\"translate(640 900) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(240 960) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Apoi, din capsulă, se aude muzică! Ce cântec crezi?",
+   "voiceover_en": "Then music comes from the capsule! Which song do you think?"
+  },
+  {
+   "bg": "plain",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><g transform=\"translate(470 1000) scale(1.6)\"><rect x=\"-140\" y=\"-60\" width=\"280\" height=\"120\" rx=\"22\" fill=\"#d9e2ec\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-140\" y=\"-60\" width=\"280\" height=\"36\" rx=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-140\" y=\"24\" width=\"280\" height=\"36\" rx=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-105\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/><rect x=\"-47\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/><rect x=\"11\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/><rect x=\"69\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/></g></g></g><g class=\"wobble\"><g><g transform=\"translate(250 1300) scale(0.9)\"><path d=\"M0 -120V-60\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M-55 40C-55 -40 -40 -70 0 -70C40 -70 55 -40 55 40Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"48\" r=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g transform=\"translate(400 1340) scale(0.8)\"><path d=\"M0 -120V-60\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M-55 40C-55 -40 -40 -70 0 -70C40 -70 55 -40 55 40Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"48\" r=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g class=\"float\"><g><g transform=\"translate(760 800) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Jingle Bells! Cu o muzicuță mică și clopoței, fără să știe cei de la sol.",
+   "voiceover_en": "Jingle Bells! On a tiny harmonica and bells, without the people on the ground knowing."
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**primele** din spațiu",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"blink\"><g fill=\"#fff4e0\"><circle cx=\"120\" cy=\"560\" r=\"7\"/><circle cx=\"960\" cy=\"620\" r=\"6\"/><circle cx=\"820\" cy=\"480\" r=\"5\"/><circle cx=\"260\" cy=\"1300\" r=\"6\"/><circle cx=\"930\" cy=\"1180\" r=\"7\"/></g></g><g class=\"float\"><g><g transform=\"translate(420 1080) rotate(-8) scale(1.1)\"><path d=\"M-150 170L150 170L80 -110L-80 -110Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-60\" y=\"-190\" width=\"120\" height=\"80\" rx=\"16\" fill=\"#d9e2ec\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-175\" y=\"170\" width=\"350\" height=\"70\" rx=\"14\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-62 -40h50v70h-62zM12 -40h50l12 70h-62z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-110 110h220\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g class=\"slide-u\"><g><g transform=\"translate(720 820) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(860 960) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(620 1000) scale(0.7)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Au fost primele instrumente muzicale cântate vreodată în spațiu!",
+   "voiceover_en": "They were the first musical instruments ever played in space!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g><rect x=\"250\" y=\"1180\" width=\"360\" height=\"220\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"230\" y=\"850\" width=\"400\" height=\"330\" rx=\"12\" fill=\"#9fd3f2\" opacity=\"0.6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g transform=\"translate(430 1060) scale(0.8)\"><rect x=\"-140\" y=\"-60\" width=\"280\" height=\"120\" rx=\"22\" fill=\"#d9e2ec\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-140\" y=\"-60\" width=\"280\" height=\"36\" rx=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-140\" y=\"24\" width=\"280\" height=\"36\" rx=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-105\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/><rect x=\"-47\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/><rect x=\"11\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/><rect x=\"69\" y=\"-14\" width=\"36\" height=\"28\" rx=\"6\" fill=\"#0b1d3a\"/></g><g transform=\"translate(560 960) scale(0.5)\"><path d=\"M0 -120V-60\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M-55 40C-55 -40 -40 -70 0 -70C40 -70 55 -40 55 40Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"48\" r=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g data-char=\"boy\" data-x=\"840\" data-y=\"1760\" data-s=\"0.72\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Azi, muzicuța și clopoțeii stau într-un muzeu din Washington.",
+   "voiceover_en": "Today, the harmonica and the bells sit in a museum in Washington."
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "pan-left",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"blink\"><g fill=\"#fff4e0\"><circle cx=\"120\" cy=\"560\" r=\"7\"/><circle cx=\"960\" cy=\"620\" r=\"6\"/><circle cx=\"820\" cy=\"480\" r=\"5\"/><circle cx=\"260\" cy=\"1300\" r=\"6\"/><circle cx=\"930\" cy=\"1180\" r=\"7\"/></g></g><g class=\"float\"><g><g transform=\"translate(300 900) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(480 800) scale(1)\"><ellipse cx=\"0\" cy=\"0\" rx=\"30\" ry=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M26 -6V-110l40 18\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g transform=\"translate(650 950) scale(0.7)\"><path d=\"M0 -120V-60\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M-55 40C-55 -40 -40 -70 0 -70C40 -70 55 -40 55 40Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"48\" r=\"16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#ff6b6b\"></g></svg>",
+   "voiceover": "O glumă de Crăciun intrată în istorie! Tu ce cântec ai fi cântat?",
+   "voiceover_en": "A Christmas joke that went down in history! Which song would you have played?"
+  }
+ ],
+ "thumbnail": {
+  "text": "Jingle Bells în **spațiu**",
+  "text_en": "Jingle Bells in space"
+ },
+ "caption": "Decembrie 1965: doi astronauți anunță un „obiect ciudat” care zboară de la nord spre sud… apoi scot o muzicuță și cântă Jingle Bells! 🎄\nAu fost primele instrumente muzicale cântate în spațiu.\nTu ce colind ai fi cântat acolo sus?",
+ "first_comment": "Crăciun fericit! Ce colind nu lipsește din casa ta în Ajun?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#craciun",
+  "#ajunulcraciunului",
+  "#spatiu",
+  "#istorie",
+  "#jinglebells"
+ ],
+ "fact_check": [
+  {
+   "claim": "On 16 December 1965, during the Gemini 6 (VI-A) mission, two astronauts reported an unknown object 'like a satellite going from north to south, in a polar orbit'.",
+   "sources": [
+    "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
+    "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica"
+   ]
+  },
+  {
+   "claim": "The report was a Christmas joke (implying Santa), just before Christmas and before their re-entry.",
+   "sources": [
+    "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+    "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica"
+   ]
+  },
+  {
+   "claim": "They then played 'Jingle Bells' on a small 8-note harmonica and a handful of small bells.",
+   "sources": [
+    "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
+    "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica",
+    "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/"
+   ]
+  },
+  {
+   "claim": "They had not told the people on the ground beforehand (brought the instruments among personal items).",
+   "sources": [
+    "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica",
+    "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/"
+   ]
+  },
+  {
+   "claim": "These were the first musical instruments played in space (worded as 'primele instrumente muzicale', not 'first song', since singing may have happened earlier).",
+   "sources": [
+    "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
+    "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/"
+   ]
+  },
+  {
+   "claim": "The harmonica and bells are today at the Smithsonian National Air and Space Museum in Washington, D.C. (donated 1967).",
+   "sources": [
+    "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
+    "https://www.airandspace.si.edu/collection-objects/harmonica-gemini-6/nasm_A19670148000",
+    "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.nasa.gov/history/55-years-ago-the-spirit-of-76-the-first-rendezvous-in-space/",
+  "https://airandspace.si.edu/stories/editorial/tom-staffords-jingle-bells-and-wally-schirras-harmonica",
+  "https://www.smithsonianmag.com/smithsonian-institution/sixty-years-ago-when-instruments-were-played-in-space-for-the-first-time-it-was-jingle-bells-all-the-way-180987851/",
+  "https://www.airandspace.si.edu/collection-objects/harmonica-gemini-6/nasm_A19670148000",
+  "https://www.airandspace.si.edu/es/collection-objects/bells-gemini-6/nasm_A19670148001"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Light space-history anecdote from NASA's own history office and the Smithsonian (NASM). Christmas appears only as a cultural season/joke (Santa is implied, never drawn); no religious content. Astronauts are not named in the voiceover and are not drawn (generic cartoon boy narrator, generic capsule, no NASA logo, flags or insignia). The harmonica brand is deliberately not named or drawn. Song titles 'Jingle Bells' and 'O, brad frumos' are 19th-century public-domain songs, only named, no music or lyrics used. No politics (Cold War/space race not mentioned), no news, prices, health advice or unsafe content. Disputed 'first song in space' wording avoided; dental floss detail dropped (only one institution confirms it)."
+ },
+ "explain_en": "Scene 1 (space at night, slow zoom-in): a white cartoon space capsule floats, a glowing red object pulses nearby; the boy looks amazed. Hook title: 'A \"UFO\" before Christmas'. Voice: 1965, two astronauts report a strange object in orbit! Scene 2 (space, pan down): a small red sleigh with a present (no Santa) glides down from the top, north to south; the boy thinks: it flew from north to south... and who comes from the North Pole just before Christmas? Scene 3 (GHICEȘTE! quiz, space): the capsule wobbles with music notes floating out: then music came from the capsule! Which song? A) Jingle Bells B) O Christmas Tree, with the countdown ring. Scene 4 (close-up, zoom-in): answer A turns green; a big harmonica pops in, two little gold bells wobble, the boy cheers: Jingle Bells! On a tiny harmonica and a few bells, without telling anyone on the ground. Scene 5 (space, zoom-out, big text 'the first in space'): notes rise out of the capsule: the first musical instruments ever played in space! Scene 6 (room, pan right): a museum glass case with the harmonica and a bell; the boy presents it: today they are in a museum in Washington. Scene 7 (Romanian village at night, pan left): notes and a bell float over the snowy village, the boy in a winter hat waves: a Christmas joke that went down in history! Which song would you have played?",
+ "why_this_topic": "Publishes on 24 December at 19:00, Ajunul Crăciunului, exactly when Romanians go caroling and feeds are full of Christmas curiosities ('curiozități despre Crăciun' lists on Antena 3, Alba24 etc.). The Gemini 6 'UFO from the north' prank + Jingle Bells is a classic, fully verifiable (NASA + Smithsonian) Christmas story with a built-in hook, a natural GHICEȘTE! (Jingle Bells vs O, brad frumos), and it rotates to the history pillar (last history reel was 15 Dec) after four nature/science reels. The Christmas topic-bank items (tree, carols, mistletoe, reindeer) are already used."
+}
