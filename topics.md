@@ -49,3 +49,4 @@ Add new topics at the end when it runs low.
 - [x] nature: Vâscul de Revelion e un parazit (pe jumătate) și îl „plantează” păsările
 - [x] nature: Ochii renilor devin albaștri iarna, iar renii cu coarne de Crăciun sunt femele
 - [x] history: Jingle Bells, primele instrumente cântate în spațiu (Gemini 6, 16 decembrie 1965)
+- [x] traditions: Beteala era din argint adevărat (Germania, pe la 1610) și se înnegrea înainte de Crăciun

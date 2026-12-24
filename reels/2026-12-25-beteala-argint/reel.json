@@ -1,0 +1,162 @@
+{
+ "title": "Beteala era din argint adevărat",
+ "title_en": "Tinsel used to be made of real silver",
+ "summary_en": "Tinsel is one of the oldest Christmas decorations. The first tinsel was made in Germany in the early 1600s (often dated to around 1610, in Nuremberg), and it was made of real silver cut into thin strips, so only wealthy families could afford it. It shone beautifully in the candlelight, but silver tarnishes quickly, so the strands often turned dark before Christmas even arrived. Makers switched to cheaper metals such as tin, copper and aluminium, and today tinsel is usually made of plastic (PVC) film with a metallic coating. So the shiny strands on your tree are still imitating the silver of more than 400 years ago.",
+ "pillar": "traditions",
+ "series": "TRADIȚII",
+ "publish_at": "2026-12-25T10:00:00+02:00",
+ "voice_style": "warm, cozy Romanian storyteller on Christmas morning, gentle wonder and a little playful surprise, natural pace",
+ "explain_en": "Scene 1 (cozy room at night, hook title 'Your tinsel has an expensive secret'): a big fir tree with a gold star grows up while silver tinsel garlands pop onto it; the boy (orange winter hat) looks amazed: the tinsel on your tree has a very expensive ancestor! Scene 2 (room by day, GHICEȘTE! quiz): next to a small fir tree, a bunch of shiny strands floats; the boy thinks: around 1610, in Germany, the first shiny strands for decorations appeared. What were they made of? A) Real silver or B) Shiny paper, with the countdown ring. Scene 3 (room at sunset): answer A turns green; a silver bar pops in and silver strands slide down from it while a woman presents and the boy watches amazed: real silver, cut into thin strips, only rich families could afford it. Scene 4 (room at night): a tree whose garlands are now dark brown and shaking; the boy shrugs: surprise, the silver turned dark quickly, sometimes even before Christmas! Scene 5 (plain sky, big text 'today: plastic'): three spools (grey tin, copper, aluminium) pop in and a light-blue plastic tinsel strand floats below while a small boy presents: so they tried tin, then copper and aluminium, and today tinsel is plastic with a metallic coating. Scene 6 (room at night, big text 'over 400 years'): a fully decorated tree with silver tinsel and colourful baubles, the boy cheers: so your tinsel still imitates silver from over 400 years ago. Do you put tinsel on your tree?",
+ "why_this_topic": "It's Christmas Day (25 December), the day every Romanian home has a decorated tree in the living room, so a tree-decoration curiosity is as timely as it gets; the reel is scheduled for 10:00 on Christmas morning instead of 19:00, when families are around the tree (CLAUDE.md allows a better time for a holiday). Christmas weather is mild with little snow this year (ANM forecasts via Digi24/Adevărul), so a cozy indoor topic fits better than a snow one. Tinsel-made-of-real-silver is a classic high-curiosity 'you won't believe what it used to be' fact with a natural A/B guess and a twist (it went black before Christmas). It continues the page's December traditions run (Moș Nicolae, the apple tree, colinde, mistletoe, reindeer, Jingle Bells) without repeating the 8 Dec reel (apples and glass baubles) — tinsel was never covered. Safe: no religion, no brands, no people.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Beteala ta are un **secret** scump",
+   "voiceover": "Beteala din bradul tău are un strămoș foarte scump!",
+   "voiceover_en": "The tinsel on your tree has a very expensive ancestor!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"425\" y=\"1410\" width=\"70\" height=\"120\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"460,520 665,925 255,925\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"460,760 767,1165 153,1165\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"460,1000 870,1405 50,1405\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path class=\"pop\" d=\"M321 780 Q460 890 599 820\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M321 780 Q460 890 599 820\" stroke=\"#e3e8ee\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M251 1020 Q460 1130 669 1060\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M251 1020 Q460 1130 669 1060\" stroke=\"#e3e8ee\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M182 1260 Q460 1370 738 1300\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M182 1260 Q460 1370 738 1300\" stroke=\"#e3e8ee\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><g class=\"pulse\"><g transform=\"translate(460 520)\"><polygon points=\"0,-55 16,-16 56,-16 24,8 36,48 0,24 -36,48 -24,8 -56,-16 -16,-16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "pan-right",
+   "voiceover": "Pe la anul o mie șase sute zece, în Germania, apar primele fire strălucitoare pentru podoabe. Din ce crezi că erau făcute?",
+   "voiceover_en": "Around the year 1610, in Germany, the first shiny strands for decorations appear. What do you think they were made of?",
+   "quiz": {
+    "options": [
+     "Argint adevărat",
+     "Hârtie lucioasă"
+    ],
+    "options_en": [
+     "Real silver",
+     "Shiny paper"
+    ],
+    "answer": 0
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"725\" y=\"1670\" width=\"70\" height=\"120\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"760,780 910,1185 610,1185\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"760,1020 985,1425 535,1425\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"760,1260 1060,1665 460,1665\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><g class=\"float\"><g transform=\"translate(470 1000)\"><g><path d=\"M-80 0q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-80 0q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-54 0q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-54 0q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-28 0q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-28 0q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-2 0q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-2 0q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M24 0q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M24 0q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M50 0q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M50 0q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M76 0q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M76 0q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"240\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "voiceover": "Argint adevărat, tăiat în fâșii subțiri! Doar familiile bogate și-l permiteau.",
+   "voiceover_en": "Real silver, cut into thin strips! Only rich families could afford it.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 980)\"><polygon points=\"-130,40 130,40 100,-40 -100,-40\" fill=\"#d7dde4\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70 -15h90\" stroke=\"#ffffff\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"slide-d\"><path d=\"M470 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M470 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M496 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M496 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M522 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M522 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M548 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M548 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M574 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M574 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M600 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M626 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M626 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M652 1080q-14 60 0 120t0 120\" stroke=\"#0b1d3a\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M652 1080q-14 60 0 120t0 120\" stroke=\"#e3e8ee\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/></g><g data-char=\"woman\" data-x=\"830\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#fb5601\"></g><g data-char=\"boy\" data-x=\"210\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"amazed\" data-talk=\"0\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "static",
+   "voiceover": "Și surpriza? Argintul se înnegrea repede, uneori chiar înainte de Crăciun!",
+   "voiceover_en": "And the surprise? The silver turned dark quickly, sometimes even before Christmas!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"385\" y=\"1670\" width=\"70\" height=\"120\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"420,780 570,1185 270,1185\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"420,1020 645,1425 195,1425\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"420,1260 720,1665 120,1665\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path class=\"shake\" d=\"M318 1040 Q420 1150 522 1080\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"shake\" d=\"M318 1040 Q420 1150 522 1080\" stroke=\"#5a4e44\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"shake\" d=\"M267 1280 Q420 1390 573 1320\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"shake\" d=\"M267 1280 Q420 1390 573 1320\" stroke=\"#5a4e44\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"shake\" d=\"M216 1520 Q420 1630 624 1560\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"shake\" d=\"M216 1520 Q420 1630 624 1560\" stroke=\"#5a4e44\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><g data-char=\"boy\" data-x=\"830\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"shrug\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "azi: **plastic**",
+   "voiceover": "Așa că au încercat cositor, apoi cupru și aluminiu. Iar azi, beteala e din plastic cu un strat metalic.",
+   "voiceover_en": "So they tried tin, then copper and aluminium. And today, tinsel is made of plastic with a metallic coating.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(260 1000)\"><rect x=\"-95\" y=\"-120\" width=\"190\" height=\"240\" rx=\"30\" fill=\"#b9c2cc\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-95 -40h190M-95 40h190\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"pop\"><g transform=\"translate(540 1000)\"><rect x=\"-95\" y=\"-120\" width=\"190\" height=\"240\" rx=\"30\" fill=\"#d9804a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-95 -40h190M-95 40h190\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"pop\"><g transform=\"translate(820 1000)\"><rect x=\"-95\" y=\"-120\" width=\"190\" height=\"240\" rx=\"30\" fill=\"#e9edf1\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-95 -40h190M-95 40h190\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"float\"><g transform=\"translate(540 1260)\"><path d=\"M-260 0q130 -70 260 0t260 0\" stroke=\"#0b1d3a\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M-260 0q130 -70 260 0t260 0\" stroke=\"#9fd3f2\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-dasharray=\"8 8\"/></g></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "peste **400** de ani",
+   "voiceover": "Deci beteala ta încă imită argintul de acum peste patru sute de ani. Tu pui beteală în brad?",
+   "voiceover_en": "So your tinsel still imitates the silver from over four hundred years ago. Do you put tinsel on your tree?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"435\" y=\"1530\" width=\"70\" height=\"120\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"470,640 660,1045 280,1045\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"470,880 755,1285 185,1285\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><polygon points=\"470,1120 850,1525 90,1525\" fill=\"#2f9e5a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path class=\"pop\" d=\"M341 900 Q470 1010 599 940\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M341 900 Q470 1010 599 940\" stroke=\"#e3e8ee\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M277 1140 Q470 1250 663 1180\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M277 1140 Q470 1250 663 1180\" stroke=\"#e3e8ee\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M212 1380 Q470 1490 728 1420\" stroke=\"#0b1d3a\" stroke-width=\"28\" fill=\"none\" stroke-linecap=\"round\"/><path class=\"pop\" d=\"M212 1380 Q470 1490 728 1420\" stroke=\"#e3e8ee\" stroke-width=\"15\" fill=\"none\" stroke-linecap=\"round\"/><g class=\"pop\"><circle cx=\"380\" cy=\"1000\" r=\"30\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"560\" cy=\"1060\" r=\"30\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"330\" cy=\"1260\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"620\" cy=\"1290\" r=\"30\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"470\" cy=\"1180\" r=\"30\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g><g class=\"pulse\"><g transform=\"translate(470 640)\"><polygon points=\"0,-55 16,-16 56,-16 24,8 36,48 0,24 -36,48 -24,8 -56,-16 -16,-16\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "Beteala era din **argint**",
+  "text_en": "Tinsel was made of silver"
+ },
+ "caption": "Prima beteală era din argint adevărat ✨\nDoar că se înnegrea repede, uneori chiar înainte de Crăciun.\nTu pui beteală în brad sau ai renunțat la ea?",
+ "first_comment": "Crăciun fericit! Ce podoabă din bradul vostru e cea mai veche? 🎄",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#craciun",
+  "#bradulcraciun",
+  "#traditii",
+  "#beteala"
+ ],
+ "fact_check": [
+  {
+   "claim": "The first tinsel was made in Germany in the early 1600s; it is commonly dated to around 1610 (Nuremberg). Script says only 'around 1610, in Germany'.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tinsel",
+    "https://www.thelocal.de/20191213/german-advent-word-of-the-day-das-lametta",
+    "https://www.irishtimes.com/life-and-style/homes-and-property/fine-art-antiques/design-moment-tinsel-1600s-1.3729925",
+    "https://www.vice.com/en/article/tinsel-used-to-be-made-of-real-silver/",
+    "https://www.mentalfloss.com/article/609741/christmas-tree-tinsel-history"
+   ]
+  },
+  {
+   "claim": "Original tinsel was made of real silver cut/pressed into thin strips.",
+   "sources": [
+    "https://www.irishtimes.com/life-and-style/homes-and-property/fine-art-antiques/design-moment-tinsel-1600s-1.3729925",
+    "https://www.vice.com/en/article/tinsel-used-to-be-made-of-real-silver/",
+    "https://www.mentalfloss.com/article/609741/christmas-tree-tinsel-history",
+    "https://en.wikipedia.org/wiki/Tinsel"
+   ]
+  },
+  {
+   "claim": "It was expensive, so it was a decoration for wealthy families.",
+   "sources": [
+    "https://www.mentalfloss.com/article/609741/christmas-tree-tinsel-history",
+    "https://www.irishtimes.com/life-and-style/homes-and-property/fine-art-antiques/design-moment-tinsel-1600s-1.3729925"
+   ]
+  },
+  {
+   "claim": "Silver tarnishes (darkens) quickly, so tinsel often lost its shine, sometimes before Christmas day.",
+   "sources": [
+    "https://www.vice.com/en/article/tinsel-used-to-be-made-of-real-silver/",
+    "https://www.mentalfloss.com/article/609741/christmas-tree-tinsel-history",
+    "https://en.wikipedia.org/wiki/Tinsel",
+    "https://www.irishtimes.com/life-and-style/homes-and-property/fine-art-antiques/design-moment-tinsel-1600s-1.3729925"
+   ]
+  },
+  {
+   "claim": "Later it was made of cheaper metals: tin, then copper and aluminium.",
+   "sources": [
+    "https://www.irishtimes.com/life-and-style/homes-and-property/fine-art-antiques/design-moment-tinsel-1600s-1.3729925",
+    "https://www.mentalfloss.com/article/609741/christmas-tree-tinsel-history",
+    "https://en.wikipedia.org/wiki/Tinsel"
+   ]
+  },
+  {
+   "claim": "Modern tinsel is usually PVC (plastic) film with a metallic coating.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tinsel",
+    "https://www.mentalfloss.com/article/609741/christmas-tree-tinsel-history",
+    "https://www.vice.com/en/article/tinsel-used-to-be-made-of-real-silver/"
+   ]
+  },
+  {
+   "claim": "From ~1610 to 2026 is over 400 years (arithmetic).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tinsel",
+    "https://www.thelocal.de/20191213/german-advent-word-of-the-day-das-lametta"
+   ]
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Tinsel",
+  "https://www.irishtimes.com/life-and-style/homes-and-property/fine-art-antiques/design-moment-tinsel-1600s-1.3729925",
+  "https://www.mentalfloss.com/article/609741/christmas-tree-tinsel-history",
+  "https://www.vice.com/en/article/tinsel-used-to-be-made-of-real-silver/",
+  "https://www.thelocal.de/20191213/german-advent-word-of-the-day-das-lametta",
+  "https://www.digi24.ro/meteo/cum-va-fi-vremea-de-craciun-si-revelion-meteorologii-au-actualizat-prognoza-pentru-urmatoarele-patru-saptamani-3532921"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral craft/decoration history; no religious content or teaching (Christmas mentioned only as the date/holiday), no politics, no real people, no brands or logos, no ethnic or regional references. Disputed details softened or left out: the exact city/year is said as 'pe la 1610, în Germania' (the Irish Times calls the exact origin uncertain); the lead-tinsel/FDA story is left out to keep it simple; 'tarnished from candle smoke' is not claimed (sources only say silver tarnishes). No candles or open flames are drawn (fire safety). Nothing unsafe to copy."
+ }
+}
