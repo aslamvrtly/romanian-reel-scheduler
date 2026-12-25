@@ -1,0 +1,131 @@
+{
+ "title": "De ce ne ia somnul după masa de Crăciun?",
+ "title_en": "Why do we get sleepy after the Christmas meal?",
+ "summary_en": "Many people get very sleepy after a big holiday meal, and a popular myth blames tryptophan, an amino acid found in meat (especially turkey). In fact chicken, beef and other meats contain comparable amounts, and a normal serving has too little tryptophan to have much effect. Scientists believe the real reasons are the big meal itself: a full, stretched stomach and intestines, lots of fat and protein, and sugary desserts switch the body into its 'rest and digest' mode, which makes us drowsy. Surprisingly, humans are not alone: a 2016 study from the Scripps Research Institute found that fruit flies also sleep after eating, usually for about 20 to 40 minutes, longer after bigger meals and especially after protein and salt.",
+ "pillar": "science-why",
+ "series": "DE CE?",
+ "publish_at": "2026-12-26T19:00:00+02:00",
+ "voice_style": "warm, cosy Romanian storyteller on a lazy holiday evening, playful and knowing on the hook, a little sleepy-smile tone on the sofa scene, teasing pause before the quiz, confident on the reveal, clear and simple on the science, delighted surprise on the fruit-fly twist, friendly question at the end, natural pace, not over-excited",
+ "explain_en": "Scene 1 (room by day, slow zoom-in): a festive table pops in with a plate of sarmale (green rolls) and a cozonac (sweet bread); blue 'Z Z Z' sleep marks float; the boy looks amazed. Hook title: 'Why does sleep hit us after eating?' Voice: does sleep hit you after sarmale and cozonac? It's not just laziness. Scene 2 (room, pan right): a dad dozes on a red sofa with Z marks, the boy presents him: the holiday meal, a full belly, and the whole family is dozing on the sofa. Scene 3 (GHICEȘTE! quiz): a wobbling cartoon piece of meat (ham with a bone), the boy thinks: many blame the tryptophan in meat; but what really makes you sleepy? A) Tryptophan B) The meal being too big, with the countdown ring. Scene 4 (room, zoom-out): answer B turns green; the boy points at the full table: the meal is too big! a portion of meat has too little tryptophan. Scene 5 (room at sunset, zoom-in): a pulsing cartoon stomach with Z marks, the boy explains: scientists believe a full belly and sweets put the body into 'rest and digest' mode. Scene 6 (plain sky, zoom-in, big text '20–40 minutes'): a big cute cartoon fruit fly floats with Z marks, the boy is amazed and the girl cheers: and the surprise? Even fruit flies sleep after a meal, about twenty to forty minutes. Who falls asleep first in your home?",
+ "why_this_topic": "It publishes on 26 December, the second day of Christmas, when almost every Romanian family has just had two days of sarmale, cozonac and big holiday lunches and is literally dozing on the sofa; the ANM forecasts (Digi24, EVZ) call for a cold, indoor day after Christmas. It's a relatable everyday 'why' question (best-performing format for this audience), with a myth-busting quiz (the tryptophan myth) that invites comment debate and a funny, shareable twist (fruit flies nap too). It rotates to science-why after the traditions reel (tinsel) and is fully safe: pure, mainstream science with no health advice.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "De ce ne ia **somnul** după masă?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(600 1060) scale(1.45)\"><rect x=\"-330\" y=\"-20\" width=\"660\" height=\"50\" rx=\"14\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-290\" y=\"30\" width=\"34\" height=\"190\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"256\" y=\"30\" width=\"34\" height=\"190\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-110\" cy=\"-30\" rx=\"160\" ry=\"34\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"6\"><rect x=\"-200\" y=\"-90\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-130\" y=\"-96\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-60\" y=\"-88\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-165\" y=\"-130\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-95\" y=\"-134\" width=\"70\" height=\"44\" rx=\"22\"/></g><path d=\"M110 -20v-90q0 -40 40 -40h100q40 0 40 40v90Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M150 -110q30 -20 60 0q30 20 60 0M150 -70q30 -20 60 0q30 20 60 0\" fill=\"none\" stroke=\"#9b6845\" stroke-width=\"8\"/></g></g><g class=\"float\"><g fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"16\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M700 720h70l-70 70h70\"/><path d=\"M800 610h50l-50 50h50\"/><path d=\"M880 520h36l-36 36h36\"/></g></g><g data-char=\"boy\" data-x=\"200\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Te ia somnul după sarmale și cozonac? Nu e doar lene.",
+   "voiceover_en": "Does sleep hit you after sarmale and cozonac? It's not just laziness."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "pan-right",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1330)\"><rect x=\"-330\" y=\"-150\" width=\"660\" height=\"150\" rx=\"40\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-360\" y=\"-60\" width=\"720\" height=\"130\" rx=\"40\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-330\" y=\"70\" width=\"40\" height=\"60\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"290\" y=\"70\" width=\"40\" height=\"60\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"man\" data-x=\"420\" data-y=\"1700\" data-s=\"0.8\" data-pose=\"idle\" data-shirt=\"#3a86ff\"></g><g class=\"float\"><g fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M500 860h50l-50 50h50\"/><path d=\"M570 780h36l-36 36h36\"/><path d=\"M630 720h26l-26 26h26\"/></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Masa de sărbători, burta plină și toată familia moțăie pe canapea.",
+   "voiceover_en": "The holiday meal, a full belly, and the whole family is dozing on the sofa."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Triptofanul",
+     "Masa prea mare"
+    ],
+    "options_en": [
+     "Tryptophan",
+     "The meal being too big"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(330 1020) rotate(-30)\"><path d=\"M0 60v170\" stroke=\"#0b1d3a\" stroke-width=\"44\" stroke-linecap=\"round\"/><path d=\"M0 60v170\" stroke=\"#ffffff\" stroke-width=\"30\" stroke-linecap=\"round\"/><circle cx=\"-26\" cy=\"250\" r=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"26\" cy=\"250\" r=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M0 100q-150 -20 -140 -170q10 -130 140 -130q130 0 140 130q10 150 -140 170Z\" fill=\"#c8733a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-70 -110q30 -40 80 -40\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"14\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"780\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Mulți dau vina pe triptofanul din carne. Dar ce te adoarme, de fapt?",
+   "voiceover_en": "Many people blame the tryptophan in meat. But what actually makes you sleepy?"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1250)\"><rect x=\"-330\" y=\"-20\" width=\"660\" height=\"50\" rx=\"14\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-290\" y=\"30\" width=\"34\" height=\"190\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"256\" y=\"30\" width=\"34\" height=\"190\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-110\" cy=\"-30\" rx=\"160\" ry=\"34\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"6\"><rect x=\"-200\" y=\"-90\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-130\" y=\"-96\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-60\" y=\"-88\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-165\" y=\"-130\" width=\"70\" height=\"44\" rx=\"22\"/><rect x=\"-95\" y=\"-134\" width=\"70\" height=\"44\" rx=\"22\"/></g><path d=\"M110 -20v-90q0 -40 40 -40h100q40 0 40 40v90Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M150 -110q30 -20 60 0q30 20 60 0M150 -70q30 -20 60 0q30 20 60 0\" fill=\"none\" stroke=\"#9b6845\" stroke-width=\"8\"/></g></g><g data-char=\"boy\" data-x=\"250\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Masa prea mare! O porție de carne are prea puțin triptofan.",
+   "voiceover_en": "The meal is too big! A portion of meat has too little tryptophan."
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(330 900)\"><path d=\"M40 -260v90q0 40 40 60q120 60 90 190q-30 130 -190 120q-130 -10 -150 -110q-10 -60 50 -70q50 -5 70 40q20 40 70 20q50 -30 10 -100q-30 -40 -30 -90v-60\" fill=\"#ff8f8f\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"70\" r=\"9\" fill=\"#0b1d3a\"/><circle cx=\"110\" cy=\"50\" r=\"9\" fill=\"#0b1d3a\"/><path d=\"M50 110q30 20 60 -5\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M560 700h50l-50 50h50\"/><path d=\"M630 620h36l-36 36h36\"/><path d=\"M690 560h26l-26 26h26\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Oamenii de știință cred că burta plină și dulciurile pun corpul pe modul „odihnă și digestie”.",
+   "voiceover_en": "Scientists believe a full belly and sweets switch the body into 'rest and digest' mode."
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**20–40** de minute",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(560 900)\"><ellipse cx=\"-80\" cy=\"-20\" rx=\"130\" ry=\"55\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" opacity=\"0.85\" transform=\"rotate(-30 -80 -20)\"/><ellipse cx=\"80\" cy=\"-20\" rx=\"130\" ry=\"55\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\" opacity=\"0.85\" transform=\"rotate(30 80 -20)\"/><ellipse cx=\"0\" cy=\"110\" rx=\"62\" ry=\"95\" fill=\"#d9a066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-58 90h116M-55 135h110M-40 175h80\" stroke=\"#5a3a22\" stroke-width=\"12\"/><ellipse cx=\"0\" cy=\"-10\" rx=\"62\" ry=\"55\" fill=\"#c8915a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"-100\" r=\"55\" fill=\"#d9a066\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-38\" cy=\"-112\" r=\"32\" fill=\"#e63946\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cx=\"38\" cy=\"-112\" r=\"32\" fill=\"#e63946\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><path d=\"M-52 -116q14 10 28 0M24 -116q14 10 28 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M-16 -70q16 12 32 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g fill=\"none\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M780 660h50l-50 50h50\"/><path d=\"M850 580h36l-36 36h36\"/><path d=\"M910 520h26l-26 26h26\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"880\" data-y=\"1760\" data-s=\"0.68\" data-pose=\"cheer\" data-shirt=\"#ff6b6b\" data-flip=\"1\"></g></svg>",
+   "voiceover": "Și surpriza? Chiar și musculițele de oțet dorm după masă, cam douăzeci, patruzeci de minute. Cine adoarme primul la voi?",
+   "voiceover_en": "And the surprise? Even fruit flies sleep after eating, for about twenty to forty minutes. Who falls asleep first in your home?"
+  }
+ ],
+ "thumbnail": {
+  "text": "De ce ne ia **somnul** după masă?",
+  "text_en": "Why does sleep hit us after eating?"
+ },
+ "caption": "Te ia somnul după sarmale și cozonac? Nu e vina „substanței din carne”, ci a mesei mari! 😴\nȘi surpriza: chiar și musculițele de oțet trag un pui de somn după masă.\nLa voi în familie cine adoarme primul după masa de sărbători?",
+ "first_comment": "Tu ești echipa „somn după masă” sau echipa „plimbare după masă”?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#craciun",
+  "#stiinta",
+  "#deCe",
+  "#sarbatori"
+ ],
+ "fact_check": [
+  {
+   "claim": "The idea that tryptophan in meat (turkey) is what makes people sleepy after a holiday meal is a myth: chicken, beef and other meats contain comparable amounts of tryptophan, and a normal serving has too little to have much effect.",
+   "sources": [
+    "https://www.health.harvard.edu/diet-and-nutrition/the-turkey-coma-fact-or-fiction",
+    "https://www.mcgill.ca/oss/article/health-and-nutrition-did-you-know/turkey-doesnt-makes-you-sleepy",
+    "https://livescience.com/32870-does-turkey-really-make-you-sleepy.html",
+    "https://www.scientificamerican.com/article/fact-or-fiction-does-turkey-make-you-sleepy"
+   ]
+  },
+  {
+   "claim": "Post-meal sleepiness is more likely due to the big meal itself: a full/stretched stomach and intestines, high fat and protein, and carbohydrate-heavy food/desserts; the parasympathetic 'rest and digest' state is conducive to sleep (told with 'oamenii de știință cred').",
+   "sources": [
+    "https://www.mcgill.ca/oss/article/health-and-nutrition-did-you-know/turkey-doesnt-makes-you-sleepy",
+    "https://www.scientificamerican.com/article/fact-or-fiction-does-turkey-make-you-sleepy",
+    "https://www.health.harvard.edu/diet-and-nutrition/the-turkey-coma-fact-or-fiction",
+    "https://livescience.com/32870-does-turkey-really-make-you-sleepy.html"
+   ]
+  },
+  {
+   "claim": "Fruit flies (Drosophila) also sleep after meals; the post-meal sleep generally lasts about 20 to 40 minutes, longer after larger portions (Scripps Research Institute, eLife 2016).",
+   "sources": [
+    "https://elifesciences.org/for-the-press/f6487082/protein-and-salt-drive-post-meal-sleepiness",
+    "https://www.sciencedaily.com/releases/2016/11/161122121812.htm",
+    "https://elifesciences.org/articles/19334"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.health.harvard.edu/diet-and-nutrition/the-turkey-coma-fact-or-fiction",
+  "https://www.mcgill.ca/oss/article/health-and-nutrition-did-you-know/turkey-doesnt-makes-you-sleepy",
+  "https://livescience.com/32870-does-turkey-really-make-you-sleepy.html",
+  "https://www.scientificamerican.com/article/fact-or-fiction-does-turkey-make-you-sleepy",
+  "https://elifesciences.org/for-the-press/f6487082/protein-and-salt-drive-post-meal-sleepiness",
+  "https://www.sciencedaily.com/releases/2016/11/161122121812.htm",
+  "https://elifesciences.org/articles/19334",
+  "https://www.digi24.ro/stiri/actualitate/evenimente/vremea-se-raceste-in-a-doua-zi-de-craciun-ce-temperaturi-vor-fi-in-tara-in-bucuresti-si-la-munte-339583"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Everyday science 'why' question based on Harvard Health, McGill Office for Science and Society, Scientific American, Live Science and a peer-reviewed eLife study (Scripps Research Institute) with its ScienceDaily release. The theory part is framed with 'oamenii de știință cred'. No medical, diet or health advice is given (no portions, no supplements, no tips), and the disputed 'blood rushes to the stomach' explanation is left out. No alcohol shown or mentioned, no brands (generic sarmale, cozonac, sofa), no real people (generic cartoon family), no politics, no religious teaching (only 'masa de sărbători'), no ethnic or regional stereotypes, no news, prices or official decisions. Napping on the sofa is safe to copy."
+ }
+}
