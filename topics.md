@@ -51,3 +51,4 @@ Add new topics at the end when it runs low.
 - [x] history: Jingle Bells, primele instrumente cântate în spațiu (Gemini 6, 16 decembrie 1965)
 - [x] traditions: Beteala era din argint adevărat (Germania, pe la 1610) și se înnegrea înainte de Crăciun
 - [x] science-why: De ce ne ia somnul după masa de Crăciun? (mitul triptofanului; și musculițele de oțet dorm după masă)
+- [x] science-why: De ce artificiile au culori? (stronțiu roșu, cupru albastru = cel mai greu; culori abia din anii 1830)
