@@ -1,0 +1,162 @@
+{
+ "title": "De ce decembrie înseamnă „zece”?",
+ "title_en": "Why does December mean \"ten\"?",
+ "summary_en": "December is the twelfth month, but its name comes from the Latin word decem, which means ten; September likewise comes from septem, seven. The reason is that the earliest Roman calendar had only ten months and the year began in March, so December really was the tenth month. January and February were added later as winter months. The Romans only moved the start of the year to 1 January in 153 BC, because that was the day the new consuls took office, and Julius Caesar's later calendar kept that date. January itself is named after Janus, the Roman god of beginnings and doorways, shown with two faces, one looking back and one looking forward.",
+ "pillar": "history",
+ "series": "ISTORIE",
+ "publish_at": "2026-12-28T19:00:00+02:00",
+ "voice_style": "warm, playful Romanian storyteller in the days before New Year's Eve: a small 'wait, what?' surprise on the hook, clear and simple on the Latin, teasing pause before the quiz, bright on the spring reveal, impressed on the two-thousand-years twist, soft and reflective on the two faces, friendly question at the end, natural pace, not over-excited",
+ "explain_en": "Scene 1 (room at night, slow zoom-in): a big wall calendar with 12 squares, the last square glows gold; the boy looks amazed. Hook title: 'December means \"ten\"?' Voice: December is the twelfth month, but its name means 'ten'! Scene 2 (plain day sky): ten coloured circles pop in one by one, the tenth is gold; the boy presents: in Latin, decem means ten, and September comes from septem, seven. Scene 3 (GHICEȘTE! quiz, room by day): the calendar wobbles on the wall, the boy thinks: so in which month did the year begin for the ancient Romans? A) January B) March, with the countdown ring. Scene 4 (mountains, spring day, zoom-out): answer B turns green; a smiling sun floats and spring flowers grow; the boy cheers: in March! January and February were only added later. Scene 5 (sunset sky, big text '153 BC'): a calendar pops in with the FIRST square glowing green and an old Roman scroll slides up; the boy points: and the surprise? Only a bit over two thousand years ago did the year move to 1 January, together with Rome's new consuls. Scene 6 (night sky): an arched door with a red arrow pointing back and a green arrow pointing forward; the boy explains: January comes from Janus, the god with two faces, one looking back, one forward. Scene 7 (snowy night, pan up): a door opens onto warm glowing light, the boy waves and the girl cheers: what are you leaving behind this New Year's Eve?",
+ "why_this_topic": "It publishes on 28 December, three days before Revelion, when Romanians are all thinking about the year ending and a new one starting (Revelion traditions coverage on ProTV/Digi24 this week). 'December means ten' is a strong everyday curiosity gap anyone can check on their own calendar, with a great quiz (most people guess January; the answer is March) and a twist (1 January only since 153 BC). It rotates to the history pillar after two science-why reels, is not a repeat of any recent reel, and is fully safe: neutral ancient history and word origins, no politics, no religion teaching, no news.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "**Decembrie** înseamnă „zece”?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"110\" y=\"560\" width=\"420\" height=\"560\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"110\" y=\"560\" width=\"420\" height=\"90\" rx=\"22\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"236\" cy=\"560\" r=\"14\" fill=\"#0b1d3a\"/><circle cx=\"404\" cy=\"560\" r=\"14\" fill=\"#0b1d3a\"/><rect x=\"130\" y=\"675\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"260\" y=\"675\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"390\" y=\"675\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"130\" y=\"788\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"260\" y=\"788\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"390\" y=\"788\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"130\" y=\"900\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"260\" y=\"900\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"390\" y=\"900\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"130\" y=\"1012\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"260\" y=\"1012\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"390\" y=\"1012\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><g class=\"pulse\"><rect x=\"390\" y=\"1012\" width=\"110\" height=\"92\" rx=\"10\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g data-char=\"boy\" data-x=\"790\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Decembrie e a douăsprezecea lună. Dar numele lui înseamnă „zece”!",
+   "voiceover_en": "December is the twelfth month. But its name means \"ten\"!"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "decem = **10**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><circle cx=\"250\" cy=\"760\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"395\" cy=\"760\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"540\" cy=\"760\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"685\" cy=\"760\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"830\" cy=\"760\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"250\" cy=\"930\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"395\" cy=\"930\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"540\" cy=\"930\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"685\" cy=\"930\" r=\"55\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"pop\"><circle cx=\"830\" cy=\"930\" r=\"55\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "În latină, decem înseamnă zece. Iar septembrie vine de la septem, șapte.",
+   "voiceover_en": "In Latin, decem means ten. And September comes from septem, seven."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><rect x=\"140\" y=\"760\" width=\"360\" height=\"470\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"140\" y=\"760\" width=\"360\" height=\"90\" rx=\"22\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"248\" cy=\"760\" r=\"14\" fill=\"#0b1d3a\"/><circle cx=\"392\" cy=\"760\" r=\"14\" fill=\"#0b1d3a\"/><rect x=\"160\" y=\"875\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"270\" y=\"875\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"380\" y=\"875\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"160\" y=\"965\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"270\" y=\"965\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"380\" y=\"965\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"160\" y=\"1055\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"270\" y=\"1055\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"380\" y=\"1055\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"160\" y=\"1145\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"270\" y=\"1145\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"380\" y=\"1145\" width=\"90\" height=\"70\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g><g data-char=\"boy\" data-x=\"790\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "quiz": {
+    "options": [
+     "Ianuarie",
+     "Martie"
+    ],
+    "options_en": [
+     "January",
+     "March"
+    ],
+    "answer": 1
+   },
+   "voiceover": "Atunci, în ce lună începea anul la vechii romani?",
+   "voiceover_en": "So in which month did the year begin for the ancient Romans?"
+  },
+  {
+   "bg": "mountains",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><circle cx=\"800\" cy=\"930\" r=\"110\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"grow\"><path d=\"M560 1600V1440\" stroke=\"#2e8b57\" stroke-width=\"10\"/><circle cx=\"560\" cy=\"1420\" r=\"36\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"560\" cy=\"1420\" r=\"13\" fill=\"#f2b632\"/></g><g class=\"grow\"><path d=\"M690 1600V1440\" stroke=\"#2e8b57\" stroke-width=\"10\"/><circle cx=\"690\" cy=\"1420\" r=\"36\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"690\" cy=\"1420\" r=\"13\" fill=\"#f2b632\"/></g><g class=\"grow\"><path d=\"M820 1600V1440\" stroke=\"#2e8b57\" stroke-width=\"10\"/><circle cx=\"820\" cy=\"1420\" r=\"36\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"820\" cy=\"1420\" r=\"13\" fill=\"#f2b632\"/></g><g class=\"grow\"><path d=\"M950 1600V1440\" stroke=\"#2e8b57\" stroke-width=\"10\"/><circle cx=\"950\" cy=\"1420\" r=\"36\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"950\" cy=\"1420\" r=\"13\" fill=\"#f2b632\"/></g><g data-char=\"boy\" data-x=\"270\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "În martie! Ianuarie și februarie au fost adăugate abia mai târziu.",
+   "voiceover_en": "In March! January and February were only added later."
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "big": "**153** î.Hr.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><rect x=\"600\" y=\"640\" width=\"380\" height=\"500\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"600\" y=\"640\" width=\"380\" height=\"90\" rx=\"22\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"714\" cy=\"640\" r=\"14\" fill=\"#0b1d3a\"/><circle cx=\"866\" cy=\"640\" r=\"14\" fill=\"#0b1d3a\"/><rect x=\"620\" y=\"755\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"737\" y=\"755\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"853\" y=\"755\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"620\" y=\"852\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"737\" y=\"852\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"853\" y=\"852\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"620\" y=\"950\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"737\" y=\"950\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"853\" y=\"950\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"620\" y=\"1048\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"737\" y=\"1048\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><rect x=\"853\" y=\"1048\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g><g class=\"pulse\"><rect x=\"620\" y=\"755\" width=\"97\" height=\"78\" rx=\"10\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g class=\"slide-u\"><g transform=\"translate(140 1060)\"><rect x=\"0\" y=\"0\" width=\"260\" height=\"160\" fill=\"#f7e2b5\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-20\" y=\"-18\" width=\"300\" height=\"36\" rx=\"18\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-20\" y=\"142\" width=\"300\" height=\"36\" rx=\"18\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M40 60H220M40 100H180\" stroke=\"#9b6845\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"300\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Și surpriza? Abia acum peste două mii de ani, anul s-a mutat pe întâi ianuarie, odată cu noii consuli ai Romei.",
+   "voiceover_en": "And the surprise? Only a little over two thousand years ago did the year move to the first of January, together with Rome's new consuls."
+  },
+  {
+   "bg": "plain",
+   "time": "night",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M380 1300V820Q380 640 540 640Q700 640 700 820V1300Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M420 1300V830Q420 690 540 690Q660 690 660 830V1300Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"625\" cy=\"1020\" r=\"14\" fill=\"#0b1d3a\"/><g class=\"slide-l\"><path d=\"M330 960H140M200 900L140 960L200 1020\" fill=\"none\" stroke=\"#ff6b6b\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g class=\"slide-r\"><path d=\"M750 960H940M880 900L940 960L880 1020\" fill=\"none\" stroke=\"#6bd16b\" stroke-width=\"22\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g data-char=\"boy\" data-x=\"220\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Ianuarie vine de la Ianus, zeul cu două fețe: una privea înapoi, alta înainte.",
+   "voiceover_en": "January comes from Janus, the god with two faces: one looked back, the other forward."
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "pan-up",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><circle cx=\"540\" cy=\"1000\" r=\"300\" fill=\"#f2b632\" opacity=\"0.25\"/></g><path d=\"M400 1500V980Q400 820 540 820Q680 820 680 980V1500Z\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M400 1500V980Q400 820 470 840V1520Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"860\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Tu ce lași în urmă la Revelion?",
+   "voiceover_en": "What are you leaving behind this New Year's Eve?"
+  }
+ ],
+ "thumbnail": {
+  "text": "**Decembrie** înseamnă „zece”",
+  "text_en": "December means \"ten\""
+ },
+ "caption": "Decembrie e a 12-a lună, dar numele lui vine din latinescul „decem”, adică zece! 🗓️\nLa vechii romani, anul începea în martie.\nTu ce lași în urmă la Revelion?",
+ "first_comment": "Știai că septembrie vine de la „septem”, adică șapte? Ce altă lună crezi că are un nume ciudat?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#revelion",
+  "#anulnou",
+  "#istorie",
+  "#decembrie"
+ ],
+ "fact_check": [
+  {
+   "claim": "December's name comes from Latin decem, 'ten'; it was the tenth month of the early Roman calendar.",
+   "sources": [
+    "https://www.timeanddate.com/calendar/months/december.html",
+    "https://www.dictionary.com/e/december/",
+    "https://www.history.com/articles/december-month-history-facts"
+   ]
+  },
+  {
+   "claim": "September comes from Latin septem, 'seven'.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://www.dictionary.com/e/december/"
+   ]
+  },
+  {
+   "claim": "The earliest Roman calendar had ten months and the year began in March.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://www.timeanddate.com/calendar/months/january.html"
+   ]
+  },
+  {
+   "claim": "January and February were added later.",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://www.timeanddate.com/calendar/months/january.html"
+   ]
+  },
+  {
+   "claim": "From 153 BC the Roman year started on 1 January, the day the new consuls took office (a little over 2,000 years ago).",
+   "sources": [
+    "https://www.history.com/articles/new-year-march-ancient-rome",
+    "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/consuls.html",
+    "https://www.timeanddate.com/calendar/months/january.html"
+   ]
+  },
+  {
+   "claim": "January is named after Janus, a Roman god shown with two faces, one looking back and one forward (past and future).",
+   "sources": [
+    "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+    "https://www.etymonline.com/word/january",
+    "https://www.timeanddate.com/calendar/months/january.html"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.history.com/articles/new-year-march-ancient-rome",
+  "https://www.nationalgeographic.com/history/article/the-new-year-once-started-in-march-heres-why",
+  "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/consuls.html",
+  "https://www.timeanddate.com/calendar/months/january.html",
+  "https://www.timeanddate.com/calendar/months/december.html",
+  "https://www.dictionary.com/e/december/",
+  "https://www.history.com/articles/december-month-history-facts",
+  "https://www.etymonline.com/word/january"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral ancient history and word origins (Latin month names, the early Roman calendar, 153 BC start of the civil year), confirmed by History.com, National Geographic, University of Chicago (Encyclopaedia Romana), timeanddate and Dictionary.com/Etymonline. Janus is mentioned only as the neutral origin of a month name (Roman mythology, no teaching, no comparison of faiths); he is not drawn, a generic door with two arrows stands for back/forward. 'Consuls' are ancient Roman officials 2,000+ years ago, no modern politics; no Julius Caesar or any leader named. The Hispania rebellion cause was dropped (only one source). October/November origins dropped (only one source). 'î.Hr.' is the standard Romanian date notation. No alcohol (no champagne at the Revelion scene), no fireworks handling, no brands, no real people, no news, prices or official decisions, no flags or national symbols."
+ }
+}
