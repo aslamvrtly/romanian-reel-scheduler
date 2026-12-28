@@ -53,3 +53,4 @@ Add new topics at the end when it runs low.
 - [x] science-why: De ce ne ia somnul după masa de Crăciun? (mitul triptofanului; și musculițele de oțet dorm după masă)
 - [x] science-why: De ce artificiile au culori? (stronțiu roșu, cupru albastru = cel mai greu; culori abia din anii 1830)
 - [x] history: De ce decembrie înseamnă „zece”? (anul roman începea în martie; 1 ianuarie din 153 î.Hr.; Ianus)
+- [x] science-why (PE HARTĂ): Samoa a sărit peste 30 decembrie 2011 (linia schimbării de dată; intră în Anul Nou cu 11 ore înaintea noastră)

@@ -1,0 +1,251 @@
+{
+ "title": "Țara care a sărit peste 30 decembrie",
+ "title_en": "The country that skipped 30 December",
+ "summary_en": "In 2011 the Pacific island nation of Samoa moved to the other side of the International Date Line. At midnight at the end of Thursday 29 December 2011 the country jumped straight to Saturday 31 December, so Friday 30 December 2011 never happened there. The reason was trade: its main partners, Australia and New Zealand, were almost a whole calendar day ahead, so Samoa lost two working days a week doing business with them. Its neighbour American Samoa did not change, so the two are now a whole day (24 hours) apart. Today Samoa (UTC+13) is one of the first places in the world to see the New Year, about eleven hours before Romania.",
+ "pillar": "science-why",
+ "series": "PE HARTĂ",
+ "publish_at": "2026-12-29T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller, amazed on the hook, playful on the missing Friday, a teasing pause before the quiz, bright reveal on 'Pentru comerț!', a little wow on the whole day between neighbours, friendly New Year question at the end; natural pace, not over-excited",
+ "explain_en": "A PE HARTĂ (map) reel told around the 30th of December, the day before it airs. Scene 1 (map of the Pacific, a glow and a 'Samoa' pin, a crossed-out calendar page spinning, the boy amazed). Hook title: 'A country skipped 30 December'. Voice: a whole country skipped a day on the calendar: 30 December! Scene 2 (room, calendar pages pop in, the middle one crossed out, big text '29 → 31', the boy shrugs): Samoa, in the Pacific, 2011: after Thursday the 29th came Saturday the 31st. Scene 3 (GHICEȘTE! quiz, a cargo ship on the sea, the boy thinks): that Friday never existed; why do you think they did it? A) For New Year's Eve B) For trade. Scene 4 (answer B turns green, the ship slides in with containers, a man explains): For trade! Australia and New Zealand were almost a day ahead, and Samoa was losing two working days a week. Scene 5 (close map: pins Samoa and American Samoa with a red dashed line between them, the date line; big text '24 hours'): their neighbours in American Samoa stayed put, so now there's a whole day between them. Scene 6 (night map, firework burst, the girl cheers and the boy waves): so Samoa enters the New Year eleven hours before us. Would you skip a day of the year?",
+ "why_this_topic": "Airs on 29 December, the eve of the very date Samoa skipped (30 December), two days before Revelion, when Romanian media run 'which country enters the New Year first' stories (Digi24, Euronews.ro, Playtech). It gives a strong, true curiosity gap (a day that never existed), an easy A/B quiz, a Romania angle (11 hours before us) and it is a natural map story; the last map reel was 19 December, so it fits the 1–2 map reels a week. learnings.md has no stats yet.",
+ "scenes": [
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "title": "O țară a sărit peste **30 decembrie**",
+   "map": {
+    "view": [
+     -173.0,
+     -14.6,
+     -171.2,
+     -13.1
+    ],
+    "rivers": false,
+    "glow": [
+     {
+      "at": [
+       -172.1,
+       -13.75
+      ],
+      "r_km": 45
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       -171.76,
+       -13.83
+      ],
+      "label": "Samoa",
+      "side": "top",
+      "start": 0.6
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"spin\"><g transform=\"translate(830 1250)\"><g transform=\"translate(0 0) scale(0.9)\"><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"220\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"60\" rx=\"16\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><path d=\"M-50 -20 L50 80 M50 -20 L-50 80\" stroke=\"#ff6b6b\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g></g><g data-char=\"boy\" data-x=\"170\" data-y=\"1780\" data-s=\"0.62\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "O țară întreagă a sărit peste treizeci decembrie!",
+   "voiceover_en": "A whole country skipped the thirtieth of December!"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "zoom-in",
+   "big": "**29** → **31**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(200 900) scale(1)\"><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"220\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"60\" rx=\"16\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><rect x=\"-50\" y=\"-20\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g class=\"pop\"><g transform=\"translate(400 900) scale(1)\"><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"220\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"60\" rx=\"16\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><path d=\"M-50 -20 L50 80 M50 -20 L-50 80\" stroke=\"#ff6b6b\" stroke-width=\"16\" stroke-linecap=\"round\"/></g></g><g class=\"slide-u\"><g transform=\"translate(600 1000)\"><g transform=\"translate(0 0) scale(1)\"><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"220\" rx=\"16\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-90\" y=\"-110\" width=\"180\" height=\"60\" rx=\"16\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"40\" cy=\"-110\" r=\"10\" fill=\"#0b1d3a\"/><rect x=\"-50\" y=\"-20\" width=\"100\" height=\"90\" rx=\"10\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"shrug\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Samoa, în anul două mii unsprezece: după joi, douăzeci și nouă, a urmat direct sâmbătă, treizeci și unu.",
+   "voiceover_en": "Samoa, in 2011: after Thursday the 29th came Saturday the 31st, straight away."
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Pentru Revelion",
+     "Pentru comerț"
+    ],
+    "options_en": [
+     "For New Year's Eve",
+     "For trade"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(700 1250)\"><rect x=\"-210\" y=\"-150\" width=\"110\" height=\"80\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-95\" y=\"-150\" width=\"110\" height=\"80\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"20\" y=\"-150\" width=\"110\" height=\"80\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-150\" y=\"-230\" width=\"110\" height=\"80\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-35\" y=\"-230\" width=\"110\" height=\"80\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-260 -70 H260 L200 40 H-220Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"150\" y=\"-190\" width=\"70\" height=\"120\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"boy\" data-x=\"210\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Vinerea aceea n-a existat. De ce crezi?",
+   "voiceover_en": "That Friday never existed. Why do you think?"
+  },
+  {
+   "bg": "sea",
+   "time": "day",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-l\"><g transform=\"translate(640 1250)\"><rect x=\"-210\" y=\"-150\" width=\"110\" height=\"80\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-95\" y=\"-150\" width=\"110\" height=\"80\" fill=\"#2ec4b6\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"20\" y=\"-150\" width=\"110\" height=\"80\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-150\" y=\"-230\" width=\"110\" height=\"80\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-35\" y=\"-230\" width=\"110\" height=\"80\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-260 -70 H260 L200 40 H-220Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"150\" y=\"-190\" width=\"70\" height=\"120\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"pop\"><rect x=\"860\" y=\"1440\" width=\"110\" height=\"80\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g data-char=\"man\" data-x=\"190\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#3a86ff\"></g></svg>",
+   "voiceover": "Pentru comerț! Australia și Noua Zeelandă erau aproape cu o zi înainte. Samoa pierdea două zile de lucru pe săptămână.",
+   "voiceover_en": "For trade! Australia and New Zealand were almost a day ahead. Samoa was losing two working days a week."
+  },
+  {
+   "bg": "map",
+   "time": "day",
+   "camera": "static",
+   "big": "**24** de ore",
+   "map": {
+    "view": [
+     -173.0,
+     -15.6,
+     -169.6,
+     -12.6
+    ],
+    "rivers": false,
+    "routes": [
+     {
+      "points": [
+       [
+        -171.12,
+        -12.7
+       ],
+       [
+        -171.12,
+        -15.5
+       ]
+      ],
+      "icon": "none",
+      "color": "#ff6b6b",
+      "dashed": true,
+      "start": 0.3,
+      "time": 1.6
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       -171.76,
+       -13.83
+      ],
+      "label": "Samoa",
+      "side": "top",
+      "start": 0.5
+     },
+     {
+      "at": [
+       -170.7,
+       -14.28
+      ],
+      "label": "Samoa Americană",
+      "side": "bottom",
+      "start": 1.6
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g data-char=\"boy\" data-x=\"170\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Dar vecinii din Samoa Americană n-au schimbat nimic. Acum între ei e o zi întreagă!",
+   "voiceover_en": "But their neighbours in American Samoa changed nothing. Now there's a whole day between them!"
+  },
+  {
+   "bg": "map",
+   "time": "night",
+   "camera": "zoom-out",
+   "map": {
+    "view": [
+     -176,
+     -18,
+     -167,
+     -10
+    ],
+    "rivers": false,
+    "glow": [
+     {
+      "at": [
+       -172.1,
+       -13.75
+      ],
+      "r_km": 80
+     }
+    ],
+    "pins": [
+     {
+      "at": [
+       -171.76,
+       -13.83
+      ],
+      "label": "Samoa",
+      "side": "top",
+      "start": 0.4
+     }
+    ]
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(860 640)\"><path d=\"M0 0 L0 -90\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L64 -64\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L90 0\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L64 64\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L0 90\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L-64 64\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L-90 0\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M0 0 L-64 -64\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle r=\"22\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"girl\" data-x=\"170\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#ff6b6b\"></g><g data-char=\"boy\" data-x=\"910\" data-y=\"1780\" data-s=\"0.58\" data-pose=\"wave\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Iar Samoa intră în Anul Nou cu unsprezece ore înaintea noastră. Tu ai sări peste o zi?",
+   "voiceover_en": "And Samoa enters the New Year eleven hours before us. Would you skip a day?"
+  }
+ ],
+ "thumbnail": {
+  "text": "Ziua care n-a **existat**",
+  "text_en": "The day that never existed"
+ },
+ "caption": "Într-o țară, 30 decembrie 2011 n-a existat deloc 📅\nSamoa a trecut direct de joi, 29, la sâmbătă, 31, ca să fie în aceeași zi cu partenerii de comerț.\nTu ai sări peste o zi din an?",
+ "first_comment": "Știai că Samoa intră în Anul Nou cu unsprezece ore înaintea României? La ce oră o să fie miezul nopții acolo, ora noastră?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#anulnou",
+  "#revelion",
+  "#geografie",
+  "#samoa"
+ ],
+ "fact_check": [
+  {
+   "claim": "Samoa skipped Friday 30 December 2011: after Thursday 29 December 2011 it went straight to Saturday 31 December 2011 (it moved to the west of the International Date Line).",
+   "sources": [
+    "https://www.timeanddate.com/news/time/samoa-dateline.html",
+    "https://www.rnz.co.nz/international/pacific-news/201742/samoa-to-skip-a-day-tonight",
+    "https://www.irishtimes.com/news/samoa-sacrifices-24-hours-to-boost-trade-with-its-neighbours-1.16576",
+    "https://en.wikipedia.org/wiki/Time_in_Samoa"
+   ]
+  },
+  {
+   "claim": "The reason was trade/business with Australia and New Zealand, which were nearly a calendar day ahead; Samoa was 'losing out on two working days a week'.",
+   "sources": [
+    "https://www.timeanddate.com/news/time/samoa-dateline.html",
+    "https://www.irishtimes.com/news/samoa-sacrifices-24-hours-to-boost-trade-with-its-neighbours-1.16576",
+    "https://www.rnz.co.nz/international/pacific-news/201742/samoa-to-skip-a-day-tonight"
+   ]
+  },
+  {
+   "claim": "Neighbouring American Samoa did not change (stays UTC-11), so the two are a whole day / 24 hours apart.",
+   "sources": [
+    "https://www.timeanddate.com/news/time/samoa-dateline.html",
+    "https://www.irishtimes.com/news/samoa-sacrifices-24-hours-to-boost-trade-with-its-neighbours-1.16576",
+    "https://en.wikipedia.org/wiki/Time_in_Samoa"
+   ]
+  },
+  {
+   "claim": "Samoa now uses UTC+13 (no daylight saving since 2021) and is one of the first countries to celebrate the New Year; Romania is UTC+2 in winter, so Samoa reaches midnight 11 hours earlier (arithmetic).",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_Samoa",
+    "https://www.timeanddate.com/news/time/samoa-dateline.html",
+    "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line"
+   ]
+  },
+  {
+   "claim": "The skipped day was a Friday: Thursday 29 December 2011 was followed by Saturday 31 December 2011.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Time_in_Samoa",
+    "https://www.irishtimes.com/news/samoa-sacrifices-24-hours-to-boost-trade-with-its-neighbours-1.16576"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.timeanddate.com/news/time/samoa-dateline.html",
+  "https://www.rnz.co.nz/international/pacific-news/201742/samoa-to-skip-a-day-tonight",
+  "https://www.irishtimes.com/news/samoa-sacrifices-24-hours-to-boost-trade-with-its-neighbours-1.16576",
+  "https://en.wikipedia.org/wiki/Time_in_Samoa",
+  "https://www.nationalgeographic.com/culture/article/new-year-map-first-last-countries-international-date-line",
+  "https://www.euronews.ro/articole/kiribati-si-noua-zeelanda-primele-tari-care-au-intrat-in-anul-2026",
+  "https://www.digi24.ro/stiri/externe/mapamond/primele-tari-care-au-intrat-in-noul-an-cine-da-startul-petrecerilor-de-revelion-2026-pe-glob-3567189"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral timekeeping/geography fact from 2011, not news. No politicians are named or quoted on screen (the 'two working days' line is told as a plain fact), no elections, parties, disputes, wars or opinions on any government. Map shows coastlines only, no highlights or borders; pins name only Samoa and American Samoa (not disputed). The dashed line is the date line. Generic cartoon characters, no brands, logos, flags, religion, alcohol (fireworks shown only as an abstract burst on the map, no handling) or unsafe content."
+ }
+}
