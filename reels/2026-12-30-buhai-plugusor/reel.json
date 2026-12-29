@@ -1,0 +1,169 @@
+{
+ "title": "Buhaiul: instrumentul care mugește de Revelion",
+ "title_en": "The buhai: the instrument that bellows like a bull on New Year's Eve",
+ "summary_en": "On New Year's Eve, groups of children and young men in Romanian villages go from house to house with the Plugușor, a wish in verse about ploughing and making bread. One of the strangest sounds in the group comes from the buhai, a folk friction drum: a small barrel or tub with a stretched skin on top and a tuft of horsehair passing through the middle of the skin. It has no strings or keys; the player pulls along the horsehair with wet hands, the skin vibrates and makes a deep, strange sound that people compare to a bull bellowing. The surprise is that the name itself means bull: 'buhai' is an old, regional Romanian word for a bull. Some plugușor texts are very long: the one from Bisoca, in Buzău county, has about 200 verses and is said to be among the longest in the country.",
+ "pillar": "traditions",
+ "series": "TRADIȚII",
+ "publish_at": "2026-12-30T19:00:00+02:00",
+ "voice_style": "warm, playful Romanian storyteller on the evening before New Year's Eve, cozy village-winter mood, a little mysterious at the start, natural pace",
+ "explain_en": "Scene 1 (village at night, hook title 'The instrument that bellows'): a big decorated barrel with a horsehair tuft pops in, orange sound waves pulse out of it, and the boy (orange beanie) looks amazed: on New Year's Eve a bull can be heard in the villages, but there is no bull! Scene 2 (village by day): the barrel slides in and the boy presents it: it's the buhai, a little barrel with a stretched skin and a tuft of horsehair. Scene 3 (room, GHICEȘTE! quiz): the buhai wobbles while the boy thinks: no strings, no keys, how do you think it's played? A) You pull the hair, B) You hit it with a stick. Scene 4 (room at sunset): answer A turns green; a hand with water drops floats over the buhai, sound waves pulse on both sides, the boy is amazed: you pull the hair with wet hands, the skin vibrates and bellows like a bull. Scene 5 (plain sky, big text 'buhai = bull'): a cartoon bull's head pops in and the boy cheers: the surprise, buhai is an old word for bull! Scene 6 (village at night): a small decorated wooden plough slides in, two gold bells wobble and a whip draws itself, the boy walks with a waving girl: you hear it with the Plugușor, with whips and little bells. Scene 7 (snowy hills at night, big text '200 verses'): a long paper scroll grows up and the boy cheers: in Bisoca, Buzău county, one plugușor has about 200 verses! Have you ever gone with the Plugușor?",
+ "why_this_topic": "The reel goes out on 30 December at 19:00, the evening before Revelion, when children all over Romania are rehearsing the Plugușor for 31 December (Agerpres, ProTV and G4Media all run 'tradiții de Anul Nou' explainers this week). Revelion weather is forecast mild this year (ANM via Antena 3), so a village-tradition story fits better than a snow one. 'Which instrument sounds like a bull?' is a strong curiosity gap with a natural A/B guess (pull the hair vs. hit it) and a twist (the name itself means bull). It rotates back to the traditions pillar after several science-why/history reels and does not repeat the colinde (UNESCO) reel, which was about Christmas carols, not the New Year Plugușor or the buhai. Safe: folk custom only, no religion teaching, no politics, no brands, no real people, no alcohol.",
+ "scenes": [
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Instrumentul care **mugește**",
+   "voiceover": "În noaptea de Revelion, prin sate se aude un taur. Dar nu e niciun taur!",
+   "voiceover_en": "On New Year's Eve, a bull can be heard in the villages. But there is no bull!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(400 1060) scale(1.45)\"><path d=\"M-130 0 L-110 260 Q0 290 110 260 L130 0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70 18 L-60 272 M0 24 L0 278 M70 18 L60 272\" stroke=\"#0b1d3a\" stroke-width=\"5\" fill=\"none\"/><path d=\"M-124 80 Q0 112 124 80\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-116 200 Q0 232 116 200\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-130 120 Q0 155 130 120 L127 160 Q0 195 -127 160 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"130\" ry=\"34\" fill=\"#f3e3c3\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 0 Q-20 -80 -6 -160 M6 0 Q18 -90 10 -170 M-6 0 Q-40 -70 -30 -140 M8 0 Q40 -60 34 -140\" stroke=\"#3b2414\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(620 1150) scale(1 1)\"><path d=\"M0 -40 Q30 0 0 40 M40 -75 Q90 0 40 75 M80 -110 Q150 0 80 110\" stroke=\"#fb5601\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"870\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "village",
+   "time": "day",
+   "camera": "pan-right",
+   "voiceover": "E buhaiul: un butoiaș cu o piele întinsă și un smoc de păr de cal.",
+   "voiceover_en": "It's the buhai: a little barrel with a stretched skin and a tuft of horsehair.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g transform=\"translate(380 1150) scale(1.2)\"><path d=\"M-130 0 L-110 260 Q0 290 110 260 L130 0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70 18 L-60 272 M0 24 L0 278 M70 18 L60 272\" stroke=\"#0b1d3a\" stroke-width=\"5\" fill=\"none\"/><path d=\"M-124 80 Q0 112 124 80\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-116 200 Q0 232 116 200\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-130 120 Q0 155 130 120 L127 160 Q0 195 -127 160 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"130\" ry=\"34\" fill=\"#f3e3c3\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 0 Q-20 -80 -6 -160 M6 0 Q18 -90 10 -170 M-6 0 Q-40 -70 -30 -140 M8 0 Q40 -60 34 -140\" stroke=\"#3b2414\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "voiceover": "N-are corzi, n-are clape. Cum crezi că se cântă?",
+   "voiceover_en": "It has no strings and no keys. How do you think it's played?",
+   "quiz": {
+    "options": [
+     "Tragi de păr",
+     "Bați cu bățul"
+    ],
+    "options_en": [
+     "You pull the hair",
+     "You hit it with a stick"
+    ],
+    "answer": 0
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"wobble\"><g transform=\"translate(330 1150) scale(1.1)\"><path d=\"M-130 0 L-110 260 Q0 290 110 260 L130 0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70 18 L-60 272 M0 24 L0 278 M70 18 L60 272\" stroke=\"#0b1d3a\" stroke-width=\"5\" fill=\"none\"/><path d=\"M-124 80 Q0 112 124 80\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-116 200 Q0 232 116 200\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-130 120 Q0 155 130 120 L127 160 Q0 195 -127 160 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"130\" ry=\"34\" fill=\"#f3e3c3\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 0 Q-20 -80 -6 -160 M6 0 Q18 -90 10 -170 M-6 0 Q-40 -70 -30 -140 M8 0 Q40 -60 34 -140\" stroke=\"#3b2414\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "voiceover": "Tragi de păr cu mâinile ude! Pielea vibrează și mugește ca un taur.",
+   "voiceover_en": "You pull the hair with wet hands! The skin vibrates and bellows like a bull.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(440 1180) scale(1.1)\"><path d=\"M-130 0 L-110 260 Q0 290 110 260 L130 0 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-70 18 L-60 272 M0 24 L0 278 M70 18 L60 272\" stroke=\"#0b1d3a\" stroke-width=\"5\" fill=\"none\"/><path d=\"M-124 80 Q0 112 124 80\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-116 200 Q0 232 116 200\" stroke=\"#0b1d3a\" stroke-width=\"14\" fill=\"none\"/><path d=\"M-130 120 Q0 155 130 120 L127 160 Q0 195 -127 160 Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"130\" ry=\"34\" fill=\"#f3e3c3\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 0 Q-20 -80 -6 -160 M6 0 Q18 -90 10 -170 M-6 0 Q-40 -70 -30 -140 M8 0 Q40 -60 34 -140\" stroke=\"#3b2414\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/></g><g class=\"pulse\"><g transform=\"translate(620 1240) scale(1 1)\"><path d=\"M0 -40 Q30 0 0 40 M40 -75 Q90 0 40 75 M80 -110 Q150 0 80 110\" stroke=\"#fb5601\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(260 1240) scale(-1 1)\"><path d=\"M0 -40 Q30 0 0 40 M40 -75 Q90 0 40 75 M80 -110 Q150 0 80 110\" stroke=\"#fb5601\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(440 920)\"><ellipse cx=\"0\" cy=\"0\" rx=\"46\" ry=\"34\" fill=\"#e8b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-20 -60 L-20 -40 M0 -66 L0 -46 M20 -60 L20 -40\" stroke=\"#3a86ff\" stroke-width=\"8\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-out",
+   "big": "buhai = **taur**",
+   "voiceover": "Și surpriza? Buhai e un nume vechi pentru taur!",
+   "voiceover_en": "And the surprise? Buhai is an old word for bull!",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(470 1060)\"><path d=\"M-120 -60 Q-230 -90 -250 -190 Q-190 -110 -110 -110 Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M120 -60 Q230 -90 250 -190 Q190 -110 110 -110 Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"-175\" cy=\"-40\" rx=\"60\" ry=\"30\" fill=\"#7a4e33\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"175\" cy=\"-40\" rx=\"60\" ry=\"30\" fill=\"#7a4e33\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-130 -110 Q0 -170 130 -110 Q150 60 90 170 Q0 210 -90 170 Q-150 60 -130 -110 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"140\" rx=\"105\" ry=\"70\" fill=\"#f4a6a6\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><ellipse cx=\"-38\" cy=\"145\" rx=\"14\" ry=\"20\" fill=\"#0b1d3a\"/><ellipse cx=\"38\" cy=\"145\" rx=\"14\" ry=\"20\" fill=\"#0b1d3a\"/><circle cx=\"-60\" cy=\"-20\" r=\"20\" fill=\"#0b1d3a\"/><circle cx=\"60\" cy=\"-20\" r=\"20\" fill=\"#0b1d3a\"/><circle cx=\"-54\" cy=\"-26\" r=\"6\" fill=\"#ffffff\"/><circle cx=\"66\" cy=\"-26\" r=\"6\" fill=\"#ffffff\"/></g></g><g data-char=\"boy\" data-x=\"850\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "pan-left",
+   "voiceover": "Îl auzi la Plugușor, alături de bici și clopoței.",
+   "voiceover_en": "You hear it with the Plugușor, together with whips and little bells.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-r\"><g transform=\"translate(560 1330) scale(1.5)\"><path d=\"M-190 40 L120 40 L170 -10 L120 -30 L-150 -30 Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-120 -30 L-200 -230 M-60 -30 L-140 -230\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M-120 -30 L-200 -230 M-60 -30 L-140 -230\" stroke=\"#9b6845\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-200 -230 L-140 -230\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M-200 -230 L-140 -230\" stroke=\"#9b6845\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M-170 -230 Q-160 -300 -120 -330 Q-150 -260 -170 -230 Z\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-200 -200 Q-230 -130 -210 -80 M-190 -200 Q-170 -130 -195 -90\" stroke=\"#ff6b6b\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"-100\" cy=\"60\" r=\"34\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"80\" cy=\"60\" r=\"34\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g class=\"wobble\"><g transform=\"translate(730 1060)\"><path d=\"M-40 40 Q-40 -40 0 -45 Q40 -40 40 40 Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"48\" r=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -45 L0 -70\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g class=\"wobble\"><g transform=\"translate(830 1020)\"><path d=\"M-40 40 Q-40 -40 0 -45 Q40 -40 40 40 Z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"0\" cy=\"48\" r=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M0 -45 L0 -70\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><path class=\"draw\" d=\"M270 990 Q200 820 90 880 Q40 920 70 980\" stroke=\"#0b1d3a\" stroke-width=\"9\" fill=\"none\" stroke-linecap=\"round\"/><g data-char=\"boy\" data-x=\"910\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"walk\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"150\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"wave\" data-shirt=\"#ff6b6b\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**200** de versuri",
+   "voiceover": "La Bisoca, în Buzău, un plugușor are vreo două sute de versuri! Tu ai mers cu Plugușorul?",
+   "voiceover_en": "In Bisoca, in Buzău county, one plugușor has about two hundred verses! Have you ever gone caroling with the Plugușor?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"grow\"><g transform=\"translate(470 760)\"><rect x=\"-140\" y=\"0\" width=\"280\" height=\"720\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><path d=\"M-100 60 L100 60\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 130 L70 130\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 200 L40 200\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 270 L100 270\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 340 L70 340\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 410 L40 410\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 480 L100 480\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 550 L70 550\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 620 L40 620\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M-100 690 L100 690\" stroke=\"#9b6845\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g class=\"pop\"><g transform=\"translate(470 760)\"><rect x=\"-170\" y=\"-34\" width=\"340\" height=\"56\" rx=\"28\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/></g></g><g data-char=\"boy\" data-x=\"850\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"cheer\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "Instrumentul care **mugește**"
+ },
+ "caption": "Are piele, păr de cal și sună ca un taur 🐂 E buhaiul, vedeta Plugușorului de Revelion.\nTu ai auzit vreodată un buhai pe viu?",
+ "first_comment": "Ce urare știi pe de rost din Plugușor? Scrie primul vers!",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#plugusorul",
+  "#traditii",
+  "#revelion",
+  "#anulnou"
+ ],
+ "fact_check": [
+  {
+   "claim": "The buhai is a folk friction drum: a barrel/tub with a skin stretched over one end and a tuft of horsehair attached through the middle of the skin.",
+   "sources": [
+    "https://www.horniman.ac.uk/object/M90-1983/",
+    "https://www.g4media.ro/traditii-de-anul-nou-plugusorul-mersul-cu-buhaiul-jocul-caprei-si-jocul-ursului-umblatul-cu-sorcova-care-sunt-obiceiurile-de-revelion-in-lume.html",
+    "https://stirileprotv.ro/divers/obiceiuri-traditii-si-superstitii-de-anul-nou-cum-este-marcata-la-romani-ultima-zi-din-an.html",
+    "https://en.wikipedia.org/wiki/Buhay"
+   ]
+  },
+  {
+   "claim": "It is played by pulling along the horsehair with wet/moistened hands; it has no strings or keys.",
+   "sources": [
+    "https://www.horniman.ac.uk/object/M90-1983/",
+    "https://en.wikipedia.org/wiki/Buhay"
+   ]
+  },
+  {
+   "claim": "Its deep sound is compared to the bellowing of a bull.",
+   "sources": [
+    "https://www.horniman.ac.uk/object/M90-1983/",
+    "https://www.g4media.ro/traditii-de-anul-nou-plugusorul-mersul-cu-buhaiul-jocul-caprei-si-jocul-ursului-umblatul-cu-sorcova-care-sunt-obiceiurile-de-revelion-in-lume.html",
+    "https://stirileprotv.ro/divers/obiceiuri-traditii-si-superstitii-de-anul-nou-cum-este-marcata-la-romani-ultima-zi-din-an.html"
+   ]
+  },
+  {
+   "claim": "The word 'buhai' means bull (old/regional Romanian word).",
+   "sources": [
+    "https://www.horniman.ac.uk/object/M90-1983/",
+    "https://fpet.shef.ac.uk/rom/buhai"
+   ]
+  },
+  {
+   "claim": "The buhai is played at New Year, together with the Plugușor; groups carry whips and bells.",
+   "sources": [
+    "https://www.horniman.ac.uk/object/M90-1983/",
+    "https://www.euronews.ro/articole/cel-mai-lung-plugusor-din-tara-are-200-de-versuri-se-recita-in-30-de-minute-si-a",
+    "https://stirileprotv.ro/divers/obiceiuri-traditii-si-superstitii-de-anul-nou-cum-este-marcata-la-romani-ultima-zi-din-an.html",
+    "https://rootsofrhythm.net/buhai/"
+   ]
+  },
+  {
+   "claim": "The Plugușor is performed on 31 December (children by day, young men in the evening) and its text is about farm work / making bread.",
+   "sources": [
+    "https://agerpres.ro/documentare/2023/12/27/documentar-traditii-de-anul-nou--1225776",
+    "https://www.euronews.ro/articole/cel-mai-lung-plugusor-din-tara-are-200-de-versuri-se-recita-in-30-de-minute-si-a",
+    "https://stirileprotv.ro/divers/obiceiuri-traditii-si-superstitii-de-anul-nou-cum-este-marcata-la-romani-ultima-zi-din-an.html"
+   ]
+  },
+  {
+   "claim": "The plugușor from Bisoca, Buzău county, has about 200 verses (said to be probably the longest in Romania).",
+   "sources": [
+    "https://www.euronews.ro/articole/cel-mai-lung-plugusor-din-tara-are-200-de-versuri-se-recita-in-30-de-minute-si-a",
+    "https://www.antena3.ro/actualitate/inedit/cel-mai-lung-plugusor-200-versuri-hartie-12-metri-695597.html"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.horniman.ac.uk/object/M90-1983/",
+  "https://en.wikipedia.org/wiki/Buhay",
+  "https://www.g4media.ro/traditii-de-anul-nou-plugusorul-mersul-cu-buhaiul-jocul-caprei-si-jocul-ursului-umblatul-cu-sorcova-care-sunt-obiceiurile-de-revelion-in-lume.html",
+  "https://stirileprotv.ro/divers/obiceiuri-traditii-si-superstitii-de-anul-nou-cum-este-marcata-la-romani-ultima-zi-din-an.html",
+  "https://agerpres.ro/documentare/2023/12/27/documentar-traditii-de-anul-nou--1225776",
+  "https://www.euronews.ro/articole/cel-mai-lung-plugusor-din-tara-are-200-de-versuri-se-recita-in-30-de-minute-si-a",
+  "https://www.antena3.ro/actualitate/inedit/cel-mai-lung-plugusor-200-versuri-hartie-12-metri-695597.html",
+  "https://fpet.shef.ac.uk/rom/buhai",
+  "https://rootsofrhythm.net/buhai/"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral folk tradition (Plugușor, buhai) told as custom, no religious teaching or comparison; no politics, no ethnic or regional stereotypes (Bisoca mentioned only as the place of a long text, positively); no brands, logos or real people (generic cartoon characters); no alcohol or fireworks shown; the whip is only drawn as a prop, no unsafe action; no flag or national symbols. The 'longest' claim is hedged ('vreo două sute', no 'cel mai lung')."
+ }
+}
