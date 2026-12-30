@@ -1,0 +1,164 @@
+{
+ "title": "Ce înseamnă, de fapt, „Revelion”?",
+ "title_en": "What does \"Revelion\" actually mean?",
+ "summary_en": "Romanians call New Year's Eve \"Revelion\", but the word is not Romanian: it was borrowed from the French \"réveillon\". The French word comes from the verb \"réveiller\", which means to wake up or rouse, because the réveillon was a festive meal eaten late at night while everyone stayed awake. The surprise is that in France there are two réveillons: one on Christmas Eve and one on New Year's Eve. The word reached Romanian in the 19th century and here it came to mean the New Year's Eve celebration. So when we stay up until midnight on 31 December, we are doing exactly what the name says.",
+ "pillar": "traditions",
+ "series": "TRADIȚII",
+ "publish_at": "2026-12-31T19:00:00+02:00",
+ "voice_style": "warm, playful Romanian storyteller on New Year's Eve: curious and a little mysterious on the hook, clear on the French word, teasing pause before the quiz, bright 'aha' on the reveal, amused on the two-réveillons surprise, festive and friendly on the final question, natural pace, not over-excited",
+ "explain_en": "Scene 1 (room at night, slow zoom-in): a big wall clock with both hands almost on twelve pulses; the boy looks amazed. Hook title: 'What does Revelion actually mean?' Voice: we say it every year, but what does 'Revelion' really mean? Scene 2 (plain sky): an open dictionary slides up and an orange arrow draws itself as the boy presents: the word comes from French, from 'réveillon'. Scene 3 (GHICEȘTE! quiz, room by day): a red alarm clock shakes on a small table, the boy thinks: it hides a verb, what does 'réveiller' mean? A) to party B) to wake up, with the countdown ring. Scene 4 (room at night, zoom-out): answer B turns green; a table with two plates slides up, a clock pulses, the boy cheers and the girl is amazed: to wake up! The réveillon was the meal eaten late at night, when everyone stayed awake. Scene 5 (sunset sky, big text '2 revelioane'): two calendar pages pop in, one with a little fir tree (Christmas), one with fireworks (New Year); the boy presents: surprise, the French have two réveillons, on Christmas night and on 31 December. Scene 6 (Romanian village at night, big text '19th century'): an old open book floats, the boy points: it reached Romanian in the 19th century and came to mean the night between the years. Scene 7 (city at night, pan up): fireworks pop over a clock at midnight, the boy cheers and the girl waves: tonight, when you stay up until midnight, you're doing exactly what the name says. Will you make it?",
+ "why_this_topic": "It publishes at 19:00 on 31 December, a few hours before Revelion, when every Romanian is saying the word (Revelion traditions are all over ProTV, Digi24 and HotNews this week, and HotNews/Newsweek run 'what does Revelion mean' explainers every year, which shows people search it). The hook is an everyday word nobody thinks about, with a perfect quiz (most guess 'to party', the answer is 'to wake up') and a fun twist (the French have two réveillons). It is not a repeat: the 28 Dec reel was about the month name December, the 30 Dec reel about the buhai instrument. Fully safe: word origins and neutral tradition, no politics, no religion teaching, no news, no alcohol.",
+ "scenes": [
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Ce înseamnă, de fapt, **Revelion**?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><circle cx=\"400\" cy=\"820\" r=\"190\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"400\" cy=\"668\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"552\" cy=\"820\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"400\" cy=\"972\" r=\"10\" fill=\"#0b1d3a\"/><circle cx=\"248\" cy=\"820\" r=\"10\" fill=\"#0b1d3a\"/><line x1=\"400\" y1=\"820\" x2=\"400\" y2=\"716\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"400\" y1=\"820\" x2=\"410\" y2=\"668\" stroke=\"#fb5601\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"400\" cy=\"820\" r=\"15\" fill=\"#0b1d3a\"/></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.9\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Îl spunem în fiecare an. Dar ce înseamnă, de fapt, „Revelion”?",
+   "voiceover_en": "We say it every year. But what does \"Revelion\" actually mean?"
+  },
+  {
+   "bg": "plain",
+   "time": "day",
+   "camera": "zoom-in",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><path d=\"M140 720 Q270.0 690 400.0 720 L400.0 1100 Q270.0 1070 140 1100 Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M660 720 Q530.0 690 400.0 720 L400.0 1100 Q530.0 1070 660 1100 Z\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><line x1=\"170\" y1=\"760\" x2=\"370.0\" y2=\"760\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"430.0\" y1=\"760\" x2=\"630\" y2=\"760\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"805\" x2=\"370.0\" y2=\"805\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"430.0\" y1=\"805\" x2=\"630\" y2=\"805\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"850\" x2=\"370.0\" y2=\"850\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"430.0\" y1=\"850\" x2=\"630\" y2=\"850\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"895\" x2=\"370.0\" y2=\"895\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"430.0\" y1=\"895\" x2=\"630\" y2=\"895\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"940\" x2=\"370.0\" y2=\"940\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"430.0\" y1=\"940\" x2=\"630\" y2=\"940\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"985\" x2=\"370.0\" y2=\"985\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"430.0\" y1=\"985\" x2=\"630\" y2=\"985\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"170\" y1=\"1030\" x2=\"370.0\" y2=\"1030\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"430.0\" y1=\"1030\" x2=\"630\" y2=\"1030\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/></g><g class=\"draw\"><path d=\"M700 820 Q800 700 900 820\" fill=\"none\" stroke=\"#fb5601\" stroke-width=\"14\" stroke-linecap=\"round\"/></g><g class=\"pop\"><polygon points=\"900,820 860,800 885,770\" fill=\"#fb5601\" stroke=\"#fb5601\" stroke-width=\"10\" stroke-linejoin=\"round\"/></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"present\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Cuvântul vine din franceză, de la „réveillon”.",
+   "voiceover_en": "The word comes from French, from \"réveillon\"."
+  },
+  {
+   "bg": "room",
+   "time": "day",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "a petrece",
+     "a se trezi"
+    ],
+    "options_en": [
+     "to party",
+     "to wake up"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"1180\" width=\"320\" height=\"220\" rx=\"16\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g class=\"shake\"><circle cx=\"280\" cy=\"1060\" r=\"105\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"280\" cy=\"1060\" r=\"78\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"280\" cy=\"998\" r=\"4\" fill=\"#0b1d3a\"/><circle cx=\"342\" cy=\"1060\" r=\"4\" fill=\"#0b1d3a\"/><circle cx=\"280\" cy=\"1122\" r=\"4\" fill=\"#0b1d3a\"/><circle cx=\"218\" cy=\"1060\" r=\"4\" fill=\"#0b1d3a\"/><line x1=\"280\" y1=\"1060\" x2=\"307\" y2=\"1025\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"1060\" x2=\"280\" y2=\"1002\" stroke=\"#fb5601\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"280\" cy=\"1060\" r=\"6\" fill=\"#0b1d3a\"/><circle cx=\"200\" cy=\"955\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"360\" cy=\"955\" r=\"30\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g><g data-char=\"boy\" data-x=\"780\" data-y=\"1760\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Și ascunde un verb. Ce crezi că înseamnă „réveiller”?",
+   "voiceover_en": "And it hides a verb. What do you think \"réveiller\" means?"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-out",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"slide-u\"><rect x=\"100\" y=\"1220\" width=\"880\" height=\"60\" rx=\"14\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"150\" y=\"1280\" width=\"40\" height=\"160\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"890\" y=\"1280\" width=\"40\" height=\"160\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"380\" cy=\"1205\" rx=\"70\" ry=\"24\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"380\" cy=\"1199\" rx=\"34\" ry=\"12\" fill=\"#f2b632\"/><ellipse cx=\"700\" cy=\"1205\" rx=\"70\" ry=\"24\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"700\" cy=\"1199\" rx=\"34\" ry=\"12\" fill=\"#f2b632\"/></g><g class=\"pulse\"><circle cx=\"200\" cy=\"900\" r=\"95\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"200\" cy=\"824\" r=\"5\" fill=\"#0b1d3a\"/><circle cx=\"276\" cy=\"900\" r=\"5\" fill=\"#0b1d3a\"/><circle cx=\"200\" cy=\"976\" r=\"5\" fill=\"#0b1d3a\"/><circle cx=\"124\" cy=\"900\" r=\"5\" fill=\"#0b1d3a\"/><line x1=\"200\" y1=\"900\" x2=\"205\" y2=\"848\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"900\" x2=\"200\" y2=\"824\" stroke=\"#fb5601\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"200\" cy=\"900\" r=\"8\" fill=\"#0b1d3a\"/></g><g data-char=\"boy\" data-x=\"380\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"730\" data-y=\"1760\" data-s=\"0.78\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "A se trezi! Réveillon era masa luată noaptea târziu, când toți stăteau treji.",
+   "voiceover_en": "To wake up! Réveillon was the meal eaten late at night, when everyone stayed awake."
+  },
+  {
+   "bg": "plain",
+   "time": "sunset",
+   "camera": "zoom-in",
+   "big": "**2** revelioane",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><rect x=\"120\" y=\"720\" width=\"300\" height=\"340\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"120\" y=\"720\" width=\"300\" height=\"80\" rx=\"22\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"210\" cy=\"720\" r=\"13\" fill=\"#0b1d3a\"/><circle cx=\"330\" cy=\"720\" r=\"13\" fill=\"#0b1d3a\"/><polygon points=\"270,830 180,1010 360,1010\" fill=\"#6bd16b\" stroke=\"#0b1d3a\" stroke-width=\"7\" stroke-linejoin=\"round\"/><rect x=\"252\" y=\"1008\" width=\"36\" height=\"34\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><polygon points=\"270,799 277,816 295,817 281,829 285,846 270,837 255,846 259,829 245,817 263,816\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linejoin=\"round\"/></g><g class=\"pop\"><rect x=\"560\" y=\"720\" width=\"300\" height=\"340\" rx=\"22\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"560\" y=\"720\" width=\"300\" height=\"80\" rx=\"22\" fill=\"#fb5601\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"650\" cy=\"720\" r=\"13\" fill=\"#0b1d3a\"/><circle cx=\"770\" cy=\"720\" r=\"13\" fill=\"#0b1d3a\"/><line x1=\"743\" y1=\"920\" x2=\"820\" y2=\"920\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"733\" y1=\"943\" x2=\"788\" y2=\"998\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"710\" y1=\"953\" x2=\"710\" y2=\"1030\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"687\" y1=\"943\" x2=\"632\" y2=\"998\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"677\" y1=\"920\" x2=\"600\" y2=\"920\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"687\" y1=\"897\" x2=\"632\" y2=\"842\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"710\" y1=\"887\" x2=\"710\" y2=\"810\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"733\" y1=\"897\" x2=\"788\" y2=\"842\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"710\" cy=\"920\" r=\"20\" fill=\"#f2b632\"/><line x1=\"665\" y1=\"990\" x2=\"700\" y2=\"990\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"661\" y1=\"1001\" x2=\"685\" y2=\"1025\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"650\" y1=\"1005\" x2=\"650\" y2=\"1040\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"639\" y1=\"1001\" x2=\"615\" y2=\"1025\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"635\" y1=\"990\" x2=\"600\" y2=\"990\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"639\" y1=\"979\" x2=\"615\" y2=\"955\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"650\" y1=\"975\" x2=\"650\" y2=\"940\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"661\" y1=\"979\" x2=\"685\" y2=\"955\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"650\" cy=\"990\" r=\"9\" fill=\"#ff6b6b\"/><line x1=\"804\" y1=\"990\" x2=\"835\" y2=\"990\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"800\" y1=\"1000\" x2=\"822\" y2=\"1022\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"790\" y1=\"1004\" x2=\"790\" y2=\"1035\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"780\" y1=\"1000\" x2=\"758\" y2=\"1022\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"776\" y1=\"990\" x2=\"745\" y2=\"990\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"780\" y1=\"980\" x2=\"758\" y2=\"958\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"790\" y1=\"976\" x2=\"790\" y2=\"945\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"800\" y1=\"980\" x2=\"822\" y2=\"958\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"790\" cy=\"990\" r=\"8\" fill=\"#3a86ff\"/></g><g data-char=\"boy\" data-x=\"540\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "Și surpriza? Francezii au două revelioane: în noaptea de Crăciun și pe treizeci și unu decembrie.",
+   "voiceover_en": "And the surprise? The French have two réveillons: on Christmas night and on the thirty-first of December."
+  },
+  {
+   "bg": "village",
+   "time": "night",
+   "camera": "pan-right",
+   "big": "secolul **XIX**",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"float\"><g transform=\"translate(-60 40)\"><path d=\"M260 760 Q375.0 730 490.0 760 L490.0 1060 Q375.0 1030 260 1060 Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M720 760 Q605.0 730 490.0 760 L490.0 1060 Q605.0 1030 720 1060 Z\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><line x1=\"290\" y1=\"800\" x2=\"460.0\" y2=\"800\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"520.0\" y1=\"800\" x2=\"690\" y2=\"800\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"845\" x2=\"460.0\" y2=\"845\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"520.0\" y1=\"845\" x2=\"690\" y2=\"845\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"890\" x2=\"460.0\" y2=\"890\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"520.0\" y1=\"890\" x2=\"690\" y2=\"890\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"935\" x2=\"460.0\" y2=\"935\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"520.0\" y1=\"935\" x2=\"690\" y2=\"935\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"290\" y1=\"980\" x2=\"460.0\" y2=\"980\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"520.0\" y1=\"980\" x2=\"690\" y2=\"980\" stroke=\"#9fd3f2\" stroke-width=\"10\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\"></g></svg>",
+   "voiceover": "La noi a ajuns în secolul al nouăsprezecelea și a devenit noaptea dintre ani.",
+   "voiceover_en": "It reached us in the nineteenth century and came to mean the night between the years."
+  },
+  {
+   "bg": "city",
+   "time": "night",
+   "camera": "pan-up",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><line x1=\"299\" y1=\"640\" x2=\"390\" y2=\"640\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"288\" y1=\"668\" x2=\"352\" y2=\"732\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"260\" y1=\"679\" x2=\"260\" y2=\"770\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"668\" x2=\"168\" y2=\"732\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"221\" y1=\"640\" x2=\"130\" y2=\"640\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"232\" y1=\"612\" x2=\"168\" y2=\"548\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"260\" y1=\"601\" x2=\"260\" y2=\"510\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"288\" y1=\"612\" x2=\"352\" y2=\"548\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"640\" r=\"23\" fill=\"#f2b632\"/></g><g class=\"pop\"><line x1=\"853\" y1=\"580\" x2=\"930\" y2=\"580\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"843\" y1=\"603\" x2=\"898\" y2=\"658\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"820\" y1=\"613\" x2=\"820\" y2=\"690\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"797\" y1=\"603\" x2=\"742\" y2=\"658\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"787\" y1=\"580\" x2=\"710\" y2=\"580\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"797\" y1=\"557\" x2=\"742\" y2=\"502\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"820\" y1=\"547\" x2=\"820\" y2=\"470\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"843\" y1=\"557\" x2=\"898\" y2=\"502\" stroke=\"#ff6b6b\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"820\" cy=\"580\" r=\"20\" fill=\"#ff6b6b\"/></g><g class=\"pop\"><line x1=\"587\" y1=\"780\" x2=\"650\" y2=\"780\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"579\" y1=\"799\" x2=\"624\" y2=\"844\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"560\" y1=\"807\" x2=\"560\" y2=\"870\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"541\" y1=\"799\" x2=\"496\" y2=\"844\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"533\" y1=\"780\" x2=\"470\" y2=\"780\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"541\" y1=\"761\" x2=\"496\" y2=\"716\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"560\" y1=\"753\" x2=\"560\" y2=\"690\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"579\" y1=\"761\" x2=\"624\" y2=\"716\" stroke=\"#3a86ff\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"560\" cy=\"780\" r=\"16\" fill=\"#3a86ff\"/></g><g class=\"pulse\"><circle cx=\"540\" cy=\"1040\" r=\"110\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"540\" cy=\"952\" r=\"6\" fill=\"#0b1d3a\"/><circle cx=\"628\" cy=\"1040\" r=\"6\" fill=\"#0b1d3a\"/><circle cx=\"540\" cy=\"1128\" r=\"6\" fill=\"#0b1d3a\"/><circle cx=\"452\" cy=\"1040\" r=\"6\" fill=\"#0b1d3a\"/><line x1=\"540\" y1=\"1040\" x2=\"540\" y2=\"980\" stroke=\"#0b1d3a\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"540\" y1=\"1040\" x2=\"540\" y2=\"952\" stroke=\"#fb5601\" stroke-width=\"9\" stroke-linecap=\"round\"/><circle cx=\"540\" cy=\"1040\" r=\"9\" fill=\"#0b1d3a\"/></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"cheer\" data-talk=\"1\" data-shirt=\"#2ec4b6\"></g><g data-char=\"girl\" data-x=\"760\" data-y=\"1760\" data-s=\"0.8\" data-pose=\"wave\" data-flip=\"1\" data-shirt=\"#ff6b6b\"></g></svg>",
+   "voiceover": "Deci la noapte, când stai treaz până la miezul nopții, faci exact ce spune numele. Tu reziști?",
+   "voiceover_en": "So tonight, when you stay awake until midnight, you're doing exactly what the name says. Will you make it?"
+  }
+ ],
+ "thumbnail": {
+  "text": "„Revelion” înseamnă **trezire**?",
+  "text_en": "\"Revelion\" means waking up?"
+ },
+ "caption": "„Revelion” vine din franceză, de la „réveillon”, adică masa din noaptea în care toți stau treji! 🎉\nIar francezii au două: de Crăciun și de Anul Nou.\nTu până la ce oră rămâi treaz la noapte?",
+ "first_comment": "La mulți ani! Ce alt cuvânt de sărbători crezi că are o poveste ascunsă?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#revelion",
+  "#anulnou",
+  "#cuvinte",
+  "#traditii"
+ ],
+ "fact_check": [
+  {
+   "claim": "The Romanian word 'revelion' is borrowed from French 'réveillon'.",
+   "sources": [
+    "https://hotnews.ro/?p=89355",
+    "https://newsweek.ro/timp-liber/care-este-originea-petrecerii-de-revelion-cand-a-aparut-in-romania",
+    "https://en.wiktionary.com/wiki/revelion"
+   ]
+  },
+  {
+   "claim": "French 'réveillon' is derived from the verb 'réveiller' (to wake up / to rouse).",
+   "sources": [
+    "https://dictionnaire-academie.fr/article/A9R2362",
+    "https://www.merriam-webster.com/dictionary/r%C3%A9veillon",
+    "https://newsweek.ro/timp-liber/care-este-originea-petrecerii-de-revelion-cand-a-aparut-in-romania"
+   ]
+  },
+  {
+   "claim": "A réveillon is a festive meal eaten late at night (while people stay awake).",
+   "sources": [
+    "https://dictionnaire-academie.fr/article/A9R2362",
+    "https://newsweek.ro/timp-liber/care-este-originea-petrecerii-de-revelion-cand-a-aparut-in-romania",
+    "https://en.wikipedia.org/wiki/R%C3%A9veillon"
+   ]
+  },
+  {
+   "claim": "In France the word is used both for Christmas Eve (24 Dec) and New Year's Eve (31 Dec).",
+   "sources": [
+    "https://dictionnaire-academie.fr/article/A9R2362",
+    "https://en.wikipedia.org/wiki/R%C3%A9veillon",
+    "https://hotnews.ro/?p=89355",
+    "https://www.connexionfrance.com/news/why-is-new-years-eve-known-as-reveillon-de-la-saint-sylvestre-in-france/433448"
+   ]
+  },
+  {
+   "claim": "The word entered Romanian in the 19th century (it appears in Stamati's 1851 dictionary of neologisms; first Revelion parties late 19th / early 20th century).",
+   "sources": [
+    "https://newsweek.ro/timp-liber/care-este-originea-petrecerii-de-revelion-cand-a-aparut-in-romania",
+    "https://www.fanatik.ro/ce-inseamna-de-fapt-revelion-cum-a-ajuns-sa-fie-folosit-gresit-ca-sinonim-pentru-noul-an-20568546",
+    "https://hotnews.ro/?p=153475"
+   ]
+  },
+  {
+   "claim": "In Romanian, 'Revelion' means the New Year's Eve celebration.",
+   "sources": [
+    "https://en.wiktionary.com/wiki/revelion",
+    "https://hotnews.ro/?p=89355",
+    "https://newsweek.ro/timp-liber/care-este-originea-petrecerii-de-revelion-cand-a-aparut-in-romania"
+   ]
+  }
+ ],
+ "sources": [
+  "https://hotnews.ro/?p=89355",
+  "https://hotnews.ro/?p=153475",
+  "https://newsweek.ro/timp-liber/care-este-originea-petrecerii-de-revelion-cand-a-aparut-in-romania",
+  "https://www.fanatik.ro/ce-inseamna-de-fapt-revelion-cum-a-ajuns-sa-fie-folosit-gresit-ca-sinonim-pentru-noul-an-20568546",
+  "https://dictionnaire-academie.fr/article/A9R2362",
+  "https://www.merriam-webster.com/dictionary/r%C3%A9veillon",
+  "https://en.wikipedia.org/wiki/R%C3%A9veillon",
+  "https://www.connexionfrance.com/news/why-is-new-years-eve-known-as-reveillon-de-la-saint-sylvestre-in-france/433448",
+  "https://en.wiktionary.com/wiki/revelion"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral word origin and tradition (French/Romanian etymology of Revelion), confirmed by the Académie française dictionary, Merriam-Webster, Wikipedia, Connexion France, HotNews, Newsweek România and Wiktionary. Christmas is named only as a date ('noaptea de Crăciun'); no midnight Mass, no religion teaching or comparison (the Christmas-Mass origin story was dropped: only one source). The exact 1851/Stamati date and 'first party in Ploiești 1903' were not used on screen (safe 'secolul XIX' instead; HotNews articles disagree on the first party date). Fanatik's claim that the French don't use réveillon for New Year contradicts the Académie dictionary, so it was not used. No alcohol (no champagne at the table), fireworks only as distant decoration in the sky, nobody handles them. No politics, no news, prices or official decisions, no brands, no real people, no flags or national symbols."
+ }
+}

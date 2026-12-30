@@ -55,3 +55,4 @@ Add new topics at the end when it runs low.
 - [x] history: De ce decembrie înseamnă „zece”? (anul roman începea în martie; 1 ianuarie din 153 î.Hr.; Ianus)
 - [x] science-why (PE HARTĂ): Samoa a sărit peste 30 decembrie 2011 (linia schimbării de dată; intră în Anul Nou cu 11 ore înaintea noastră)
 - [x] traditions: Buhaiul, instrumentul care „mugește” la Plugușor (numele înseamnă taur; se cântă trăgând de păr de cal cu mâinile ude)
+- [x] traditions: Ce înseamnă „Revelion”? (din fr. réveillon, de la réveiller = a (se) trezi; francezii au două: Crăciun și Anul Nou)
