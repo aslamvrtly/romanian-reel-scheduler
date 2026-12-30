@@ -1,7 +1,7 @@
 # Reindeer eyes turn blue in winter
 
 *Original title:* Ochii renilor devin albaștri iarna  
-*Publishes:* 2026-12-23T19:00:00+02:00  
+*Publishes:* 2027-01-01T19:00:00+02:00  
 *Pillar:* nature
 
 ## Topic summary
