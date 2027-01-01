@@ -1,0 +1,171 @@
+{
+ "title": "Ploaia de stele cu nume de constelație dispărută",
+ "title_en": "The meteor shower named after a vanished constellation",
+ "summary_en": "The Quadrantids are the first big meteor shower of the year, and in 2027 they peak in the night of 3 into 4 January (the International Meteor Organization predicts about 03:25 UTC on 4 January, which is about 05:25 in Romania). Their name is strange because it comes from Quadrans Muralis, the 'Mural Quadrant', a constellation created in 1795 by the French astronomer Jérôme Lalande and named after a wall-mounted instrument used to measure the positions of stars. When the International Astronomical Union drew up the official list of 88 constellations in 1922, the Quadrant was left out, so the constellation vanished but the meteor shower kept its name. Today its radiant sits in Boötes, near the end of the handle of the Big Dipper. The surprise is how short the peak is: only a few hours, while most showers peak for about two days, and under perfect dark skies you can see up to about 120 meteors an hour. This year the Moon is only a thin waning crescent (new moon on 7 January), so conditions are good if the sky is clear.",
+ "pillar": "science-why",
+ "series": "CERUL",
+ "publish_at": "2027-01-02T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller with a sense of wonder about the night sky, a small mysterious tone on the vanished constellation, playful surprise on the quiz reveal, friendly and practical at the end; natural pace, not over-excited",
+ "explain_en": "Scene 1 (snowy hills at night, slow zoom-in): shooting stars draw across the sky, and a faint dashed quarter-circle of stars blinks like a ghost of a lost constellation while the boy in his orange winter hat looks up amazed. Hook title: 'Stars from a VANISHED constellation'. Voice: the first meteor shower of the year is named after a constellation that no longer exists? Scene 2 (room at night): an old astronomer with white hair points to a big wooden wall quadrant (a quarter-circle measuring instrument) with a swinging sighting arm, stars in the window: more than two centuries ago a French astronomer invented the constellation 'the Quadrant', named after an astronomical instrument. Scene 3 (space, zoom-out, big text '88 constellations'): a star-figure of six linked stars pulses, then a big red X pops over it and the boy shrugs: when astronomers chose the 88 official constellations, the Quadrant disappeared from the map. Scene 4 (GHICEȘTE! quiz, snowy night): the boy thinks next to a big gold question mark: only the shooting stars kept its name, the Quadrantids; how long does their peak last? A) About two days B) Only a few hours, with the countdown ring. Scene 5 (snowy night, big text '120 per hour'): answer B turns green; an hourglass wobbles among falling meteors, the girl presents it and the boy is amazed: only a few hours! Others peak for about two days; under a perfect sky, up to 120 an hour. Scene 6 (snowy night, zoom-out): the seven stars of the Big Dipper glow, meteors fall from near its handle; the boy waves and the girl cheers: the peak is Monday before dawn, near the handle of the Big Dipper. What wish will you make?",
+ "why_this_topic": "Perfectly timed: the reel posts on Saturday 2 January at 19:00 and the Quadrantids peak in the night of Sunday 3 into Monday 4 January (IMO: 03:25 UTC = 05:25 in Romania), with a thin waning crescent Moon, so conditions are good; Romanian media (Mediafax, Jurnalul) are already covering it. The Geminids reel on 13 Dec was about the asteroid parent, so this one uses a fresh curiosity gap (a shower named after a constellation that no longer exists) plus a surprising quiz (peak of only a few hours). Pillar rotation: after nature (reindeer), traditions and history reels, science-why/sky is next. No politics, news, brands or people.",
+ "scenes": [
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-in",
+   "title": "Stele dintr-o constelație **dispărută**",
+   "voiceover": "Prima ploaie de stele a anului are numele unei constelații care nu mai există.",
+   "voiceover_en": "The first meteor shower of the year is named after a constellation that no longer exists.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"blink\"><path d=\"M560 560L560 1040L1000 1040A440 440 0 0 0 560 560Z\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"6\" stroke-dasharray=\"18 22\" opacity=\"0.8\"/><circle cx=\"560\" cy=\"560\" r=\"10\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"560\" cy=\"1040\" r=\"10\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"1000\" cy=\"1040\" r=\"10\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"871\" cy=\"689\" r=\"10\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/><circle cx=\"960\" cy=\"840\" r=\"10\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"4\"/></g><path class=\"draw\" d=\"M980 520L700 690\" stroke=\"#fff4e0\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(700 690)\"><circle r=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M760 800L520 944\" stroke=\"#fff4e0\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(520 944)\"><circle r=\"15\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M1040 1000L820 1132\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(820 1132)\"><circle r=\"14\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"float\"><g transform=\"translate(230 640) scale(0.7)\"><path d=\"M0-40l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"330\" data-y=\"1720\" data-s=\"0.9\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "room",
+   "time": "night",
+   "camera": "zoom-in",
+   "voiceover": "Acum peste două secole, un astronom francez a inventat constelația Cadranul, după un instrument astronomic.",
+   "voiceover_en": "More than two centuries ago, a French astronomer invented the constellation the Quadrant, named after an astronomical instrument.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(140 560)\"><path d=\"M0 0L0 380L380 380A380 380 0 0 0 0 0Z\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"8\"/><path d=\"M0 60A320 320 0 0 1 320 380\" fill=\"none\" stroke=\"#f2b632\" stroke-width=\"10\"/><path d=\"M0 30v40M113 50l-15 38M226 110l-28 28M290 190l-34 20M345 290l-38 10\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cx=\"0\" cy=\"380\" r=\"18\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g class=\"wobble\"><g transform=\"translate(140 940)\"><path d=\"M0 0L250 -250\" stroke=\"#0b1d3a\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M0 0L250 -250\" stroke=\"#ffffff\" stroke-width=\"6\" stroke-linecap=\"round\"/></g></g><g class=\"pulse\"><g transform=\"translate(720 560) scale(0.5)\"><path d=\"M0-40l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g><g transform=\"translate(880 700) scale(0.35)\"><path d=\"M0-40l12 26 28 4-20 20 5 28-25-14-25 14 5-28-20-20 28-4z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"man\" data-x=\"800\" data-y=\"1500\" data-s=\"1.0\" data-pose=\"point\" data-talk=\"1\" data-flip=\"1\" data-hair=\"#ffffff\" data-shirt=\"#3a86ff\"></g></svg>"
+  },
+  {
+   "bg": "space",
+   "time": "night",
+   "camera": "zoom-out",
+   "big": "**88** de constelații",
+   "voiceover": "Dar când s-au ales cele optzeci și opt de constelații oficiale, Cadranul a dispărut.",
+   "voiceover_en": "But when the eighty-eight official constellations were chosen, the Quadrant disappeared.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><path d=\"M380 700 L520 640 L700 690 L780 860 L620 980 L450 930 Z\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"6\"/><circle cx=\"380\" cy=\"700\" r=\"16\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"520\" cy=\"640\" r=\"16\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"700\" cy=\"690\" r=\"16\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"780\" cy=\"860\" r=\"16\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"620\" cy=\"980\" r=\"16\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"450\" cy=\"930\" r=\"16\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g><g class=\"pop\"><g transform=\"translate(580 820)\"><path d=\"M-220-220L220 220M220-220L-220 220\" stroke=\"#0b1d3a\" stroke-width=\"44\" stroke-linecap=\"round\"/><path d=\"M-220-220L220 220M220-220L-220 220\" stroke=\"#ff6b6b\" stroke-width=\"26\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"820\" data-y=\"1740\" data-s=\"0.8\" data-pose=\"shrug\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "static",
+   "quiz": {
+    "options": [
+     "Cam două zile",
+     "Doar câteva ore"
+    ],
+    "options_en": [
+     "About two days",
+     "Only a few hours"
+    ],
+    "answer": 1
+   },
+   "voiceover": "Doar stelele căzătoare i-au păstrat numele: Quadrantidele. Cât ține vârful lor?",
+   "voiceover_en": "Only the shooting stars kept its name: the Quadrantids. How long does their peak last?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(760 1060) scale(1.4)\"><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#0b1d3a\" stroke-width=\"26\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M-40-40q0-50 45-50t45 45q0 30-40 45v30\" stroke=\"#f2b632\" stroke-width=\"12\" stroke-linecap=\"round\" fill=\"none\"/><circle cx=\"10\" cy=\"80\" r=\"15\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M1040 780L860 888\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(860 888)\"><circle r=\"14\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"320\" data-y=\"1720\" data-s=\"0.95\" data-pose=\"think\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-in",
+   "big": "**120** pe oră",
+   "voiceover": "Doar câteva ore! Altele țin cam două zile. Pe cer perfect: până la o sută douăzeci pe oră.",
+   "voiceover_en": "Only a few hours! Others last about two days. Under a perfect sky: up to one hundred and twenty an hour.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"draw\" d=\"M960 760L780 868\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(780 868)\"><circle r=\"14\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M360 780L200 876\" stroke=\"#fff4e0\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(200 876)\"><circle r=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M1000 1120L840 1216\" stroke=\"#fff4e0\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(840 1216)\"><circle r=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g class=\"wobble\"><g transform=\"translate(540 1000)\"><path d=\"M-110-170h220M-110 170h220\" stroke=\"#9b6845\" stroke-width=\"26\" stroke-linecap=\"round\"/><path d=\"M-90-160q0 110 80 160q-80 50-80 160h180q0-110-80-160q80-50 80-160z\" fill=\"#9fd3f2\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-50-100h100q-20 60-50 85q-30-25-50-85zM-60 150q20-60 60-70q40 10 60 70z\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g></g><g data-char=\"girl\" data-x=\"230\" data-y=\"1750\" data-s=\"0.72\" data-pose=\"present\" data-talk=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g><g data-char=\"boy\" data-x=\"860\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"amazed\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-out",
+   "voiceover": "Vârful e luni, înainte de zori, lângă coada Carului Mare. Ce dorință îți pui?",
+   "voiceover_en": "The peak is on Monday, before dawn, near the handle of the Big Dipper. What wish will you make?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><path d=\"M300 620 L420 600 L520 640 L600 700 L620 820 L780 840 L790 720 L600 700\" fill=\"none\" stroke=\"#9fd3f2\" stroke-width=\"5\"/><circle cx=\"300\" cy=\"620\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"420\" cy=\"600\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"520\" cy=\"640\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"600\" cy=\"700\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"620\" cy=\"820\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"780\" cy=\"840\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"790\" cy=\"720\" r=\"14\" fill=\"#fff4e0\" stroke=\"#0b1d3a\" stroke-width=\"5\"/></g><path class=\"draw\" d=\"M250 760L120 840\" stroke=\"#fff4e0\" stroke-width=\"8\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(120 840)\"><circle r=\"12\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M430 790L320 1000\" stroke=\"#fff4e0\" stroke-width=\"10\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(320 1000)\"><circle r=\"15\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><path class=\"draw\" d=\"M620 760L700 980\" stroke=\"#fff4e0\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><g class=\"pulse\"><g transform=\"translate(700 980)\"><circle r=\"13\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"280\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"780\" data-y=\"1750\" data-s=\"0.72\" data-pose=\"cheer\" data-flip=\"1\" data-shirt=\"#ff6b6b\" data-hat=\"beanie\" data-hat-color=\"#3a86ff\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "Stele dintr-o constelație **dispărută**",
+  "text_en": "Stars from a vanished constellation"
+ },
+ "caption": "Quadrantidele, prima ploaie de stele a anului, au vârful în noaptea de 3 spre 4 ianuarie, spre dimineață 🌠\nAu numele unei constelații inventate în 1795 și scoase de pe lista oficială în 1922. Vârful ține doar câteva ore, iar Luna e doar o seceră subțire.\nTe trezești să le vezi?",
+ "first_comment": "Știai că există constelații care au „dispărut”? Ce constelație recunoști tu pe cer?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#quadrantide",
+  "#steleCazatoare",
+  "#astronomie",
+  "#cerulNoptii"
+ ],
+ "fact_check": [
+  {
+   "claim": "The Quadrantids are the first major meteor shower of the year; the 2027 peak is the night of 3–4 January (IMO: 4 Jan 03:25 UT ≈ 05:25 Romanian time, i.e. Monday before dawn).",
+   "sources": [
+    "https://imo.net/files/meteor-shower/cal2027.pdf",
+    "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://www.rmg.co.uk/discover/explore/quadrantid-meteor-shower-when-and-where-see-it-uk",
+    "https://www.mediafax.ro/life-inedit/anul-2027-incepe-cu-un-spectaculos-fenomen-astronomic-ploaie-de-meteori-vizibila-cu-ochiul-liber-23867112"
+   ]
+  },
+  {
+   "claim": "The shower is named after Quadrans Muralis, a former constellation created in 1795 by French astronomer Jérôme Lalande.",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+    "https://en.wikipedia.org/wiki/Quadrantids",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://www.constellation-guide.com/constellations/former-constellations/quadrans-muralis"
+   ]
+  },
+  {
+   "claim": "Quadrans Muralis was named after a mural (wall) quadrant, an instrument for measuring star positions/angles.",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+    "https://www.constellation-guide.com/constellations/former-constellations/quadrans-muralis"
+   ]
+  },
+  {
+   "claim": "The IAU's 1922 list of 88 official constellations did not include Quadrans Muralis.",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quadrantids",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://www.mediafax.ro/life-inedit/anul-2027-incepe-cu-un-spectaculos-fenomen-astronomic-ploaie-de-meteori-vizibila-cu-ochiul-liber-23867112"
+   ]
+  },
+  {
+   "claim": "The Quadrantid peak lasts only a few hours (about 6 h), while most meteor showers have a peak of about two days.",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+    "https://www.rmg.co.uk/discover/explore/quadrantid-meteor-shower-when-and-where-see-it-uk",
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://en.wikipedia.org/wiki/Quadrantids"
+   ]
+  },
+  {
+   "claim": "Under perfect dark-sky conditions you can see up to about 120 Quadrantids per hour (IMO gives ZHR 80, varying 60–200, so we say 'up to' and 'on a perfect sky').",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+    "https://www.rmg.co.uk/discover/explore/quadrantid-meteor-shower-when-and-where-see-it-uk",
+    "https://en.wikipedia.org/wiki/Quadrantids",
+    "https://imo.net/files/meteor-shower/cal2027.pdf"
+   ]
+  },
+  {
+   "claim": "The radiant lies near the end of the handle of the Big Dipper (Carul Mare), between Boötes and Draco.",
+   "sources": [
+    "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+    "https://en.wikipedia.org/wiki/Quadrantids"
+   ]
+  },
+  {
+   "claim": "In 2027 the Moon is a thin waning crescent at the peak (new moon 7 Jan), so moonlight will not interfere much.",
+   "sources": [
+    "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+    "https://imo.net/files/meteor-shower/cal2027.pdf"
+   ]
+  }
+ ],
+ "sources": [
+  "https://science.nasa.gov/solar-system/meteors-meteorites/Quadrantids/",
+  "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-quadrantid-meteor-shower/",
+  "https://www.rmg.co.uk/discover/explore/quadrantid-meteor-shower-when-and-where-see-it-uk",
+  "https://en.wikipedia.org/wiki/Quadrantids",
+  "https://www.constellation-guide.com/constellations/former-constellations/quadrans-muralis",
+  "https://imo.net/files/meteor-shower/cal2027.pdf",
+  "https://www.mediafax.ro/life-inedit/anul-2027-incepe-cu-un-spectaculos-fenomen-astronomic-ploaie-de-meteori-vizibila-cu-ochiul-liber-23867112"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Neutral astronomy topic from NASA, the International Meteor Organization, Royal Museums Greenwich and EarthSky. No politics, religion, ethnic groups, brands, real people's likenesses or flags (the astronomer is named only as 'un astronom francez', drawn as a generic cartoon man). Not unverified news: the peak date/time comes from IMO and NASA; weather is not promised ('pe un cer perfect'). Rate is worded cautiously ('până la', perfect sky) because IMO gives ZHR 80 (60–200) vs NASA/RMG 120. Parent body (2003 EH1) left out to avoid repeating the Geminids reel and because its nature is uncertain. Viewing advice is passive (look up before dawn); no dangerous behaviour."
+ }
+}
