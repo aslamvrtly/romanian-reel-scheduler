@@ -38,7 +38,7 @@ Add new topics at the end when it runs low.
 - [ ] science-why: De ce cerul e albastru, dar apusul e portocaliu?
 - [ ] ai-tech: Cum știe GPS-ul unde ești, fără internet?
 - [ ] history: Columna lui Traian: o „bandă desenată” de 1.900 de ani
-- [ ] nature: Ursul brun: de ce doarme toată iarna?
+- [x] nature: Ursul brun: de ce doarme toată iarna? (nu hibernează „ca la carte”: temperatura scade doar câteva grade, inima 8–10 bătăi/min; puii de ~0,5 kg se nasc în bârlog în ian–feb)
 - [x] nature: Geminidele: ploaia de stele care vine dintr-un asteroid (vârf 13–14 decembrie)
 - [x] science-why: Iarna suntem mai aproape de Soare (periheliu 3 ianuarie, solstițiu 21 decembrie)
 - [x] romania (PE HARTĂ): Dunărea trece prin 10 țări, dar kilometrul zero e la Sulina

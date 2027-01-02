@@ -1,0 +1,163 @@
+{
+ "title": "Ursul nu hibernează cu adevărat",
+ "title_en": "Bears don't truly hibernate",
+ "summary_en": "Most people think bears hibernate all winter like other sleepy animals, but biologists say their winter sleep is not 'true hibernation'. Small hibernators such as ground squirrels let their body temperature fall close to freezing, while a bear's temperature drops only a few degrees and stays above about 31 °C, so it can wake up fairly easily. Even so, the bear's body slows down dramatically: its heart beats only about 8 to 10 times a minute, and for months it does not eat, drink, urinate or defecate, recycling its waste into protein. The biggest surprise is that brown bear mothers give birth in the den in the middle of winter, in January or February, to blind, helpless cubs that weigh only about half a kilogram. The cubs nurse while the mother rests and leave the den with her in spring.",
+ "pillar": "nature",
+ "series": "NATURĂ",
+ "publish_at": "2027-01-03T19:00:00+02:00",
+ "voice_style": "warm, curious Romanian storyteller, cozy winter tone, a little mischievous on the myth-bust, gentle wonder on the tiny cubs; natural pace, not over-excited",
+ "explain_en": "Scene 1 (snowy hills, day, slow zoom-in): a big snow mound with a dark den; a brown bear sleeps inside with floating 'Zzz', the boy in his orange winter hat looks amazed. Hook title: 'Bears DON'T truly hibernate'. Voice: Did you know that bears don't actually truly hibernate? Scene 2 (snow, day, pan): a curled-up ground squirrel pops in, a spinning snowflake above it and a thermometer slides in with a very low blue level; the boy points: small animals like ground squirrels cool down almost to freezing. Scene 3 (GHICEȘTE! quiz, snowy night): the bear sleeps, a wobbling thermometer beside it, the boy thinks: But the bear? How much does its temperature drop? A) Almost to 0 °C B) Only a few degrees, with the countdown ring. Scene 4 (snowy night): answer B turns green; the bear opens its eyes and twitches, the thermometer is now high and red: only a few degrees! It stays above thirty, so it wakes up easily. Scene 5 (snowy night, big text '8–10 beats/minute'): a big pulsing heart over the sleeping bear: its heart beats only 8 to 10 times a minute, and for months it doesn't eat or drink. Scene 6 (inside the dark den, big text '0.5 kg'): a tiny cub pops in next to the sleeping mother, a small heart floats, the girl is amazed: in the middle of winter the mother gives birth right in the den to cubs of half a kilogram. Scene 7 (Carpathian mountains at sunset, zoom-out): a small den on the slope with the sleeping bear; the boy waves, the girl cheers: Would you like to sleep all winter, like a bear?",
+ "why_this_topic": "Timely and safe: early January is the heart of the bears' winter sleep and exactly when brown bear cubs are born in their dens (January–February), while kids are still on winter holiday until 8 January. 'Ursul brun: de ce doarme toată iarna?' was waiting in topics.md, and a myth-bust ('bears don't truly hibernate') is one of this page's best-performing formats. Pure animal science with no bear attacks, population numbers or hunting/culling debate (deliberately left out as politically charged in Romania). After science-why (Quadrantids) it rotates back to nature; the quiz (near freezing vs only a few degrees) has a surprising answer.",
+ "scenes": [
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "zoom-in",
+   "title": "Ursul **nu** hibernează cu adevărat",
+   "voiceover": "Știai că ursul nu hibernează, de fapt, cu adevărat?",
+   "voiceover_en": "Did you know that bears don't actually truly hibernate?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M90 1300Q540 420 990 1300Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"560\" cy=\"1110\" rx=\"320\" ry=\"190\" fill=\"#3b2a20\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g transform=\"translate(640 1120) scale(0.95)\"><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"115\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-238\" cy=\"-52\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-142\" cy=\"-64\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-190\" cy=\"18\" r=\"85\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-245\" cy=\"50\" rx=\"40\" ry=\"30\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-276\" cy=\"42\" r=\"11\" fill=\"#0b1d3a\"/><path d=\"M-232 8q11 9 22 0M-178 4q11 9 22 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"translate(720 820)\"><path d=\"M0 0h40l-40 40h40M60-70h30l-30 30h30M110-130h22l-22 22h22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"190\" data-y=\"1760\" data-s=\"0.7\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "day",
+   "camera": "pan-right",
+   "voiceover": "Animale mici, ca popândăii, se răcesc iarna aproape până la îngheț.",
+   "voiceover_en": "Small animals, like ground squirrels, cool down in winter almost to freezing.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pop\"><g transform=\"translate(560 1130) scale(1.4)\"><path d=\"M60 40q110-20 80-130q-20-60-80-40\" fill=\"#c98f55\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"0\" cy=\"0\" r=\"85\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-45\" cy=\"-40\" r=\"32\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M-62-42q8 7 16 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><g class=\"spin\"><g transform=\"translate(560 880)\"><g transform=\"translate(0 0)\"><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#9fd3f2\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M0-60V60M-52-30L52 30M-52 30L52-30\" stroke=\"#ffffff\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g></g><g class=\"slide-l\"><g transform=\"translate(880 1050)\"><rect x=\"-30\" y=\"-260\" width=\"60\" height=\"380\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"70\" width=\"28\" height=\"50\" fill=\"#3a86ff\"/><circle cx=\"0\" cy=\"150\" r=\"52\" fill=\"#3a86ff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M30-200h-20M30-140h-20M30-80h-20M30-20h-20M30 40h-20\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g><g data-char=\"boy\" data-x=\"200\" data-y=\"1760\" data-s=\"0.75\" data-pose=\"point\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-in",
+   "voiceover": "Dar ursul? Cât crezi că îi scade temperatura?",
+   "voiceover_en": "But the bear? How much do you think its temperature drops?",
+   "quiz": {
+    "options": [
+     "Aproape de 0 °C",
+     "Doar câteva grade"
+    ],
+    "options_en": [
+     "Almost to 0 °C",
+     "Only a few degrees"
+    ],
+    "answer": 1
+   },
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g transform=\"translate(680 1290) scale(0.85)\"><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"115\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-238\" cy=\"-52\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-142\" cy=\"-64\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-190\" cy=\"18\" r=\"85\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-245\" cy=\"50\" rx=\"40\" ry=\"30\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-276\" cy=\"42\" r=\"11\" fill=\"#0b1d3a\"/><path d=\"M-232 8q11 9 22 0M-178 4q11 9 22 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"translate(720 1010)\"><path d=\"M0 0h40l-40 40h40M60-70h30l-30 30h30M110-130h22l-22 22h22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g class=\"wobble\"><g transform=\"translate(300 1050) scale(0.8)\"><g transform=\"translate(0 0)\"><rect x=\"-30\" y=\"-260\" width=\"60\" height=\"380\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"50\" width=\"28\" height=\"70\" fill=\"#f2b632\"/><circle cx=\"0\" cy=\"150\" r=\"52\" fill=\"#f2b632\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M30-200h-20M30-140h-20M30-80h-20M30-20h-20M30 40h-20\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"think\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "static",
+   "voiceover": "Doar câteva grade! Rămâne peste treizeci, așa că se trezește ușor.",
+   "voiceover_en": "Only a few degrees! It stays above thirty, so it wakes up easily.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"shake\"><g transform=\"translate(680 1290) scale(0.85)\"><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"115\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-238\" cy=\"-52\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-142\" cy=\"-64\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-190\" cy=\"18\" r=\"85\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-245\" cy=\"50\" rx=\"40\" ry=\"30\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-276\" cy=\"42\" r=\"11\" fill=\"#0b1d3a\"/><circle cx=\"-222\" cy=\"8\" r=\"9\" fill=\"#0b1d3a\"/><circle cx=\"-168\" cy=\"4\" r=\"9\" fill=\"#0b1d3a\"/></g></g><g class=\"pulse\"><g transform=\"translate(300 1050) scale(0.8)\"><g transform=\"translate(0 0)\"><rect x=\"-30\" y=\"-260\" width=\"60\" height=\"380\" rx=\"30\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><rect x=\"-14\" y=\"-200\" width=\"28\" height=\"320\" fill=\"#ff6b6b\"/><circle cx=\"0\" cy=\"150\" r=\"52\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><path d=\"M30-200h-20M30-140h-20M30-80h-20M30-20h-20M30 40h-20\" stroke=\"#0b1d3a\" stroke-width=\"6\"/></g></g></g><g data-char=\"boy\" data-x=\"880\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-in",
+   "big": "**8–10** bătăi/minut",
+   "voiceover": "Totuși, inima îi bate doar de opt până la zece ori pe minut, iar luni întregi nu mănâncă și nu bea.",
+   "voiceover_en": "Still, its heart beats only eight to ten times a minute, and for months it doesn't eat or drink.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><g class=\"pulse\"><g transform=\"translate(540 760) scale(1.3)\"><path d=\"M0 60C-140-40-90-150 0-80C90-150 140-40 0 60Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g transform=\"translate(640 1300) scale(0.85)\"><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"115\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-238\" cy=\"-52\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-142\" cy=\"-64\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-190\" cy=\"18\" r=\"85\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-245\" cy=\"50\" rx=\"40\" ry=\"30\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-276\" cy=\"42\" r=\"11\" fill=\"#0b1d3a\"/><path d=\"M-232 8q11 9 22 0M-178 4q11 9 22 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"translate(680 1030)\"><path d=\"M0 0h40l-40 40h40M60-70h30l-30 30h30M110-130h22l-22 22h22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"180\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"amazed\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g></svg>"
+  },
+  {
+   "bg": "snow",
+   "time": "night",
+   "camera": "zoom-in",
+   "big": "**0,5** kg",
+   "voiceover": "Și surpriza? În plină iarnă, ursoaica naște chiar în bârlog pui de jumătate de kilogram.",
+   "voiceover_en": "And the surprise? In the middle of winter, the mother bear gives birth right in the den to cubs of half a kilogram.",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><ellipse cx=\"560\" cy=\"1200\" rx=\"430\" ry=\"300\" fill=\"#3b2a20\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g transform=\"translate(660 1220) scale(0.9)\"><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"115\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-238\" cy=\"-52\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-142\" cy=\"-64\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-190\" cy=\"18\" r=\"85\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-245\" cy=\"50\" rx=\"40\" ry=\"30\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-276\" cy=\"42\" r=\"11\" fill=\"#0b1d3a\"/><path d=\"M-232 8q11 9 22 0M-178 4q11 9 22 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"pop\"><g transform=\"translate(560 1330)\"><circle cx=\"0\" cy=\"0\" r=\"50\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"6\"/><circle cx=\"-30\" cy=\"-42\" r=\"16\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><circle cx=\"26\" cy=\"-44\" r=\"16\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"5\"/><path d=\"M-18-4q7 6 14 0M8-4q7 6 14 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"5\" stroke-linecap=\"round\"/></g></g><g class=\"float\"><g transform=\"translate(470 880) scale(0.45)\"><path d=\"M0 60C-140-40-90-150 0-80C90-150 140-40 0 60Z\" fill=\"#ff6b6b\" stroke=\"#0b1d3a\" stroke-width=\"7\"/></g></g><g data-char=\"girl\" data-x=\"900\" data-y=\"1780\" data-s=\"0.6\" data-pose=\"amazed\" data-talk=\"1\" data-flip=\"1\"></g></svg>"
+  },
+  {
+   "bg": "mountains",
+   "time": "sunset",
+   "camera": "zoom-out",
+   "voiceover": "Tu ai vrea să dormi toată iarna, ca ursul?",
+   "voiceover_en": "Would you like to sleep all winter, like a bear?",
+   "art": "<svg viewBox=\"0 0 1080 1920\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M560 1400Q780 900 1000 1400Z\" fill=\"#ffffff\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"790\" cy=\"1330\" rx=\"150\" ry=\"85\" fill=\"#3b2a20\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><g transform=\"translate(840 1340) scale(0.45)\"><ellipse cx=\"0\" cy=\"0\" rx=\"210\" ry=\"115\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-238\" cy=\"-52\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-142\" cy=\"-64\" r=\"30\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-190\" cy=\"18\" r=\"85\" fill=\"#9b6845\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><ellipse cx=\"-245\" cy=\"50\" rx=\"40\" ry=\"30\" fill=\"#e0b48a\" stroke=\"#0b1d3a\" stroke-width=\"7\"/><circle cx=\"-276\" cy=\"42\" r=\"11\" fill=\"#0b1d3a\"/><path d=\"M-232 8q11 9 22 0M-178 4q11 9 22 0\" fill=\"none\" stroke=\"#0b1d3a\" stroke-width=\"6\" stroke-linecap=\"round\"/></g><g class=\"float\"><g transform=\"translate(820 1130)\"><path d=\"M0 0h40l-40 40h40M60-70h30l-30 30h30M110-130h22l-22 22h22\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g></g><g data-char=\"boy\" data-x=\"230\" data-y=\"1760\" data-s=\"0.85\" data-pose=\"wave\" data-talk=\"1\" data-shirt=\"#2ec4b6\" data-hat=\"beanie\" data-hat-color=\"#fb5601\"></g><g data-char=\"girl\" data-x=\"480\" data-y=\"1780\" data-s=\"0.75\" data-pose=\"cheer\"></g></svg>"
+  }
+ ],
+ "thumbnail": {
+  "text": "Ursul **nu** hibernează?",
+  "text_en": "Bears don't hibernate?"
+ },
+ "caption": "Ursul nu hibernează „ca la carte”: temperatura îi scade doar câteva grade, așa că se trezește ușor! 🐻\nIar ursoaicele nasc în bârlog în plină iarnă, pui de jumătate de kilogram.\nTu ai fi ghicit?",
+ "first_comment": "Ce alt animal vrei să aflăm cum trece iarna?",
+ "hashtags": [
+  "#stiaica",
+  "#curiozitati",
+  "#romania",
+  "#urs",
+  "#iarna",
+  "#animale",
+  "#natura",
+  "#stiinta"
+ ],
+ "fact_check": [
+  {
+   "claim": "Bears' winter sleep is not considered true hibernation by many biologists; bears can be woken fairly easily.",
+   "sources": [
+    "https://adfg.alaska.gov/static/education/wns/brown_bear.pdf",
+    "https://www.biokids.umich.edu/critters/Ursus_arctos",
+    "https://www.pbs.org/wgbh/nova/article/bear-essentials-of-hibernation"
+   ]
+  },
+  {
+   "claim": "Small hibernators such as ground squirrels let their body temperature drop close to (or below) freezing.",
+   "sources": [
+    "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm",
+    "https://www.pbs.org/newshour/science/hibernating-bears-slow-down-more-cool-down-less"
+   ]
+  },
+  {
+   "claim": "A bear's body temperature drops only a few degrees during winter sleep and stays above about 31 °C (88 °F).",
+   "sources": [
+    "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm",
+    "https://www.nationalgeographic.com/animals/article/110217-bears-hibernation-warm-sleep-animals-science",
+    "https://www.pbs.org/wgbh/nova/article/bear-essentials-of-hibernation",
+    "https://www.biokids.umich.edu/critters/Ursus_arctos"
+   ]
+  },
+  {
+   "claim": "During winter sleep a bear's heart rate falls to about 8–10 beats per minute.",
+   "sources": [
+    "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm",
+    "https://www.nationalgeographic.com/animals/article/110217-bears-hibernation-warm-sleep-animals-science",
+    "https://www.pbs.org/wgbh/nova/article/bear-essentials-of-hibernation"
+   ]
+  },
+  {
+   "claim": "For months in the den bears do not eat or drink (nor urinate or defecate).",
+   "sources": [
+    "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm",
+    "https://adfg.alaska.gov/static/education/wns/brown_bear.pdf",
+    "https://www.nationalgeographic.com/animals/article/110217-bears-hibernation-warm-sleep-animals-science",
+    "https://www.pbs.org/newshour/science/hibernating-bears-slow-down-more-cool-down-less"
+   ]
+  },
+  {
+   "claim": "Brown bear cubs are born in the den in midwinter (January–February), while the mother is in her winter sleep, weighing about 0.5 kg (about 1 lb).",
+   "sources": [
+    "https://adfg.alaska.gov/static/education/wns/brown_bear.pdf",
+    "https://www.nps.gov/katm/blogs/Birth-of-a-Brown-Bear.htm",
+    "https://www.biokids.umich.edu/critters/Ursus_arctos"
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.nps.gov/katm/blogs/Hibernation-in-Bears.htm",
+  "https://www.nps.gov/katm/blogs/Birth-of-a-Brown-Bear.htm",
+  "https://www.pbs.org/newshour/science/hibernating-bears-slow-down-more-cool-down-less",
+  "https://www.nationalgeographic.com/animals/article/110217-bears-hibernation-warm-sleep-animals-science",
+  "https://adfg.alaska.gov/static/education/wns/brown_bear.pdf",
+  "https://www.pbs.org/wgbh/nova/article/bear-essentials-of-hibernation",
+  "https://www.biokids.umich.edu/critters/Ursus_arctos"
+ ],
+ "compliance": {
+  "checked": true,
+  "notes": "Pure animal science from the US National Park Service, Alaska Department of Fish and Game, National Geographic, PBS/NOVA and the University of Michigan Animal Diversity Web. No bear attacks, no bear population figures, no hunting/culling or any policy debate (politically charged in Romania, deliberately avoided). Nothing unsafe to copy (no approaching bears or dens; the cartoon den is generic). No politics, religion, news, prices, brands, real people, health advice or national symbols. Generic cartoon kids and a cartoon bear; no copyrighted characters. Numbers given as safe ranges (8–10 beats, 'above thirty', 'a few degrees', 'half a kilogram')."
+ }
+}
